@@ -1,0 +1,301 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 43 · §3.6.1 after (3.23), (3.25–26), Fig. 5 · 1405.1548v3 PDF pp.42–43 (3.18–26) including (3.19)",
+      "note": "Use only (3.25) conditional on the four settings. Identical readouts across multiple source blocks and their unconditional independence are additional hypotheses. (passage SHA-256 bc2788e3093814f53ec0f9841645cb40961343e292572e59a46d28e98ba5d5bb)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S2",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 44 · §3.6.2 final paragraph, cf. p.45 and §10.3.3 · 1405.1548v3 PDF pp.44–45 §3.6.2 through the same-quasars remark and p.227 §20.6 (20.30–32)",
+      "note": "Reusing the quasars motivates a test with identical decoded settings. No identification of photon source independence or angle correlation decay with vacuum two-point functions. (passage SHA-256 520ff57f56767849a86135bf1e99adfbc34a251dafba477742e51ed1a4f8c096)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S3",
+      "title": "Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "locator": "PDF p. 13 · §5, printed p.12, rotation and vector-potential example · 2103.04335v3 PDF p.13 §5 before §6",
+      "note": "A field-based variant might have no such angle. Include the setting in the joint preparation. No v4 equivalence assumed. (passage SHA-256 cbd8af0cbf319839e86fc9fe5a73e340371bb8d8c5e7e40855e980fbd935c06c)",
+      "url": "https://arxiv.org/abs/2103.04335v3",
+      "sha256": "e57d5588fe48876c27027ce173f63d360bbc507b50dad7392a15bdd7fec2a924"
+    },
+    {
+      "id": "S4",
+      "title": "Ontology in quantum mechanics",
+      "locator": "2107.14191v1 PDF pp.13–15 §4 (4.5–6), n.4",
+      "note": "Model dependence and the three-variable law. Pair independence within a continuous single experiment gives no joint source law across experiments.",
+      "url": "https://arxiv.org/abs/2107.14191v1",
+      "sha256": "39aba246f19bf49ee212f80f9acea58637ff59909d5e96ab167f5d6c039f9835"
+    },
+    {
+      "id": "S5",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 42 · §3.6.1 (3.18–22), cf. (3.13) p.39 · 1405.1548v3 PDF p.42, (3.19), p.43 (3.23)",
+      "note": "Signs determine the unique losing setting in each sector. Joint outcome independence across sources is an extra control. (passage SHA-256 20e686412dfe486282aa342f04147f1d29d1c996254c30d99c01588db4b08bfa)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S6",
+      "title": "Interpreting Quantum Mechanics",
+      "locator": "2016 Springer chapter 3, §3.7 quasar discussion referencing (3.22), publisher search extract only",
+      "note": "Quasar example also present under changed numbering. Full text unavailable through direct web open here. All derivations rely on arXiv v3.",
+      "url": "https://doi.org/10.1007/978-3-319-41285-6_3"
+    },
+    {
+      "id": "S7",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 22 · (2.4–5), cf. (2.3) p.21 · 1405.1548v3 PDF p.22, (2.4–5)",
+      "note": "An invertible update alone does not set the statistical independence of several source blocks. (passage SHA-256 75909a209486371f6676356c9356548f29d141ae6c729ea4909ee553a4d78153)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S8",
+      "title": "Superdeterministic hidden-variables models II: conspiracy",
+      "locator": "PDF p. 3 · §II Fig. 1 and (3–4), cf. (2) p.2 · 2003.12195v5 PDF pp.3,5 Fig.1, (3–4), (11–12)",
+      "note": "Different records giving the same setting within one pair of wings. Source independence across multiple emissions with a single common setting is a separate constraint. (passage SHA-256 774f789f12e687f958c57d08b2e2cceda933b1ede3a0eebe87b20856cc619629)",
+      "url": "https://doi.org/10.1098/rspa.2020.0214",
+      "sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    },
+    {
+      "id": "S9",
+      "title": "Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "locator": "2007.11903v1 PDF pp.5–6 Table I, p.10 (55–56)",
+      "note": "The uniform hidden label and uniform setting prior permit direct Bayes inversion. Table I gives equal mass on the three winning labels here, unlike the optical law. A variable fixing the settings in (55) is richer than one angle.",
+      "url": "https://doi.org/10.1103/physreva.102.052228",
+      "sha256": "3e41b3ef346e2a331a4c423c18164cde5fde06fa97084cd3dd304581fab16772"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "hypothesis": "The analytic couplings may distort a single conditional law or joint cell. Loss of angle resolution may leave feasibility unchanged.",
+      "method": "Post-derivation implementation check. Rebuild sign labels from the settings. Integrate (3.25) between bin edges directly. For two sources average the rank kernel over 10 by 10 bins per sector pair. For three sources take full sectors. Test every conditional marginal and all product cells, normalization and positivity. Check forced minus allowed minority cost by discrete convolution at 4 coarse or 3 refined sources against the analytic values within 1e-12. Stop on any failure. A finite check cannot prove the continuum lift.",
+      "status": "observed",
+      "command": "python3 -I compose.py",
+      "evidence": [
+        "S1",
+        "S5",
+        "A1",
+        "R838db3a4eff4"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R838db3a4eff4",
+        "inputs": [
+          "S1",
+          "S5",
+          "A1"
+        ]
+      },
+      "result": "All 64 and 256 conditional joint cells and single-source marginals passed. Maximum errors 5e−16 and 2.22e−16. Independent integration gives forced minus allowed costs 0.078427124746 for four coarse, 0.015563483298 and 0.044772103279 for three refined. TV bounds divide by cost ranges 2,1,2. Does not verify the continuous construction by itself."
+    },
+    {
+      "id": "T2",
+      "hypothesis": "Independence of the source blocks might compose equally well for sectors and angles once the outcomes factor, or the apparent obstruction may assume conditional independence.",
+      "method": "Analytic and adversarial check. Allow all conditional couplings. Compare rank and majority kernels against exact binary calibration, all loss moments, independent flips and equal-setting symmetry. Use a second signed-uniform calculation and an explicit conditional-product escape. Inspect the nearest binary feasibility condition for equivalence.",
+      "command": "Check composition.md reductions and kernels by hand, then comparison.md signed-uniform integral and equation (8) substitution.",
+      "status": "observed",
+      "result": "A2 proves feasibility through two full or three sector sources with conditional product cells. Three full sources fail even with arbitrary conditional outcome dependence. Signed-uniform requirement 3(π/4−1/2) exceeds 13/16. Four sector sources fail the parity count. Fair independent X fails for the pair. Matching corrections restore every cell. Conditioning independence on s instead permits every n. A3 identifies the known no-trade inequality and limitations.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "A2",
+        "A3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "status": "provisional",
+      "text": "For four common uniform optical settings, unconditionally independent hidden source angles with the conditional law (3.25) and signs (3.19) can reproduce product ideal outcome tables for at most two emissions, attained. For the eight integrated sign sectors the maximum is three. One binary split per sector restores the two-source ceiling. For three sources the full-law joint angle TV from product is at least 0.02238605163, even without requiring product outcomes.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S8",
+        "S9",
+        "T1",
+        "T2",
+        "A2",
+        "A3"
+      ],
+      "limits": "An idealized preparation test with identical settings. Independence of the source angles before conditioning is additional and hidden. Conditional independence instead works for any number. The TV bound is not asserted sharp. The binary posterior obstruction mechanism is known. No novelty or unrestricted CAI claim."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "files/compose.py",
+      "description": "Finite-volume integration of the two-source kernel, direct three-source sector tables and vote bounds",
+      "sha256": "71cd8336b19b6957ddd6735c4a54fa3ce6dee23976cf4b36bf25035bdfb9b4a7"
+    },
+    {
+      "id": "R838db3a4eff4",
+      "path": "files/result-R838db3a4eff4.txt",
+      "description": "Standard output of T1",
+      "sha256": "2fcac09be4e2d2d1bf26e8ad8d74665b4b0bb4cc507d537cba6cbb401e52d6bf"
+    },
+    {
+      "id": "A2",
+      "path": "files/composition.md",
+      "description": "Proof, resolution control, common-bit errors and physical restrictions",
+      "sha256": "3365dae39a5b0f87b7e5602fd39fbba7a8286fa60bdfe6624bf4f354d11dfef2"
+    },
+    {
+      "id": "A3",
+      "path": "files/comparison.md",
+      "description": "Primary evidence, equivalent posterior result, limits, independent derivations and hostile checks",
+      "sha256": "7ef6133a192ff3f576ede7fb32d3c5e727e33db33d9f2da6be6d71868348833f"
+    },
+    {
+      "id": "A4",
+      "path": "files/replay.md",
+      "description": "Reproduction guide for C1",
+      "sha256": "c36936ff9de27e596b450ea059392dbaf80dd24e20b771e8a8f605bf0fdb7070"
+    }
+  ],
+  "links": [
+    {
+      "from": "C1",
+      "to": "A4",
+      "relation": "replay:guide",
+      "note": "Independent checks and the distinction between integrated and continuous laws."
+    },
+    {
+      "from": "T1",
+      "to": "T2",
+      "relation": "checks",
+      "note": "Direct angle integrals and enumeration check rank averaging, sector coupling and vote gaps."
+    }
+  ],
+  "history": [
+    {
+      "event": "Opened",
+      "detail": "How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?",
+      "time": "2026-12-29T16:18:40+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S1 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T16:19:13+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S2 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T16:19:14+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S3 · Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "time": "2026-12-29T16:19:14+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S4 · Ontology in quantum mechanics",
+      "time": "2026-12-29T16:19:22+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S5 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T16:20:35+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S6 · Interpreting Quantum Mechanics",
+      "time": "2026-12-29T16:21:07+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S7 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T16:21:07+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A1 / files/compose.py",
+      "time": "2026-12-29T16:21:52+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T1",
+      "time": "2026-12-29T16:21:52+00:00"
+    },
+    {
+      "event": "Started T1",
+      "detail": "python3 -I compose.py",
+      "time": "2026-12-29T16:21:52+00:00"
+    },
+    {
+      "event": "T1 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:21:52+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T1 / observed",
+      "time": "2026-12-29T16:22:01+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A2 / files/composition.md",
+      "time": "2026-12-29T16:23:07+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S8 · Superdeterministic hidden-variables models II: conspiracy",
+      "time": "2026-12-29T16:23:33+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S9 · Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "time": "2026-12-29T16:23:33+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A3 / files/comparison.md",
+      "time": "2026-12-29T16:24:35+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A4 / files/replay.md",
+      "time": "2026-12-29T16:24:35+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T2",
+      "time": "2026-12-29T16:24:35+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C1",
+      "time": "2026-12-29T16:24:35+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links replay:guide, checks",
+      "time": "2026-12-29T16:24:35+00:00"
+    }
+  ],
+  "omissions": [],
+  "rights": "No reuse license specified.",
+  "id": "d1eb92b413de477e96590f8331e1436b",
+  "question": "How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?"
+}

@@ -1,0 +1,73 @@
+{
+  "format": "pet-theory-pack-1",
+  "id": "edc3de823c56451596dd9b1d698e33b8",
+  "interest": "Can the proposed 0.05 conditional covariance cost be met on the exact eight sectors in E, and does it survive a change of angular resolution?",
+  "status": "paused",
+  "next": "F completed the E:A6 follow-up. F:C1 and F:C2 are provisional. A new investigator can check the fixed-law midpoint contrast from the stored definitions alone, including all 256 selector-specific pools. For a further research question, fix the conditioning register from an independently specified physical mechanism and test whether its assumptions imply either imposed cap. No authority to launch or download carries over.",
+  "programme": "programme.json",
+  "programme_sha256": "c96a4d14216ed17ee5ef161c3005c3e7dd319400fef13747c0e3d0cd77b619d1",
+  "paths": [
+    {
+      "id": "A",
+      "question": "Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?",
+      "status": "paused",
+      "remaining": "W9 p.78 does not say that the filter state ensemble retains Malus probabilities given a,b,c. The obstruction is conditional. Calibration after pooling the remote setting, implementability, and field relevance remain open. No formal independent novelty review.",
+      "next": "Reopen A if a source or dynamical argument fixes both conditional Malus marginals in the pair ensemble and the fixed-weight result adds an inference beyond prior bounds. For a separate child of A, retain (3.26) and require Malus only given a,c or b,c with the remote setting integrated using its conditional law. Seek an explicit coupling giving all four ideal cells almost everywhere or a separating integral inequality. The sign control alone fails even this pooled calibration.",
+      "units": 1,
+      "study": "paths/A/research.json"
+    },
+    {
+      "id": "B",
+      "question": "Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?",
+      "status": "continue",
+      "remaining": "Exact angles, uniform devices, ideal tables, fixed signs and engineered stationary weights. Neither budget is an observed Bell statistic. No physical law fixing these budgets, unrestricted CAI consequence or proof of smallest partition. No formal independent challenge or novelty review.",
+      "next": "Keep C3 provisional. Test whether a physically justified restriction on stationary device preparations in this same optical model limits D or U independently of the Bell tables and discriminates between the eight-sector and full-law predictions. Check the 0.0026914457 gap against finite realization errors. Pause if only chosen weights give the restriction. Require separate challenge and novelty check before promotion.",
+      "units": 2,
+      "study": "paths/B/research.json"
+    },
+    {
+      "id": "C",
+      "question": "With W9 (3.26), can both filters obey Malus after pooling only the remote setting, while every setting pair retains all four ideal cells?",
+      "status": "paused",
+      "remaining": "The filter reading is an assumption. No independent physical identification of c, dynamics for the shared bit, stability across preparations, sharp cost or testable difference in ordinary Bell data. No formal independent novelty review. The published filter chapter remains unchecked.",
+      "next": "Weigh queued B against W9 p.44 and W30 (3–4). Reopen C if a physical preparation or CAI rule fixes c and the filter ensemble across setting changes. Test whether that constraint excludes the relabeling and produces a distinct prediction or rules out a specified mechanism.",
+      "units": 1,
+      "study": "paths/C/research.json"
+    },
+    {
+      "id": "D",
+      "question": "How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?",
+      "status": "paused",
+      "remaining": "Identical settings and independent ontic source blocks are extra assumptions. Conditional independence given settings permits every n. Bell data alone cannot check the hidden TV. No physical independence argument, general CAI claim, sharp TV optimum, formal challenge or novelty check. The new mathematical prior is inspected online but unpinned because shared registration rejected the unit flag.",
+      "next": "Reopen if a specified CAI preparation supports the common readout and a quantitative bound on joint source dependence. Check whether three-site vote TV plus summed local calibration and parity disagreement errors is below 0.02238605163. Pairwise field decay alone cannot certify this. Prefer a direction with a preparation fixed by the physics over further tuning of this witness. Cite W47 directly before any future challenge.",
+      "units": 1,
+      "study": "paths/D/research.json"
+    },
+    {
+      "id": "E",
+      "question": "Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?",
+      "status": "paused",
+      "remaining": "Assumed hidden conditional odds. No physical scale inferred. Sharp residual covariance cost open. See E:A6 for the resolution of the last question in E:A5.",
+      "next": "At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization.",
+      "units": 1,
+      "study": "paths/E/research.json"
+    },
+    {
+      "id": "F",
+      "question": "At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?",
+      "status": "paused",
+      "remaining": "Solo exploratory work. No sharp eight-sector minimum, independent challenge, physical preparation fixing the hidden source or covariance cap, or implication for general CAI or empirical Bell data. No access to original W9 pages here.",
+      "next": "Reopen only with fresh authority for independent challenge of the fixed-law midpoint reversal at k=11/5. Starting from B:A2 and E:A5–6, certify the sector inequality without symmetry and reconstruct the 64×16 midpoint table with exact radical arithmetic. Test all cells, directed flips and 256 (s,I) pools. Sum each pair within each R,I before recomputing posteriors. Require fine γ≤1/20 and merged γ>1/20 on the same weights. A failing constraint defeats that witness, a valid 64×8 law at or below 1/20 refutes C1. Keep the physical applicability question separate.",
+      "units": 1,
+      "study": "paths/F/research.json"
+    }
+  ],
+  "discovery_claims": [],
+  "questions": [],
+  "outputs": [
+    "index.html",
+    "report.pdf",
+    "library.json",
+    "library.html"
+  ]
+}

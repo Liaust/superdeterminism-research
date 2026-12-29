@@ -1,0 +1,33 @@
+\section{A universal lower bound}\label{sec:lower}
+\begin{proposition}[Affine constraint]\label{prop:affine}
+Every exact $\rho\in\Rpair$ satisfies
+\[
+ L(\rho)+1.618686\,D(\rho)\ge0.908316.
+\]
+\end{proposition}
+
+The decimals in this proposition are terminating rationals. The claim is not a numerical fit to sampled models. It follows by mapping every admissible continuum law to a feasible point of a finite relaxation and applying a rational dual certificate. Appendix~\ref{app:lower} gives that map and proves the necessary constraints. We summarize the stages here because the passage from continuum laws to a finite certificate is essential to its meaning.
+
+First, convex averaging over target-preserving hidden and setting symmetries yields a more symmetric representative without increasing either resource. Folding the hidden and setting angles gives a kernel on a square torus. The full target law fixes its diagonal slice identity; pairwise independence fixes integrated marginal identities. No assumption that the original density is smooth or constant on grid cells is made.
+
+Second, integrate this kernel over the two triangles of every grid cell. Positivity and mass constraints are exact. Integrating over diagonal strips gives the target equations; integrating the pairwise identities gives exact finite marginal equations. These are integrated masses, not point samples requiring a quadrature approximation. A physical setting increment gives a discrete variation constraint by integration over the same triangles. A further signed relative-BV estimate controls a diagonal orientation constraint. Its geometric constant has antecedents in anisotropic Cheeger problems~\cite{ref28,ref29}; the appendix proves the form used here, including the relative boundary convention. We do not claim that constant or its extremal polygon as a new discovery.
+
+Third, diameter constraints compare averaged hidden distributions and their subsets. These inequalities retain information about common hidden coordinates across setting pairs. They do not follow merely by prescribing outcome probabilities independently at finitely many settings. The resulting relaxation has a scalar sensitivity variable and a dependence parameter. Every continuum law with finite sensitivity satisfies its inequalities, so its finite optimum is a lower bound on the continuum problem. Infinite-sensitivity laws satisfy the conclusion trivially.
+
+Finally, the stored dual vector proves the finite inequality by exact weak duality. The verifier checks signs and every column inequality in rational arithmetic before evaluating the bound. The relaxation has $14\,305$ columns; no unchecked optimizer output is used as a proof premise. In the certificate's scaled form, $Q=2\,000\,000\,001\,157$ and the sum of absolute diameter prices is $158\,914\,047\,242$. The physical normalization and an enclosing value of $\pi$ give the conservative rational inequality stated in Proposition~\ref{prop:affine}. Appendix~\ref{app:lower} records the full scaling and row definitions; \texttt{verification/inputs/dt2-dual.json} contains the finite vector.
+
+\subsection{Relation to familiar diameter bounds}
+At four settings, Hall's deterministic-local bound gives $D\ge(\sqrt2-1)/3$ for the maximal CHSH target~\cite{ref14}. A setting metric can also be substituted into observer-dependent bounds~\cite{ref4}: a conditional-law change across angular gap $\alpha$ is at most $\min\{D,L\alpha\}$. Those are useful necessary conditions, but they do not automatically encode all the continuum marginal and geometric constraints used above.
+
+There is a direct distinction at the budgets of interest. The point
+\[
+ (D,L)=\left(\frac{87}{400},\frac{1111}{2000}\right)
+\]
+satisfies the directly capped Hall/Friedman scalar envelopes described below, but violates~\eqref{eq:affine-main} by $0.000751795$. This is a non-implication between particular necessary inequalities, not a feasible hidden-variable model.
+
+For completeness, let $0\le\alpha\le\beta\le\pi/2$ be the two physical angular gaps of a quartet, and put $x=\min(D,L\alpha)$ and $y=\min(D,L\beta)$. The direct two-observer envelope is
+\begin{equation}\label{eq:quartet-envelope}
+ Q\le2+\min\{2(x+y+\min(x,y)),2\},\qquad
+ Q=2\sqrt{1+|\sin2\alpha\sin2\beta|}.
+\end{equation}
+One has $Q-2\le2\alpha$ and $Q-2\le2(\sqrt2-1)$. If $L\alpha\ge D$, the first allowance in braces is $6D$. Otherwise it is at least $4L\alpha$. Thus every $D\ge(\sqrt2-1)/3$ and $L\ge1/2$ satisfies this whole scalar family. The displayed point does. This argument does not rule out obtaining the present result by stronger combinations of established Bell methods with the additional continuum constraints. It identifies which direct scalar consequence is insufficient.

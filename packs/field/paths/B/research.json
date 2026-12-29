@@ -1,0 +1,736 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 43 · §3.6.1 after (3.23), (3.25–26), Fig. 5 · 1405.1548v3 PDF pp.39,42–45 (3.13,18–26), Fig.5 and §3.6.2",
+      "note": "Use conditional law only at four optical settings, with (3.19) signs. The continuous setting prior of (3.26) is replaced. Distant generators motivate a check, without specifying the full device law. (passage SHA-256 bc2788e3093814f53ec0f9841645cb40961343e292572e59a46d28e98ba5d5bb)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S2",
+      "title": "Superdeterministic hidden-variables models II: conspiracy",
+      "locator": "PDF p. 3 · §II Fig. 1 and (3–4), cf. (2) p.2 · 2003.12195v5 PDF pp.2–3 (2–4), p.5 (10–12), p.7 (16–20), pp.10–11",
+      "note": "Full-record equality covers unused settings. The simplex count and assumptions for the subensemble argument differ from constrained stationary reweighting. Use optical axes instead of the spin example. (passage SHA-256 774f789f12e687f958c57d08b2e2cceda933b1ede3a0eebe87b20856cc619629)",
+      "url": "https://doi.org/10.1098/rspa.2020.0214",
+      "sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    },
+    {
+      "id": "S3",
+      "title": "Superdeterministic hidden-variables models I: non-equilibrium and signalling",
+      "locator": "PDF p. 5 · §II before and around (2–4), cf. p.4 · 2003.11989v4 PDF p.5 §II (2–4)",
+      "note": "Changes across devices under nonequilibrium and distinction between formal and causal signalling. (passage SHA-256 e87c0c996d4bf62852d9e2792db878b4d18106ddad093dce9db041f5cb6398d7)",
+      "url": "https://doi.org/10.1098/rspa.2020.0212",
+      "sha256": "cc6bf22b155f7ad2ebfef5e1cb68f12576530964585557c2e01a41962eafc0d4"
+    },
+    {
+      "id": "S4",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 22 · (2.4–5), cf. (2.3) p.21 · 1405.1548v3 PDF p.22 (2.4–5)",
+      "note": "Reversible step permutes ontological states. No stationary probability law over the cycles specified by this requirement. (passage SHA-256 75909a209486371f6676356c9356548f29d141ae6c729ea4909ee553a4d78153)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S5",
+      "title": "Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "locator": "PDF p. 13 · §5, printed p.12, rotation and vector-potential example · 2103.04335v3 PDF p.13 §5 before and after the paragraph on rotations",
+      "note": "Include the actions choosing the settings in the dynamics. The field option need not admit the shared photon angle. (passage SHA-256 cbd8af0cbf319839e86fc9fe5a73e340371bb8d8c5e7e40855e980fbd935c06c)",
+      "url": "https://arxiv.org/abs/2103.04335v3",
+      "sha256": "e57d5588fe48876c27027ce173f63d360bbc507b50dad7392a15bdd7fec2a924"
+    },
+    {
+      "id": "S6",
+      "title": "Determinism, superdeterminism, and measurement independence in Bell-type setups",
+      "locator": "2612.04518v1 PDF pp.17–18 Fig.5 and (97–104)",
+      "note": "CHSH varies with resource/question correlations. Varying the pooled CHSH alone would be a weak distinction.",
+      "url": "https://doi.org/10.48550/arxiv.2612.04518",
+      "sha256": "541be574c1305fa73bc7571bf50e92da9428f58f15a79ffe559ceec6c800cc57"
+    },
+    {
+      "id": "S7",
+      "title": "Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "locator": "2007.11903v1 PDF p.10 §E (55–57)",
+      "note": "The complete state determining a setting differs from the outcome-relevant angle. Conditional TV here concerns that coarse source only.",
+      "url": "https://doi.org/10.1103/physreva.102.052228",
+      "sha256": "3e41b3ef346e2a331a4c423c18164cde5fde06fa97084cd3dd304581fab16772"
+    },
+    {
+      "id": "S8",
+      "title": "From statistical dependence to the space of possible superdeterministic theories",
+      "locator": "2509.23047v1 PDF pp.21–23, setup A/B rotation discussion",
+      "note": "One may lack access to a representative ensemble after a change of apparatus. Our comparisons are mathematical preparations, with no free intervention assumption.",
+      "url": "https://doi.org/10.1007/s13194-025-00693-x",
+      "sha256": "01bf6c356bc10f3a039de8183921a644f9d1c4f8fd6dec057ba98719feb0f068"
+    },
+    {
+      "id": "S9",
+      "title": "Explicit Construction of Local Hidden Variables for Any Quantum Theory Up to Any Desired Accuracy: Version 4",
+      "locator": "Version 4 (2022), public Springer preview, abstract only",
+      "note": "Describes the realistic initial-state premise. Full argument and revisions inaccessible here. The detailed S5 qualification is v3 only.",
+      "url": "https://doi.org/10.1007/978-3-030-99642-0_13"
+    },
+    {
+      "id": "S10",
+      "title": "Superdeterministic hidden-variables models II: conspiracy",
+      "locator": "PDF p. 9 · §IV Fig.4 and (24), cf. pp.7–8 (11),(21) · 2003.12195v5 PDF pp.7–9 inc. (24) and p.11 on (11)",
+      "note": "Entropy of a postulated subensemble label with a sequence prior differs from TV of the coarse source against selector pooling conditional on actual raw outputs. (passage SHA-256 9229fc002d9bf56faf107d184f5ccad12aa3fefcd17475c642c044807f1dcd2c)",
+      "url": "https://doi.org/10.1098/rspa.2020.0214",
+      "sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    },
+    {
+      "id": "S11",
+      "title": "Superdeterminism without Conspiracy",
+      "locator": "Universe 10 (2024), 47, public HTML abstract and Fig.1 caption",
+      "note": "Distinguishes nominal and exact directions and restricts interventions. Our signs refer to fixed exact directions without that model. Only the abstract and figure context checked.",
+      "url": "https://doi.org/10.3390/universe10010047"
+    },
+    {
+      "id": "S12",
+      "title": "Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "locator": "2007.11903v1 PDF pp.4–6 (13–14,18–19,25,28), Table I and caption",
+      "note": "One losing pair per hidden label with conditional mass p on the loss and (1−p)/3 elsewhere, uniform priors and possible common outcome flip. Compare after pooling selectors. The causal classification and mutual-information optimum are distinct from the present TV problem.",
+      "url": "https://doi.org/10.1103/physreva.102.052228",
+      "sha256": "3e41b3ef346e2a331a4c423c18164cde5fde06fa97084cd3dd304581fab16772"
+    },
+    {
+      "id": "S13",
+      "title": "Bell–CHSH Under Setting-Dependent Selection: Sharp Total-Variation Bounds and an Experimental Audit Protocol",
+      "locator": "Publisher HTML, 23 Jan 2026, §4.2 (12–13), proof and Remark 4, §4.3 (14)",
+      "note": "Reference-law TV inequality on a CHSH quartet. Use its algebra after conditioning on raw outputs varying on both wings. No assumption of actual acceptance or measurement independence for the device records.",
+      "url": "https://doi.org/10.3390/quantum8010008"
+    },
+    {
+      "id": "S14",
+      "title": "Superdeterministic hidden-variables models II: conspiracy",
+      "locator": "arXiv 2003.12195v5 PDF pp.5,7–8,11, equations (11–12), §IV restriction and concluding discussion",
+      "note": "At fixed chosen devices and selected settings, (11) drops the unused outputs. (12) also removes the selector label. Their entropy argument explicitly depends on (11). Here the quantitative relaxation is a new choice applied to a coarse angle.",
+      "url": "https://doi.org/10.1098/rspa.2020.0214",
+      "sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "hypothesis": "In the specified reversible realization, every calibrated stationary reweighting preserving any three raw outputs with source and selectors preserves all same-setting outcome tables.",
+      "method": "Exploratory construction with fixed checks before execution. Use a=(0,π/4), b=(π/8,−π/8), W9 integrated over eight sectors. Normalize 64 equiprobable records and compare each of 16 tables per setting with every peer. Check device swaps, four omitted-output margins, half-period pairing via unbiasedness, pooled sector masses and CHSH at all 16 fixed selector and unused pairs. Test zero, half and maximal parity amplitudes. One discrepancy refutes. Verify local inverse and two-row transport. Product, selector pooling and separate selector-cost witnesses are controls outside the restricted reweighting family. Exact integer coefficients, zero tolerance. No simulation of relaxation.",
+      "command": "python3 -I records.py",
+      "status": "contradicted",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S10",
+        "A1",
+        "Rd4c9e9d9a3a1"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "Rd4c9e9d9a3a1",
+        "inputs": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S10",
+          "A1"
+        ]
+      },
+      "result": "64 supported records, 16 per setting. All 16 CHSH strata and pooled tables exact in baseline and both parity perturbations. Maximum same-setting TV 0, 0.1464466094 (all 512 atoms positive), 0.2928932188 (384 positive). Product S=2. Selector reset gives S=2.2071067812 from baseline and perturbations. Two calibrated control witnesses have D=0.0258883476 and 0.1187184335. Exact coefficients in receipt. Checked inverse on 32768 states and 262144 blank two-row transports."
+    },
+    {
+      "id": "T2",
+      "status": "observed",
+      "hypothesis": "The effect could be eliminated by selector independence, or the same selector cost might follow from the observed tables alone.",
+      "method": "Analytic comparison in A2. Use centered continuous intervals to rederive the finite signatures and the sharp TV ceiling. For ideal tables at every record replace the three-output matching constraint and test the event of loss on two varying wings, then the event of matching sector parity with W imposed. Exhibit paired densities saturating each bound. Compare S12 after pooling. See A3 for challenges.",
+      "command": "By hand follow A4, integrate l and g over each paired sector, check the sign of each density difference to its selector average and recombine the four variation patterns at fixed s.",
+      "result": "The two necessary and attainable selector TV minima are (√2−1)/16 with tables alone and (7√2−8)/16 with pooled W. Independent selectors fail both. At fixed s the control has masses p,m,m,m matching S12 Table I. The calibrated parity family separately admits every same-setting gap from zero to 1−1/√2. Rotation with the specified exchange and label symmetries removes table differences. Checked against T1 and two mathematical helpers. No independent physical implementation or priority determination.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Rd4c9e9d9a3a1"
+      ]
+    },
+    {
+      "id": "T3",
+      "hypothesis": "The proposed preparations attain the predicted D and U for every branch while preserving all ideal cells and the required pooled laws. The continuous endpoint requires strictly larger U than its sector proxy.",
+      "method": "Exploratory analytic design, fixed verification before execution. Enumerate 64 records, compute signs and both conditional TV distances directly. Compare pooled laws, all ideal cells, D and U. Test three fractions on each finite control with 1e-12 tolerance. For W9 use 16384 angular midpoints and cap parameters 0, 8/3, 3, 14/3, 5, 6, 9 and infinity. Require maximum absolute error below 2e-7 including individual pooled bin masses. A mismatch defeats this check. Lower bounds require separate proof.",
+      "command": "python3 -I frontier.py",
+      "status": "failed",
+      "evidence": [
+        "S1",
+        "S2",
+        "S12",
+        "S13",
+        "S14",
+        "A5",
+        "R4218f39bae41"
+      ],
+      "receipt": {
+        "exit": 1,
+        "python": "3.13.15",
+        "output": "R4218f39bae41",
+        "inputs": [
+          "S1",
+          "S2",
+          "S12",
+          "S13",
+          "S14",
+          "A5"
+        ]
+      },
+      "result": "Exit 1. Interpret the output separately from execution status."
+    },
+    {
+      "id": "T4",
+      "hypothesis": "The discrepancy at cap parameter 9 is quadrature error. Splitting at formula changes gives all proposed costs, ideal cells and pooled bin masses within 1e-12.",
+      "method": "Keep the 64 records, optical signs, controls and parameter list from T3. Replace uniform midpoints with analytic integration of each sine and cosine between successive crossings at l/h = 8/3,14/3,6 and the cap parameter. Check by direct grouped distances, require absolute error below 1e-12. Verify signs inside each bin separately by hand.",
+      "command": "python3 -I split.py",
+      "status": "observed",
+      "evidence": [
+        "S1",
+        "S2",
+        "S12",
+        "S13",
+        "S14",
+        "A6",
+        "Re8bb6d3d8218"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "Re8bb6d3d8218",
+        "inputs": [
+          "S1",
+          "S2",
+          "S12",
+          "S13",
+          "S14",
+          "A6"
+        ]
+      },
+      "result": "All 17 comparisons passed, max error 9.02e-16. At D=0.1187184335 the exhibited U values are 0.0732233047 for sectors and 0.0839890873 for continuous W9. At cap 9 U=0.0746914851, resolving the 3.76e-7 midpoint discrepancy. The test checks attainment, not optimality."
+    },
+    {
+      "id": "T5",
+      "hypothesis": "Four fixed bins per sign sector suffice to reproduce all vertices of the continuous preparation bound.",
+      "method": "At the five vertices in A7, compute bin probabilities by direct trigonometric antiderivatives and allocate slack in bin order. Check all 64 records, loss, normalization and pooling at 1e-14 and both TV costs within 1e-12. Adjacent interpolation and optimality require the A7 proof.",
+      "command": "python3 -I refine.py",
+      "status": "observed",
+      "evidence": [
+        "S1",
+        "S4",
+        "S14",
+        "A2",
+        "A7",
+        "A8",
+        "R0ff02d251bd9"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R0ff02d251bd9",
+        "inputs": [
+          "S1",
+          "S4",
+          "S14",
+          "A2",
+          "A7",
+          "A8"
+        ]
+      },
+      "result": "All five vertices agree within 1e-12 using 32 source states. Each of 64 record laws meets the normalization, loss and fixed-selector pooling checks. No claim of minimal cardinality."
+    },
+    {
+      "id": "T6",
+      "hypothesis": "The eight sign sectors suffice to determine the sharp simultaneous selector and unused-output dependence limits for the continuous W9 law.",
+      "method": "Analytic check A7. Project and symmetrize without raising either cost. Use parity and excess above each conditional mean to derive three supporting inequalities. Match the bounds with nonnegative densities. Compare the sector and parity relaxations, W33 Table I and unrestricted label pool. A single feasible budget pair excluded by continuous W refutes sufficiency.",
+      "command": "Follow A10 step 4, A7 and the controls. At U=p/2 compare the last continuous segment with the parity endpoint. Check the three cut integrals before and after the 32-state projection.",
+      "status": "observed",
+      "result": "The analytic counterexample contradicts sufficiency. At U at most p/2 the continuous minimum D is 0.1214098792 versus 0.1187184335 in eight sectors. Four bins per sector suffice for all budgets. The extra conditions depend on unused outputs even with identical full-record ideal tables. The empirical status of the budgets remains open.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S7",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "A2",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "Re8bb6d3d8218",
+        "R0ff02d251bd9"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "status": "provisional",
+      "text": "For the four optical axes and uniform six-bit records in A2, a reversible local shift and copy model admits stationary reweightings preserving W9 after pooling, both selectors with any three raw channels and source, device exchange, pairing and every unused-pair CHSH score. The sharp same-setting outcome TV gap is 1−1/√2. Half the gap is attained with full finite support.",
+      "limits": "Added constraints isolate a four-channel dependence. This is initial-state transport with periodic recurrence. No dynamical origin, free intervention, universal CAI failure, or independent-input quantum realization of the conditioned endpoint is inferred. Extra rotation and label covariance removes the gap.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S8",
+        "S9",
+        "S11",
+        "S12",
+        "T1",
+        "T2",
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "id": "C2",
+      "status": "provisional",
+      "text": "Keeping the same signs, axes and uniform records, require ideal tables in every record instead of matching three-output marginals. The minimum mean TV from removing selector dependence of c given all raw outputs rises from (√2−1)/16 to (7√2−8)/16 when the pooled conditional law (3.25) is imposed. The control pools to Hall and Branciard Table I at the loss-label level. Both minima hold for the eight sectors and continuous angle.",
+      "limits": "The angle is a coarse source. This cost cannot be inferred from ideal tables alone. It assumes exact directions and the stated device distribution. Hidden zeros allowed. Neither a cost for a complete state nor a bound for unrestricted superdeterminism. No formal independent novelty check.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S7",
+        "S10",
+        "S12",
+        "T1",
+        "T2",
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "id": "C3",
+      "status": "provisional",
+      "text": "With the four optical settings, uniform six-bit records, ideal outcomes in every record and the pooled W9 (3.25) angle law, the sharp mean TV tradeoff in A7 has four linear segments before its floor. At the minimum selector dependence D=0.1187184335, unused-output dependence U must reach at least 0.0839890873. Eight sign sectors or matching parity alone allow 0.0732233047. A fixed 32-state source partition preserves the entire continuous lower frontier. Values rounded.",
+      "limits": "Dependences concern an angle conditional on raw outputs or on selected settings and selectors. Initial cycle weights are supplied. No dynamics selecting these costs, empirical access, general CAI consequence, minimal alphabet or novelty determination. T3 failed a midpoint tolerance. T4 and T5 use split integration and direct finite sums.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S7",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "A2",
+        "A7",
+        "A9",
+        "T4",
+        "T5",
+        "T6"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "files/records.py",
+      "description": "Exact sector integration, autonomous row gates and exhaustive record checks",
+      "sha256": "d2d8cc462bca96c005e29b155c69b796f1e6a3d9bc4d6af0d366946f24d76a9f"
+    },
+    {
+      "id": "Rd4c9e9d9a3a1",
+      "path": "files/result-Rd4c9e9d9a3a1.txt",
+      "description": "Standard output of T1",
+      "sha256": "af097aa2e39a1ed253b90d056b89055868b6307fd12b4c1aab20dfac38bf85d2"
+    },
+    {
+      "id": "A2",
+      "path": "files/derivation.md",
+      "description": "Local reversible ensemble, analytic gap, selector dependence bounds and continuum witnesses",
+      "sha256": "2aa207115646c4ac45de5289b0d45e6ca745bc5e59eaee95843d05b52792b42f"
+    },
+    {
+      "id": "A3",
+      "path": "files/checks.md",
+      "description": "Primary comparisons, search coverage, independent checks and hostile objections",
+      "sha256": "f1c6c7b489fdfc48a39f4421f38126d9796809ee5ec03e855f24faa7fc47499c"
+    },
+    {
+      "id": "A4",
+      "path": "files/reproduce.md",
+      "description": "Final reproduction guide for C1 and C2",
+      "sha256": "fc7030d3a5f1497e81f7f976944920a7597c65f9831f3eb7e7173e545a396abe"
+    },
+    {
+      "id": "A5",
+      "path": "files/frontier.py",
+      "description": "Independent optical sign evaluation, full-record TV comparisons and quadrature for the continuous frontier and three controls",
+      "sha256": "34e3d72f987c790a81be662a0a54998694fcaf4b807232c3269904a2d309ec57"
+    },
+    {
+      "id": "R4218f39bae41",
+      "path": "files/result-R4218f39bae41.txt",
+      "description": "Standard output of T3",
+      "sha256": "8104fb58844d00f2b9de37eb4da5a195cd3863b0ed0990611d1ebc932f0b0da6"
+    },
+    {
+      "id": "A6",
+      "path": "files/split.py",
+      "description": "Revised direct check with trigonometric integration split at branch crossings",
+      "sha256": "a507875ee4903759de5a3c265bfc360fa692ba8c0af88235e1e55261dddd5551"
+    },
+    {
+      "id": "Re8bb6d3d8218",
+      "path": "files/result-Re8bb6d3d8218.txt",
+      "description": "Standard output of T4",
+      "sha256": "ce96a89698bb3dd194179bbfcde7a1f84d568e56ae8017829ef32e278df39dfd"
+    },
+    {
+      "id": "A7",
+      "path": "files/tradeoff.md",
+      "description": "Continuum inequalities, attaining laws, finite reversible partition and rival controls",
+      "sha256": "821c0d3bb2d8aa06f1318e467656514e8a40c263c1fa00cf2bb5782093c43a72"
+    },
+    {
+      "id": "A8",
+      "path": "files/refine.py",
+      "description": "32-state check with bin antiderivatives, distinct allocation and grouping",
+      "sha256": "ad19ec795c6f7878864c1d525200aa00964d540c27d67185831cbce5e34d814e"
+    },
+    {
+      "id": "R0ff02d251bd9",
+      "path": "files/result-R0ff02d251bd9.txt",
+      "description": "Standard output of T5",
+      "sha256": "367b5da9e0d06818255ac7eb440e4c714191c021126be5393d9c633e6aaa62e1"
+    },
+    {
+      "id": "A9",
+      "path": "files/device-review.md",
+      "description": "Source comparison, bounded searches, adverse checks and scope",
+      "sha256": "2a645c1a5715af6778b112b919fd69af82c13e2d177bb5dfd2cd9d11d4625476"
+    },
+    {
+      "id": "A10",
+      "path": "files/device-replay.md",
+      "description": "Final reproduction and verification guide for C3",
+      "sha256": "11e6a88a46f9a8dc44085948b3141682f11e34a2cfff2381e761a5d9374f0b13"
+    }
+  ],
+  "links": [
+    {
+      "from": "T2",
+      "relation": "checks",
+      "to": "T1",
+      "note": "Independent analytic event bounds and centered-angle integration check the attaining sector cases."
+    },
+    {
+      "from": "C1",
+      "relation": "replay:guide",
+      "to": "A4",
+      "note": "Reproduce record and rotation checks."
+    },
+    {
+      "from": "C2",
+      "relation": "replay:guide",
+      "to": "A4",
+      "note": "Reproduce both selector minima and pooled equivalence."
+    },
+    {
+      "from": "C3",
+      "relation": "replay:guide",
+      "to": "A10",
+      "note": "Final verification of the tradeoff, controls and 32 states."
+    },
+    {
+      "from": "T4",
+      "relation": "checks",
+      "to": "T3",
+      "note": "Replace midpoint integration after a failed tolerance at j=9."
+    },
+    {
+      "from": "T5",
+      "relation": "checks",
+      "to": "T4",
+      "note": "Direct finite construction with bin antiderivatives and a different allocation."
+    },
+    {
+      "from": "T6",
+      "relation": "extends",
+      "to": "T2",
+      "note": "Introduce an unused-output budget at fixed selectors and settings, retaining ideal tables."
+    },
+    {
+      "from": "C3",
+      "relation": "extends",
+      "to": "C2",
+      "note": "The previously equal minima of D separate once U is constrained."
+    }
+  ],
+  "history": [
+    {
+      "event": "Opened",
+      "detail": "Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?",
+      "time": "2026-12-29T15:25:39+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S1 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T15:51:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S2 · Superdeterministic hidden-variables models II: conspiracy",
+      "time": "2026-12-29T15:51:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S3 · Superdeterministic hidden-variables models I: non-equilibrium and signalling",
+      "time": "2026-12-29T15:51:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S4 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T15:51:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S5 · Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "time": "2026-12-29T15:51:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S6 · Determinism, superdeterminism, and measurement independence in Bell-type setups",
+      "time": "2026-12-29T15:51:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S7 · Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "time": "2026-12-29T15:51:29+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S8 · From statistical dependence to the space of possible superdeterministic theories",
+      "time": "2026-12-29T15:51:29+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S9 · Explicit Construction of Local Hidden Variables for Any Quantum Theory Up to Any Desired Accuracy: Version 4",
+      "time": "2026-12-29T15:53:06+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S10 · Superdeterministic hidden-variables models II: conspiracy",
+      "time": "2026-12-29T15:53:28+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S11 · Superdeterminism without Conspiracy",
+      "time": "2026-12-29T15:53:28+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A1 / files/records.py",
+      "time": "2026-12-29T15:55:15+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T1",
+      "time": "2026-12-29T15:55:15+00:00"
+    },
+    {
+      "event": "Started T1",
+      "detail": "python3 -I records.py",
+      "time": "2026-12-29T15:55:15+00:00"
+    },
+    {
+      "event": "T1 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T15:55:16+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T1 / contradicted",
+      "time": "2026-12-29T15:55:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S12 · Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "time": "2026-12-29T15:56:50+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A2 / files/derivation.md",
+      "time": "2026-12-29T15:57:43+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A3 / files/checks.md",
+      "time": "2026-12-29T15:57:43+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A4 / files/reproduce.md",
+      "time": "2026-12-29T15:57:43+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T2",
+      "time": "2026-12-29T15:58:09+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C1, C2",
+      "time": "2026-12-29T15:58:09+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links checks, replay:guide, replay:guide",
+      "time": "2026-12-29T15:58:09+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S13 · Bell–CHSH Under Setting-Dependent Selection: Sharp Total-Variation Bounds and an Experimental Audit Protocol",
+      "time": "2026-12-29T16:03:24+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S14 · Superdeterministic hidden-variables models II: conspiracy",
+      "time": "2026-12-29T16:03:47+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A5 / files/frontier.py",
+      "time": "2026-12-29T16:06:35+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T3",
+      "time": "2026-12-29T16:06:35+00:00"
+    },
+    {
+      "event": "Started T3",
+      "detail": "python3 -I frontier.py",
+      "time": "2026-12-29T16:06:35+00:00"
+    },
+    {
+      "event": "T3 failed",
+      "detail": "Exit 1. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:06:39+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A6 / files/split.py",
+      "time": "2026-12-29T16:07:07+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T4",
+      "time": "2026-12-29T16:07:07+00:00"
+    },
+    {
+      "event": "Started T4",
+      "detail": "python3 -I split.py",
+      "time": "2026-12-29T16:07:07+00:00"
+    },
+    {
+      "event": "T4 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:07:07+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T4 / observed",
+      "time": "2026-12-29T16:07:22+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A7 / files/tradeoff.md",
+      "time": "2026-12-29T16:10:03+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A8 / files/refine.py",
+      "time": "2026-12-29T16:10:03+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T5",
+      "time": "2026-12-29T16:10:03+00:00"
+    },
+    {
+      "event": "Started T5",
+      "detail": "python3 -I refine.py",
+      "time": "2026-12-29T16:10:03+00:00"
+    },
+    {
+      "event": "T5 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:10:03+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T5 / observed",
+      "time": "2026-12-29T16:10:09+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A9 / files/device-review.md",
+      "time": "2026-12-29T16:11:02+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A10 / files/device-replay.md",
+      "time": "2026-12-29T16:11:02+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T6",
+      "time": "2026-12-29T16:11:26+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C3",
+      "time": "2026-12-29T16:11:26+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links replay:guide, checks, checks, extends, extends",
+      "time": "2026-12-29T16:11:26+00:00"
+    }
+  ],
+  "omissions": [],
+  "rights": "No reuse license specified.",
+  "id": "17205559423d4ecebf268c2462fce583",
+  "question": "Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?"
+}

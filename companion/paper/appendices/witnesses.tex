@@ -1,0 +1,693 @@
+\section{The two exact witnesses}
+\label{app:witnesses}
+
+This appendix gives the analytic implications used by the finite certificates.
+All densities are with respect to Lebesgue measure on the circle of length
+$\pi$; total variation is half the $L^1$ distance.  A dimensionless,
+$\pi$-periodic kernel $F$ represents the physical density
+$F(2(a-c),2(b-c))/\pi$.  The threshold-coordinate version used below has
+both arguments shifted by $-\pi/2$.  Neither convention changes the
+normalization factors.
+
+The two exact inputs in the companion release are:
+\begin{quote}\small\ttfamily
+verification/inputs/witness-second.json\\
+verification/inputs/source-kernel.json
+\end{quote}
+The former specifies $100$ rational triples $(k,l,b_{kl})$; the latter
+specifies an integer $128\times128$ matrix and its common denominator.
+Their full byte identities are given in the release manifest.  These files,
+together with the formulas below, define the witnesses.  Numerical primitive
+tables and optimizer outputs are not part of their definitions.
+
+\subsection{An exact kernel with small dependence}
+\label{app:upper-small-construction}
+
+On $[-\pi/2,\pi/2]$, extended with period $\pi$, put
+\begin{align}
+ W(t)&=t^2+\frac12-\frac{\pi^2}{4}+\frac{3\pi}{4}\cos t,
+ &q(t)&=\sum_{k=1}^4 b_k\bigl(\cos(2kt)-(-1)^k\bigr),\label{app:upper-base}\\
+ G_4&=W+q,& H_4&=q'/2,\notag\\
+ (b_1,b_2,b_3,b_4)&=
+ \left(\frac{\pi^2}{6}-\frac{469}{250},\frac2{25},-\frac3{100},\frac7{500}\right).
+ \notag
+\end{align}
+Define
+\begin{align}
+ F_4(t,s)&=1+\cos(2t)G_4(s)+\cos(2s)G_4(t)
+             +\sin(2t)H_4(s)+\sin(2s)H_4(t),\notag\\
+ E_k(t)&=\cos(2kt)+\cos(2(k+1)t),\qquad O_l(t)=\sin(2lt),\notag\\
+ \Phi_{kl}(t,s)&=\frac{E_k(t)O_l(s)+O_l(t)E_k(s)}{4(k+l+1)},\notag\\
+ F^\dagger(t,s)&=F_4(t,s)+\sum_{k,l=1}^{10}b_{kl}
+       (\partial_t+\partial_s)\Phi_{kl}(t,s),\label{app:upper-dagger}\\
+ \rho^\dagger_{ab}(c)&=\pi^{-1}F^\dagger(2(a-c),2(b-c)).\notag
+\end{align}
+The subscripted functions $G_4,H_4$ are used only in this construction;
+the repaired histogram $G,H$ below is a different kernel.
+
+\begin{lemma}[Exact identities]
+\label{app:upper-null-identities}
+If $F^\dagger$ is nonnegative, it defines an exact model with rotation
+covariance, exchange symmetry and both pairwise uniform marginals.
+\end{lemma}
+\begin{proof}
+All terms are symmetric in $t,s$.  Their common $\pi$ period makes the
+hidden shift $c\mapsto c+\pi/2$ preserve the density and flip both
+responses.  Thus both output means vanish.  Folding the kernel arguments
+does not fold the responses, which remain $\operatorname{sign}\cos t$
+and $\operatorname{sign}\cos s$ with period $2\pi$.
+
+First set $q=0$ and omit the potentials.  Direct integration gives
+$\pi^{-1}\int W=2-\pi^2/6$ and $\int W(t)\cos(2t)\,dt=0$;
+the sine integral is zero by parity.  The diagonal mean of the kernel is
+therefore one.  Here is a Fourier verification of its correlation, including
+all setting differences.  For $S(t)=\operatorname{sign}\cos t$, use
+$2\pi$-periodic coefficients.  For positive odd $j$,
+\[
+ S_j=\frac2\pi\frac{(-1)^{(j-1)/2}}j,\qquad S_{-j}=S_j,
+ \qquad (S\cos2t)_j=-\frac{j^2}{j^2-4}S_j;
+\]
+all even coefficients vanish.  Let $Q$ be the even, anti-periodic extension
+of $\pi^2/8-t^2/2$ from the central interval.  Its derivative is continuous
+at the joins and $-Q''=S$, so $Q_j=S_j/j^2$.  Since
+\[
+ SW=\frac12S-2Q+\frac{3\pi}{4}\cos t,
+ \qquad (SW)_j=\frac{j^2-4}{2j^2}S_j
+                       +\frac{3\pi}{8}\mathbf1_{j=\pm1},
+\]
+the diagonal correlation has coefficient
+$S_j^2+2(S\cos2t)_j(SW)_j$.  This is $1/2$ at $j=\pm1$ and
+zero otherwise.  The products of these $L^2$ coefficient sequences are
+absolutely summable.  Their continuous cross-correlations consequently
+give $\cos\theta$ at every offset $s=t+\theta$.
+
+The $q$ perturbation along such a diagonal is
+\[
+ \frac12\frac{d}{dt}
+  \{\sin(2t)q(t+\theta)+\sin(2(t+\theta))q(t)\}.
+\]
+Its ordinary integral vanishes by periodicity.  Split its signed integral
+at the response thresholds.  At each endpoint the displayed primitive
+vanishes, since both $q$ and $\sin(2t)$ vanish at a threshold in their own
+argument.  Thus the correlation is unchanged.  Every $\Phi_{kl}$ likewise
+vanishes whenever either argument is a response threshold.  Its diagonal
+derivative has zero ordinary and product-sign integrals by the same argument,
+including coincident thresholds.  Normalization and the correlation are
+therefore exact.  The vanishing means then give all four probabilities
+$[1+uv\cos2(a-b)]/4$.
+
+Finally $\sum_k(-1)^k b_k=2-\pi^2/6$, so $G_4$ has mean zero;
+$H_4$ has mean zero by oddness.  Each $E_k,O_l$ has mean zero.
+Integrating $F^\dagger$ in either argument therefore gives $\pi$.
+As a physical setting traverses its length-$\pi$ circle, the doubled
+argument traverses two periods: hence
+$\int\rho^\dagger_{ab}(c)\,db=\int\rho^\dagger_{ab}(c)\,da=1$.
+\end{proof}
+
+\paragraph{Positivity and the first-derivative bound.}
+Only $W$ has a derivative seam; it is continuous there.  Thus
+$F^\dagger$ is a continuous, piecewise smooth kernel with bounded first
+derivatives.  The verifier \texttt{verify\_second.py} covers
+$(r,z)\in[0,\pi/2]^2$ for
+$t=\pi/2-r$, $s=\pm(\pi/2-z)$.  Joint reflection supplies the other
+signs.  At $r=z=0$ the kernel is exactly zero.  On
+$[0,\pi/16384]^2$ both inward partial derivatives exceed $1/2$, giving
+$F^\dagger\ge(r+z)/2$.  Every other accepted box has strictly positive
+interval lower bound.  Both smooth-piece second derivatives satisfy
+\begin{equation}
+ |F^\dagger_{tt}|<400,\qquad |F^\dagger_{ts}|<400.
+ \label{app:upper-hessian}
+\end{equation}
+These are exhaustive box enclosures, not bounds inferred from sampled
+minima.  Dyadic subdivision of the initial square produces $152593$
+accepted leaves, including one corner leaf, at maximum depth $17$.
+Their interiors are disjoint and their total area is $\pi^2/4$.
+Arb evaluates all closed boxes with outward rounding at $128$ bits;
+the trigonometric expressions are exactly those in
+\eqref{app:upper-base}--\eqref{app:upper-dagger}.  The corner integration
+and the cover therefore establish nonnegativity on the entire torus.
+
+The physical conversion for a smooth coordinate increment is
+\begin{equation}
+ L(\rho^\dagger)\le
+ \sup_\theta\frac1\pi\int_{-\pi/2}^{\pi/2}
+       |F^\dagger_t(t,t+\theta)|\,dt.
+ \label{app:upper-physical-speed}
+\end{equation}
+Indeed $\partial_a\rho=(2/\pi)F_t$, $dc=|dt|/2$, and the
+hidden circle traverses two kernel periods.  Half-$L^1$ total variation
+then gives the factor $1/\pi$.  The weak derivative and translation
+continuity justify this calculation across the fixed $W$ seam.  Exchange
+gives the same Bob bound; shortest coordinate paths give the global
+$d_1$ bound.
+
+For $n=8192$, evaluate $F_t$ on midpoint $t$ nodes and the $n$ offsets
+$\theta=j\pi/n$.  Enclose its one-dimensional factors by integer intervals
+at scale $10^6$; products and sums are then exact integers.  The largest
+enclosed average is
+\[
+ C_g=\frac{5033804159169249}{2048000000000000}.
+\]
+The diagonal derivative of $F_t$ is bounded by $800$ on each piece.
+The moving $s$ seam is continuous for $F_t$; its $t$ seam is at the fixed
+integration endpoints.  Thus midpoint quadrature costs at most
+$800\pi/(4n)$.  Changing the offset costs at most $400$ times its
+distance, so nearest-offset rounding costs $400\pi/(2n)$.  Consequently
+\begin{equation}
+ L(\rho^\dagger)\le C_g+\frac{800(22/7)}{4n}
+               +\frac{400(22/7)}{2n}
+ =\frac{37436629114184743}{14336000000000000}<2.612.
+ \label{app:upper-dagger-L}
+\end{equation}
+
+\subsection{A second-order diameter estimate}
+\label{app:upper-second-order}
+
+The following estimate is the reason a finite $512$-point calculation
+proves feasibility below $87/400$.  It retains the derivative seams and
+the corners introduced by an absolute value.
+
+\begin{proposition}[Diameter from a complete profile grid]
+\label{app:upper-diameter-interpolation}
+For $F=F^\dagger$, let $A_2,B_2$ bound, uniformly in $\theta$, the
+smooth-piece means
+\[
+ \frac1\pi\int|F_{tt}(x,x+\theta)|\,dx\le A_2,\qquad
+ \frac1\pi\int|(F_{tt}+2F_{ts}+F_{ss})(x,x+\theta)|\,dx\le B_2.
+\]
+Let $D_g$ enclose the largest midpoint total variation over all pairs
+of $N$ lattice diagonal profiles and all lattice relative shifts.
+Then
+\begin{equation}
+ D(\rho^\dagger)\le D_g+
+ \left(\frac{A_2+1/2}{4}+\frac{B_2+1}{8}\right)\frac{\pi^2}{N^2}.
+ \label{app:upper-D2}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Put $h=\pi/N$ and $f_{\alpha,\beta}(x)=F(x+\alpha,x+\beta)$
+on the length-$\pi$ circle.  The corresponding physical total variation
+is $\|f_{\alpha,\beta}-f_{\alpha',\beta'}\|_1/(2\pi)$.
+The potential part is smooth.  The baseline has only the derivative jumps
+\[
+ [F_t]_{t\text{ seam}}=-\frac\pi2\cos(2s),\qquad
+ [F_s]_{s\text{ seam}}=-\frac\pi2\cos(2t),
+\]
+because $W'(\pi/2-)=\pi/4$ and $W'(-\pi/2+)=-\pi/4$.
+The other first partial is continuous at each seam.
+
+For fixed $\beta$, the map $\alpha\mapsto f_{\alpha,\beta}$ is
+$C^1$ into $L^1$: differentiate away from finitely many moving seam
+points and use dominated convergence.  Integrating changes of its
+derivative first in $\alpha$ and then in $x$ gives smooth cost
+$\pi A_2|\Delta\alpha|$ and swept-seam cost at most
+$(\pi/2)|\Delta\alpha|$.  Its $L^1$ derivative is therefore
+$\pi(A_2+1/2)$-Lipschitz.  A Banach-valued function with
+$M$-Lipschitz derivative has linear-interpolation error at most
+$Mr(h-r)/2\le Mh^2/8$ inside an interval of length $h$; subtract
+the derivative at the evaluation point in the two endpoint integrals.
+Interpolating both coordinates costs at most
+$\pi(A_2+1/2)h^2/4$ per profile.  Each interpolant is a convex
+combination of four lattice laws.  Convexity of the norm, applied to
+the two interpolants, bounds their distance by the largest vertex-pair
+distance.  Summing the two interpolation errors and dividing by
+$2\pi$ gives the setting error $(A_2+1/2)h^2/4$.
+A common lattice translation reduces all these vertex pairs to the
+stated diagonal-profile/relative-shift enumeration and preserves its
+midpoint mesh.
+
+For the difference $v$ of two lattice profiles, the smooth integral
+of $|v''|$ is at most $2\pi B_2$.  Each profile has at most two
+derivative seams, each of size at most $\pi/2$.  Hence
+\[
+ \operatorname{Var}(v')\le2\pi(B_2+1).
+\]
+For $w=|v|$ one has
+$\operatorname{Var}(w')\le2\operatorname{Var}(v')$.
+For completeness, smooth $v$ periodically and apply
+$\phi_\delta(z)=\sqrt{z^2+\delta^2}$.  In
+$(\phi_\delta(v))''=\phi_\delta'(v)v''+
+\phi_\delta''(v)(v')^2$, the second term is nonnegative and its
+integral cancels the first term's integral by periodicity.  Thus the
+variation is at most $2\int|v''|$.  Convolution contraction and lower
+semicontinuity, first as $\delta\downarrow0$ and then as the smoothing
+width vanishes, give the asserted BV inequality without any assumption
+on the number or multiplicity of zeros.
+
+On a cell $[a,a+h]$ the midpoint Peano kernel is $(x-a)^2/2$ before
+the midpoint and $(a+h-x)^2/2$ after it.  It lies between zero and
+$h^2/8$ and has second distributional derivative
+$1-h\delta_{a+h/2}$.  The signed measure $D(w')$ has zero total
+mass on the circle, and positive mass at most
+$\operatorname{Var}(v')$.  Integration against this kernel gives
+\[
+ \int w-h\sum_iw(x_i)\le\frac{h^2}{8}\operatorname{Var}(v').
+\]
+This one-sided estimate includes seams and absolute-value corners
+inside cells.  Division by $2\pi$ gives hidden-quadrature error
+$(B_2+1)h^2/8$.  Adding the setting error proves
+\eqref{app:upper-D2}.
+\end{proof}
+
+To enclose $A_2,B_2$ directly from the coefficients, write
+\[
+ F=1+\cos(2t)W(s)+\cos(2s)W(t)+P(t,s)
+\]
+and expand the finite trigonometric polynomial as
+$P=\sum a_{pq}e^{2i(pt+qs)}$.
+Grouping $r=p+q$, Parseval and Cauchy--Schwarz give
+\begin{align*}
+ A_P&=\left[\sum_r\left(\sum_{p+q=r}4p^2|a_{pq}|\right)^2\right]^{1/2},\\
+ B_P&=\left[\sum_r\left(\sum_{p+q=r}4r^2|a_{pq}|\right)^2\right]^{1/2}.
+\end{align*}
+Indeed the absolute value of a coefficient at diagonal frequency $r$
+is bounded by the inner sum, independently of the offset.  The mean
+$L^1$ norm is at most its mean $L^2$ norm.  With
+$w_j=\pi^{-1}\int|W^{(j)}|$ on smooth pieces, it follows that
+\[
+ A_2=4w_0+w_2+A_P,\qquad B_2=8w_0+8w_1+2w_2+B_P
+\]
+are valid bounds.  The verifier \texttt{check\_second\_order.py}
+expands the exact potentials, encloses all finite coefficient operations,
+and bounds each $w_j$ by interval suprema on $128$ equal subintervals
+of $[0,\pi/2]$; parity supplies the other half.  At $160$ bits this gives
+\[
+ A_2\le\frac{86249894988707}{10^{12}},\qquad
+ B_2\le\frac{240656276164943}{10^{12}}.
+\]
+These bounds exclude the seam masses, which were included separately in
+Proposition~\ref{app:upper-diameter-interpolation}.
+
+The complete $N=512$ enumeration gives
+\[
+D_g=\frac{27583962918171}{128000000000000}.
+\]
+It uses outward integer
+intervals at scale $10^6$ for the factors of $F$, all ordered profile
+pairs, and relative shifts $0,\ldots,N/2$.  Negative shifts are recovered
+by swapping the profiles and cyclically reindexing the hidden sum.
+The code bounds every product and reduction in unbounded integer
+arithmetic before executing its fixed-width sums; none exceeds the
+signed $64$-bit range.  Substitution in \eqref{app:upper-D2}, with
+$\pi<22/7$, yields
+\begin{equation}
+ D(\rho^\dagger)\le
+ \frac{5586445577531817581}{25690112000000000000}<\frac{87}{400}.
+ \label{app:upper-dagger-D}
+\end{equation}
+Together with Lemma~\ref{app:upper-null-identities}, the positivity
+cover and \eqref{app:upper-dagger-L}, this is the required tight-budget
+feasibility statement.
+
+\subsection{An exact sector and marginal repair}
+\label{app:upper-repair-construction}
+
+Write the entries of \texttt{source-kernel.json} as
+$p_{ij}=n_{ij}/16384000000000000$, with indices modulo $128$.
+Exact integer checks establish positivity, row and column sums one,
+cyclic diagonal sums one, and
+$p_{ij}=p_{ji}=p_{i+64,j+64}$.  Average and fold by
+\begin{align}
+ \bar p_{ij}=\frac18\sum_{\alpha,\beta\in\{0,1\}}
+ \bigl(p_{i+64\alpha,j+64\beta}
+       +p_{-i-1+64\alpha,-j-1+64\beta}\bigr),\notag\\
+ B_{ij}=128\bar p_{i+32,j+32}\qquad(0\le i,j<64).
+ \label{app:upper-fold-source}
+\end{align}
+The companion binding file records the exact matrix $B$ and the nodal
+values below.  Put $h=\pi/64$ and let
+$F_0(t,s)=B_{ij}$ on $[ih,(i+1)h)\times[jh,(j+1)h)$, periodically
+extended.  Use threshold coordinates
+\[
+ t=2(a-c)-\pi/2,\qquad s=2(b-c)-\pi/2,\qquad
+ \rho^0_{ab}(c)=F_0(t,s)/\pi.
+\]
+The source has row, column and diagonal means one, is symmetric under
+exchange and simultaneous reflection, and has zero output means.
+
+For $0\le k\le64$ its actual correlator nodes are
+\begin{equation}
+ E_k=\frac1{64}\sum_{i=0}^{63}
+ \begin{cases} B_{i,i+k},&i+k<64,\\-B_{i,i+k-64},&i+k\ge64.
+ \end{cases}
+ \label{app:upper-source-nodes}
+\end{equation}
+Here the $k=64$ expression uses only the second case.  Let $E(\theta)$
+be their linear interpolation on $[0,\pi]$.  Intersecting a diagonal
+of offset $kh+rh$ with the source cells gives neighboring diagonal
+weights $1-r,r$.  The same intersection calculation with the product
+sign proves that $E$ is the actual continuous-setting correlator.
+The exact source checks give
+$E_0=1$, $E_{64}=-1$, $E_{64-k}=-E_k$, and strictly decreasing
+nodes.  These are rational source correlations, not imposed cosine nodes.
+
+At a setting pair with $\theta=2(b-a)\in[0,\pi]$, multiply the
+source density in response sector $\sigma=AB$ by
+$(1+\sigma\cos\theta)/(1+\sigma E(\theta))$.
+All noncollapsed sectors have positive source mass.  The two target/source
+ratios give the exact sector probabilities.  On the ordinary square
+$0<t,s<\pi$ this kernel is
+\begin{equation}
+ G(t,s)=F_0(t,s)w(|t-s|),\qquad
+ w(x)=\frac{1+\cos x}{1+E(x)},\quad w(0)=1,\quad w(\pi)=0.
+ \label{app:upper-sector}
+\end{equation}
+The difference in this formula is ordinary, not circular.  The opposite
+sector uses $w(\pi-\theta)$.  The endpoint at $\pi$ is a removable
+limit; a collapsed sector has zero mass.  Values on threshold axes
+can be assigned by one-sided convention without changing any hidden law.
+
+The sector repair generally changes the pairwise marginals.  Define its
+actual defect, its fixed primitive, and the correction by
+\begin{align}
+ a(s)&=\frac1\pi\int_0^\pi G(t,s)\,dt-1,\qquad
+ A(s)=\int_0^s a(v)\,dv,\notag\\
+ u(s)&=1-\cos(2s),\notag\\
+ \Psi(t,s)&=u(t)A(s)+u(s)A(t),\notag\\
+ C(t,s)&=(\partial_t+\partial_s)\Psi(t,s)\notag\\
+ &=u'(t)A(s)+u(t)a(s)+u'(s)A(t)+u(s)a(t),\notag\\
+ H(t,s)&=G(t,s)-C(t,s),\qquad
+ \rho^H_{ab}(c)=\pi^{-1}H(t,s).\label{app:upper-marginal-repair}
+\end{align}
+All integrals in this definition are exact definite integrals.
+
+\begin{lemma}[Repair identities]
+\label{app:upper-repair-identities}
+If $H\ge0$, then $\rho^H$ is an exact, covariant, exchange-symmetric
+model with both pairwise uniform marginals.
+\end{lemma}
+\begin{proof}
+Sector reweighting gives normalization and the target correlator.
+The common hidden half-turn preserves $G$ and flips both outputs, so
+its full four-outcome law is exact.  Integrating its diagonal normalization
+over offsets gives $\int_0^\pi a=0$.  Reflection gives
+$a(\pi-s)=a(s)$; hence $A$ is periodic and odd on the circle,
+has mean zero, and vanishes at $0$ and $\pi/2$.
+The potential $\Psi$ is symmetric and vanishes when either argument
+is zero modulo $\pi$.  It is absolutely continuous along each diagonal.
+The integral of $C$ is therefore zero over the full diagonal and over
+each response-sector arc, whose endpoints lie on those axes.
+Subtracting $C$ preserves normalization and both sector masses, and
+the half-turn still gives zero output means.  Finally
+$\operatorname{mean}u=1$ and
+$\operatorname{mean}u'=\operatorname{mean}a=\operatorname{mean}A=0$.
+The $t$ mean of $C$ is exactly $a(s)$, and exchange supplies the other
+mean.  Thus both marginals of $H$ are one.
+\end{proof}
+
+\paragraph{A weighted positivity criterion.}
+The exact source satisfies
+\[
+ m_0:=\min_{i,j}B_{ij}=\frac{1233453154381}{32000000000000},
+ \qquad \max_k(E_k-E_{k+1})=
+ \frac{50245298327533}{1024000000000000}<\frac1{16}.
+\]
+In particular $E'\ge-4/\pi$.  In a response sector of width
+$v\in(0,\pi]$, the target/source ratio is
+$(1-\cos v)/(1-E(v))$.  For $v\le\pi/2$, use
+$1-\cos v\ge4v^2/\pi^2$ and $1-E(v)\le4v/\pi$.
+For $v\ge\pi/2$, use $1-\cos v\ge2v/\pi$ and $1-E(v)\le2$.
+Both give a ratio at least $v/\pi$.  If
+$r=\operatorname{dist}_\pi(t,0)+\operatorname{dist}_\pi(s,0)$,
+then $r$ is no larger than the sector width.  Hence $G\ge m_0r/\pi$.
+
+Let $M=\|a\|_\infty$ and $d=\operatorname{dist}_\pi(s,0)$.
+The zeros of $A$ give $|A(s)|\le M\min(d,\pi/2-d)$.
+Using $|u'|\le2$ in \eqref{app:upper-marginal-repair}, the
+contribution assigned to this coordinate is at most
+$M\{2\min(d,\pi/2-d)+2\sin^2d\}$.
+For $d\le\pi/4$, convexity gives $\sin^2d\le2d/\pi$.
+For $d\ge\pi/4$, concavity gives
+$2\sin^2d\le1+2(d-\pi/4)$.  Thus in both cases this contribution
+is at most $M(2+4/\pi)d$, and
+\begin{equation}
+ H(t,s)\ge\left\{\frac{m_0}{\pi}-(2+4/\pi)M\right\}r.
+ \label{app:upper-weighted-positive}
+\end{equation}
+The marginal enclosure below proves $M\le643492839943/10^{15}$.
+Even the rational lower estimate
+$7m_0/22-(10/3)M>1/100$ therefore suffices in
+\eqref{app:upper-weighted-positive}.  The exceptional one-coordinate
+traces meet every physical diagonal in a finite set, so this proves
+nonnegative conditional laws at every setting, not merely almost every
+setting in a two-dimensional product measure.
+
+\subsection{Jump-sensitive bounds for the repaired model}
+\label{app:upper-repair-certificates}
+
+We give the bulk and jump terms before the finite enclosures.  This is
+essential: small conditional-law error by itself does not bound sensitivity.
+For $\theta\in[kh,(k+1)h]$, retain the indicated one-sided branch of
+$E$ and write
+$W=w(\theta)$, $Z=w(\pi-\theta)$,
+$\beta_k=(E_{k+1}-E_k)/h$.  Set
+\[
+ U_k=\sum_{i=1}^{63-k}|B_{i,i+k}-B_{i-1,i+k}|,
+ \qquad
+ V_k=\sum_{i=64-k}^{63}|B_{i,i+k-64}-B_{i-1,i+k-64}|,
+\]
+with empty sums zero.  The complete physical Alice variation profile is
+\begin{equation}
+ S_k(\theta)=\frac{|\sin\theta+\beta_kW|
+                        +|\sin\theta+\beta_kZ|}{2}
+       +\frac{U_kW+V_kZ+|B_{0k}W-B_{63,k}Z|}{\pi}.
+ \label{app:upper-Gprofile}
+\end{equation}
+To see the bulk term, differentiate the two ratios.  The source integrals
+on the two sectors are $\pi(1+E)/2$ and $\pi(1-E)/2$.
+They cancel the corresponding denominators, leaving the first term of
+\eqref{app:upper-Gprofile}.  At an interior vertical source seam the
+ratio is common to its two traces, giving $U_kW$ or $V_kZ$.
+At the periodic response seam its two ratios differ: the jump is
+$B_{0k}W-B_{63,k}Z$, combined before taking its absolute value.
+The divisor $\pi$ is the same physical factor as in
+\eqref{app:upper-physical-speed}.  Exchange supplies Bob's profile.
+Knots of $E$ change bulk derivatives but create no density jump;
+intersections of seam curves create no extra first-derivative atom.
+
+All branches of \eqref{app:upper-Gprofile} are bounded on their closed
+cells.  At $\theta=0+$ their value tends to
+$|\beta_0|/2+(U_0+B_{00})/\pi$.  On the final branch, put
+$z=\pi-x$ and $\gamma=(1+E_{63})/h>0$ to cancel the apparent singularity:
+\begin{equation}
+ w(x)=\frac{z\operatorname{sinc}^2(z/2)}{2\gamma},\qquad
+ \operatorname{sinc}v=\frac{\sin v}{v},\quad\operatorname{sinc}0=1.
+ \label{app:upper-sinc}
+\end{equation}
+The verifier \texttt{scalar\_g.py} covers $256$ equal closed subintervals
+of each of the $64$ angle cells at $160$-bit precision.  It evaluates
+\eqref{app:upper-sinc} with
+$\sum_{j=0}^8(-1)^jv^{2j}/(2j+1)!$ and absolute remainder at most
+$|v|^{18}/19!$, valid here since $|v|<1$.
+All other branches have positive interval denominators.  Rounding each
+of the $16384$ upper enclosures upwards to denominator $10^{12}$ gives
+\begin{equation}
+ L(G)\le U_G:=\frac{540687418803}{10^{12}}.
+ \label{app:upper-raw-G}
+\end{equation}
+For justification at exceptional settings, the bounded kernel is smooth
+between finitely many source seams and angle knots, with continuous
+$L^1$ translations and removable scalar endpoints.  On generic offsets,
+the ordinary bulk integral and the translated-jump contributions are
+exactly \eqref{app:upper-Gprofile}.  Split a finite coordinate path at
+its finitely many exceptional offsets, integrate the uniform bound on
+each open piece, and pass to the endpoints by $L^1$ continuity.
+This proves the global finite-increment inequality; it does not assign
+an arbitrary weak-derivative value to an exceptional diagonal.
+
+\paragraph{Validated marginal and primitive integration.}
+Put $y=s/\pi$, $b_i=i/64$, $g(z)=w(\pi|z|)-1$ for $|z|\le1$,
+and $p(z)=\int_0^zg(v)\,dv$.  Within source column $j$,
+\begin{align}
+ a(\pi y)&=\sum_iB_{ij}\{p(b_{i+1}-y)-p(b_i-y)\},\notag\\
+ \frac{d}{dy}a(\pi y)&=\sum_iB_{ij}\{g(b_i-y)-g(b_{i+1}-y)\}.
+ \label{app:upper-marginal-formulas}
+\end{align}
+Exact column normalization cancels the constant in the first line.
+The function $g$ is even and continuous, including its removable endpoint;
+$p$ is odd.  Each column formula is $C^1$ up to its own one-sided
+endpoints.  Both column traces must be retained at a source seam.
+
+Here are the error estimates used by \texttt{enclosure.py}.
+Write $\bar w(x)=w(\pi x)=n(x)/d(x)$, where
+$n(x)=1+\cos(\pi x)$ and $d$ is affine on a source cell.
+For the first $63$ cells, $d>0$ and, with $b=d'$, one has
+\begin{equation}
+ \bar w^{(4)}=\frac{n^{(4)}}d-\frac{4bn'''}{d^2}
+       +\frac{12b^2n''}{d^3}-\frac{24b^3n'}{d^4}
+       +\frac{24b^4n}{d^5}.
+ \label{app:upper-fourth}
+\end{equation}
+A Simpson panel of width $\ell$ has error at most
+$\ell^5\sup|\bar w^{(4)}|/2880$.
+We apply this estimate only within a single source cell.
+On the last cell set $v=1-x$ and $d_0=64(1+E_{63})$.  Then
+\[
+ \bar w(1-v)=\sum_{m=1}^6
+  \frac{(-1)^{m+1}\pi^{2m}v^{2m-1}}{(2m)!d_0}+R(v),
+ \qquad |R(v)|\le\frac{\pi^{14}v^{13}}{14!d_0}
+\]
+follows from the alternating cosine series, whose terms decrease on
+$0\le v\le1/64$.  Integrate its polynomial exactly and add panel
+width times the remainder bound; the same expansion encloses the
+function range.  No differentiated remainder is used.
+
+There are $16384$ aligned primitive panels and $4096$ aligned marginal
+panels.  Each required argument of $p$ is a primitive-mesh node.
+Interval sums retain every rounding and quadrature radius.  On a marginal
+panel $J=[l,r]$, let $B_J$ bound the derivative in
+\eqref{app:upper-marginal-formulas}, and let $V_l,V_r$ enclose the
+absolute endpoint values using that column's weights.  Then
+\[
+ M_J=\max(V_l,V_r)+B_J(r-l)/2
+\]
+bounds $|a|$ throughout the panel by nearest-endpoint interpolation.
+Consequently
+\[
+ \operatorname{mean}|a|\le\sum_J|J|M_J,\qquad
+ \operatorname{Var}(a)\le\sum_J|J|B_J
+                      +\sum_{\text{all 64 seams}}|[a]|.
+\]
+The periodic seam is included.  To bound the physical primitive $A$,
+form signed trapezoid prefix integrals for $a(\pi y)$.
+A $B_J$-Lipschitz function on a panel of width $\ell$ has trapezoid
+error at most $B_J\ell^2/4$: integration by parts gives a kernel
+whose absolute integral is $\ell^2/4$.  Multiply prefixes by $\pi$.
+Within a panel, the larger absolute endpoint enclosure for $A$ plus
+$\pi M_J\ell/2$ bounds $|A|$; averaging gives its mean norm.
+
+At $192$-bit precision the complete covers give
+\begin{equation}
+ \begin{aligned}
+ \|a\|_\infty&\le\frac{643492839943}{10^{15}},&
+ \operatorname{mean}|a|&\le\frac{67261769997}{10^{15}},\\
+ \operatorname{mean}|A|&\le\frac{87339763}{2500000000000},&
+ \operatorname{Var}(a)&\le\frac{969439476459}{200000000000000}.
+ \end{aligned}
+ \label{app:upper-marginal-bounds}
+\end{equation}
+Here mean denotes $\pi^{-1}\int_0^\pi$, and variation is full circular
+BV variation, including jumps.  The maximum primitive radius is below
+$109/10^{15}$.  These finite computations bound the exact functions
+defined by \eqref{app:upper-marginal-repair}.
+
+For a physical Alice increment $\delta$, $t$ changes by $2\delta$
+while $s$ is fixed.  Apply the periodic translation estimates
+\[
+ \|A(\cdot+v)-A\|_1\le|v|\|a\|_1,
+ \qquad \|a(\cdot+v)-a\|_1\le|v|\operatorname{Var}(a)
+\]
+to the four terms of $C$, together with
+$\|u''\|_\infty=4$, $\|u'\|_\infty=2$, $\|u\|_\infty=2$.
+After the physical factor $1/(2\pi)$ and $v=2\delta$, the signed
+half-$L^1$ sensitivity satisfies
+\begin{equation}
+ L_{\rm signed}(C)\le
+ 4\operatorname{mean}|A|+4\operatorname{mean}|a|
+       +\frac2\pi\operatorname{Var}(a)
+ \le\frac{1747306197461}{500000000000000}.
+ \label{app:upper-correction-cost}
+\end{equation}
+The last rational is rounded upwards after combining the unrounded
+interval bounds; recombining the separately rounded entries in
+\eqref{app:upper-marginal-bounds} can be slightly larger.
+This finite-increment proof includes simultaneous seam crossings and
+does not require $C$ to be nonnegative.  The triangle inequality with
+\eqref{app:upper-raw-G} now gives
+\begin{equation}
+ L(\rho^H)\le
+ \frac{272091015598961}{500000000000000}.
+ \label{app:upper-H-L}
+\end{equation}
+
+\subsection{Diameter of the repaired model}
+\label{app:upper-repair-diameter}
+
+We record the continuum lift needed to control the source, so that this
+bound does not depend on an approximate-target assertion alone.
+For the original matrix $p$, put $h_0=\pi/128$ and
+$f(u,v)=p_{ij}/h_0$ on its physical cells.  Intersections of a diagonal
+with the cells give a convex combination of two cyclic diagonal sums,
+so $\rho_{ab}(c)=f(a-c,b-c)$ is normalized at every setting.  Row and
+column sums give both pairwise marginals.  The half-period symmetry gives
+zero output means.  Define
+\[
+ S=\max_k\sum_i|p_{i+1,i+k}-p_{i,i+k}|,
+ \qquad
+ D_{0,g}=\frac12\max_{k,l,r}\sum_i
+       |p_{i,i+k}-p_{i+r,i+r+l}|.
+\]
+All indices are cyclic.  Each moving vertical cell boundary contributes
+its jump to the hidden $L^1$ norm.  Away from finitely many coincidences,
+the physical TV speed is at most $S/(2h_0)$; endpoint continuity extends
+this bound to finite increments.  Rounding each coordinate of each of
+two setting pairs to its nearest lattice point costs at most
+$2h_0\cdot S/(2h_0)=S$.  Thus $D_0\le D_{0,g}+S$.
+The exact integer enumeration in \texttt{check\_approximate.py} gives
+\begin{equation}
+ S=\frac{414610843241984}{16384000000000000},\qquad
+ D_{0,g}=\frac{583408695949}{2000000000000},\qquad
+ D_0\le\frac{10144325938391}{32000000000000}.
+ \label{app:upper-source-D}
+\end{equation}
+The averaging in \eqref{app:upper-fold-source} consists of setting
+half-turns and a reflection.  These operations preserve the target up to
+the corresponding outcome relabelling, act isometrically on the resource
+metrics, and preserve the exact marginals.  Convex averaging therefore
+cannot increase diameter or uniform outcome error.  The change to doubled
+threshold coordinates is only a reparametrization of the same physical laws.
+
+For the original source, let $e_g$ be the largest nodal correlator
+error against $\cos(2kh_0)$.  Since the actual correlator is its linear
+interpolant and $|(\cos2x)''|\le4$, the full-outcome TV error satisfies
+\begin{equation}
+ \varepsilon_0\le e_g/2+h_0^2/4<\frac{1507}{10^7}.
+ \label{app:upper-source-error}
+\end{equation}
+Here the exact rational checker gives
+$e_g<210391469519/10^{20}$, using
+\[
+ \frac{157079632679489661923}{50000000000000000000}<\pi<
+ \frac{314159265358979323847}{100000000000000000000}.
+\]
+Apply the alternating series with $25$ terms to Machin's identity
+\[
+\pi=16\arctan(1/5)-4\arctan(1/239).
+\]
+This gives the displayed endpoints. At each node, use the midpoint of this $\pi$ interval in
+the cosine polynomial through degree $36$.  The error is bounded by
+$(22/7)^{38}/38!$ plus the angular uncertainty, since $|\cos'|\le1$.
+All remaining comparisons in \eqref{app:upper-source-error} are rational.
+No smoothing is required for this argument.
+
+At a fixed setting the sector reweighting moves the hidden law by
+exactly $|\cos\theta-E(\theta)|/2$.  Thus its conditional TV distance
+from the folded source is at most $\varepsilon_0$.
+Average the absolute displacement over all settings and use the source's
+exact marginals to obtain
+\[
+ \int_0^\pi|a|\le2\pi\varepsilon_0,
+ \qquad \|A\|_\infty\le\pi\varepsilon_0.
+\]
+The second inequality uses the zero mean of $a$: its positive and negative
+integrals each equal half its $L^1$ norm.  On every diagonal, the four
+terms of $C$ have integral at most
+$4\|A\|_\infty$, $2\|a\|_1$, $4\|A\|_\infty$, and
+$2\|a\|_1$, respectively, because $\int_0^\pi|u'|=4$ and
+$0\le u\le2$.  Their conditional half-$L^1$ norm is at most
+$8\varepsilon_0$.  Consequently
+\[
+ \sup_{a,b}\TV(\rho^H_{ab},\rho^0_{ab})\le9\varepsilon_0,
+ \qquad D(\rho^H)\le D_0+18\varepsilon_0.
+\]
+The explicit conservative bounds
+\eqref{app:upper-source-D}--\eqref{app:upper-source-error} give
+\begin{equation}
+ D(\rho^H)<\frac{63944565642991}{200000000000000}<\frac8{25}.
+ \label{app:upper-H-D}
+\end{equation}
+The inequalities are slightly conservative; they retain the advertised
+certificate value.  Positivity, exact identities, finite sensitivity and
+\eqref{app:upper-H-D} together establish the second feasible model.
+The source has density jumps, but the finite-increment bounds prove the
+required continuity into $L^1$ at every setting.

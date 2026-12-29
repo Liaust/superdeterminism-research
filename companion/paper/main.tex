@@ -1,0 +1,57 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,booktabs,array}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black,breaklinks=true]{hyperref}
+\hypersetup{pdftitle={A dependence--sensitivity trade-off in planar Bell models},pdfauthor={Leonardo Miranda}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\TV}{TV}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\sgn}{sgn}
+\newcommand{\Tor}{\mathbb T}
+\newcommand{\Rpair}{\mathcal R_{\mathrm{pair}}}
+\newcommand{\Fp}{F_{\mathrm{pair}}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\repo}{\href{https://github.com/Liaust/bell-dependence-sensitivity}{\texttt{Liaust/bell-dependence-sensitivity}}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\allowdisplaybreaks[1]
+\title{A dependence--sensitivity trade-off\\in planar Bell models}
+\author{Leonardo Miranda}
+\date{31 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Measurement-dependent local models can reproduce Bell correlations by allowing the hidden-variable distribution to depend on the settings. We ask whether a smaller amount of this dependence can force a larger sensitivity to changes of setting. We fix a hidden circle, angular-threshold responses, a uniform product setting prior, and independence of the hidden angle from either setting separately. Dependence is the total-variation diameter of the conditional hidden laws; sensitivity is their Lipschitz constant in the physical angular metric. For exact planar Bell correlations, we prove that the minimum sensitivity at dependence budget $0.2175$ is at least $0.556251795$, whereas the minimum at budget $0.32$ is at most $0.544182031197922$. Both minima are finite and attained. The proof combines a universal affine lower bound, two explicit feasible constructions, and compactness in uniform conditional total variation. Its finite certificates are checked by exact rational arithmetic and rigorous interval enclosures. The resulting strict gap is a statement about an optimization problem, rather than only a comparison between chosen models. Neither the exact frontier nor an optimizing configuration is identified. The result concerns conditional-law regularity in the specified representation; it supplies no preparation dynamics or experimental distinction between the exact models. A public companion contains the certificates and partial Lean formalization, with their verification scopes stated separately.
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/model-result}
+\input{sections/lower}
+\input{sections/constructions}
+\input{sections/existence}
+\input{sections/discussion}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\clearpage
+\appendix
+\input{appendices/lower-proof}
+\input{appendices/witnesses}
+\input{appendices/attainment}
+\end{document}

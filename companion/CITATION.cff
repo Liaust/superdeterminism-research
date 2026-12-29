@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the versioned companion used for reproduction."
+title: "A dependence–sensitivity trade-off in planar Bell models"
+type: software
+authors:
+  - family-names: Miranda
+    given-names: Leonardo
+version: 1.0.0
+date-released: 2026-10-31
+url: "https://github.com/Liaust/superdeterminism-research/tree/main/companion"
+repository-code: "https://github.com/Liaust/superdeterminism-research"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Bell correlations
+  - measurement dependence
+  - total variation
+  - computer-assisted proof
+  - Lean
+preferred-citation:
+  type: article
+  title: "A dependence–sensitivity trade-off in planar Bell models"
+  authors:
+    - family-names: Miranda
+      given-names: Leonardo
+  year: 2026
+  month: 10
+  version: 1.0.0
+  url: "https://github.com/Liaust/superdeterminism-research/blob/main/companion/paper/main.pdf"
+  notes: "Preprint; partial Lean formalization and executable certificates accompany the article."

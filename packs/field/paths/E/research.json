@@ -1,0 +1,330 @@
+{
+  "version": "1.0",
+  "sources": [],
+  "tests": [
+    {
+      "id": "T1",
+      "hypothesis": "The relevant B:C3 numbers survive a second construction of witnesses and independent scoring of every record.",
+      "method": "A2 step 1. Decompose angular bin masses on boundary rays, redistribute residual slack by a new rule, reconstruct signs from angles, and sum over 64 records. Check all 256 cells, pooled bins, five vertices and inversion against the analytic and rounded targets.",
+      "command": "python3 -I -S optics.py frontier",
+      "status": "supported",
+      "evidence": [
+        "A1",
+        "A2",
+        "A3",
+        "R6644d57648ff"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R6644d57648ff",
+        "inputs": [
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "result": "All five vertices agree. The largest numerical residual against the unrounded targets and probability constraints is 1.11e-16. At U=p/2 the extra minimum D is 0.00269144566014. The analytic bound is a separate step."
+    },
+    {
+      "id": "T2",
+      "hypothesis": "At adjacent odds 11/5 a stationary sector preparation can pass all ideal record tables and pooled masses while every full-law preparation fails. The B:C3 partition may miss this distinction.",
+      "method": "A2 step 2. Check both directions of all single-selector flips, optical cells and pooled masses, the window inequality, positivity on extremal rays, root controls, and a strictly positive sector control. Use 1e-12 absolute tolerance. Test 8, 32 and 16 states, plus a fine projection at the proposed full threshold.",
+      "command": "python3 -I -S optics.py odds",
+      "status": "supported",
+      "evidence": [
+        "A1",
+        "A2",
+        "A3",
+        "R9ed028b8be3d"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R9ed028b8be3d",
+        "inputs": [
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "result": "At 11/5 the sectors and old 32 bins pass. The full law violates the window bound by 0.00322084707060. A different 16-state cut detects it. The strictly positive sector control passes. The limiting full witness passes on 520 states to 4.45e-16. No dynamical origin for the odds limit is implied."
+    },
+    {
+      "id": "T3",
+      "hypothesis": "Independent late flips of both selector bits at probability 1/(1+k) retain the sector feasibility of the odds-only model at k=11/5.",
+      "method": "Adverse mechanism check motivated by T2. Invert the two binary channels on basis vectors, combine K nonnegative preimages with the J bound and compare against 4p using rational upper rounding at 11/5 and 9/4. Positive excess rules out sectors. At k=5 require an explicit nonnegative sector control recovering the target with error below 1e-12.",
+      "command": "python3 -I -S noise.py",
+      "evidence": [
+        "A1",
+        "A4",
+        "R00e6a681a38a"
+      ],
+      "status": "contradicted",
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R00e6a681a38a",
+        "inputs": [
+          "A1",
+          "A4"
+        ]
+      },
+      "result": "Independent late flips exclude even the sectors at 11/5. Required diagonal mass exceeds the entire allowance by more than 0.1116346. This persists through 9/4, covering the separation interval. A relaxed k=5 sector control succeeds."
+    },
+    {
+      "id": "T4",
+      "hypothesis": "Conditional independence given R and source could avoid the independent late flip obstruction.",
+      "method": "Expand the K inverse numerator pointwise, then average the negative part of conditional covariance before using J and the pooled diagonal. Check the explicit K witness as a control.",
+      "command": "Read A6 identity and A5 diagonal bound, substitute k=11/5 and p=(2−sqrt(2))/4.",
+      "status": "observed",
+      "result": "Independence gives a nonnegative inverse numerator. Even sectors require mean negative covariance part at least 0.03488681339 on K. The explicit witness pays 0.07316667092. Analytic self-check only.",
+      "evidence": [
+        "A5",
+        "A6",
+        "R9ed028b8be3d",
+        "R00e6a681a38a"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "status": "provisional",
+      "text": "For the B optical record model with no TV budget and both directions of single-selector odds bounded by k, the least k for eight sectors and the B:A7 32-state partition is 2.10991166171450. The full law and a 16-state partition split at atan(1/kF) require and attain kF=2.23645157668346. Values rounded.",
+      "evidence": [
+        "A1",
+        "A2",
+        "A3",
+        "T1",
+        "T2",
+        "A5"
+      ],
+      "limits": "Fixed signs, uniform device records, exact per-record optical cells and specified pools. Shared zeros allowed. The cap is an additional preparation assumption. No established physical scale or independent review."
+    },
+    {
+      "id": "C2",
+      "status": "provisional",
+      "text": "At k=11/5 independent late flips and conditional selector independence each exclude even the sector model. The mean negative part of conditional covariance of the two label-match indicators on K must be at least 0.03488681339.",
+      "evidence": [
+        "A1",
+        "A4",
+        "T2",
+        "T3",
+        "T4",
+        "A5",
+        "A6"
+      ],
+      "limits": "Hidden preparation statistic, conditional on R and the source. Lower bound may be loose. No consequence for all cellular automaton models or claim of priority."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "files/origin.md",
+      "description": "Archive provenance, scope and replay",
+      "sha256": "cac23ccf937e5f25d91057cae0ec32b8bbf0e786d7a67b5d0eb0fd181e7436d9"
+    },
+    {
+      "id": "A2",
+      "path": "files/plan.md",
+      "description": "Test design and limits before recorded runs",
+      "sha256": "a159dbdaeddb3b4f68d0840e3f6df20d7969a26f842a73852ce927ce032e9d42"
+    },
+    {
+      "id": "A3",
+      "path": "files/optics.py",
+      "description": "Original optical enumeration, vertex reconstruction and selector odds checks. Only math, itertools and sys.argv.",
+      "sha256": "02a2ebd4490f2f7264d8c1a71123b559a35b5fa3c928b8ba4f559c080afeeb34"
+    },
+    {
+      "id": "R6644d57648ff",
+      "path": "files/result-R6644d57648ff.txt",
+      "description": "Standard output of T1",
+      "sha256": "3ef4281305e239fc25fdbb5041bffe745186dbd38484aa3624a46c75d233075d"
+    },
+    {
+      "id": "R9ed028b8be3d",
+      "path": "files/result-R9ed028b8be3d.txt",
+      "description": "Standard output of T2",
+      "sha256": "56c06caa1c4c72a663967174471302f214792289d278516aad7c2f57de3b2330"
+    },
+    {
+      "id": "A4",
+      "path": "files/noise.py",
+      "description": "Independent symmetric bit flips. Original finite arithmetic with fractions and math only.",
+      "sha256": "3aef41722e7ba33ce102d585f7bd203398f417654f72986739308808dbed085c"
+    },
+    {
+      "id": "R00e6a681a38a",
+      "path": "files/result-R00e6a681a38a.txt",
+      "description": "Standard output of T3",
+      "sha256": "7392cb389e46e8a99f0878556e200be280bd78fb354b1f0b03d9b2bfba68e104"
+    },
+    {
+      "id": "A5",
+      "path": "files/bounds.md",
+      "description": "Derivation, threshold witnesses, error bounds and an adverse device mechanism",
+      "sha256": "fc34dea5465522b8e8cc99452ce2a62a5f123d8824d13593049ae139b7e2e243"
+    },
+    {
+      "id": "A6",
+      "path": "files/dependence.md",
+      "description": "Resolution of A5 final question and lower bound on posterior covariance cost",
+      "sha256": "be7472487819b2898386db0deebe425d34e94ade2b586964382e914648e1194b"
+    },
+    {
+      "id": "A7",
+      "path": "files/replay.md",
+      "description": "Final reproduction guide for the original checks",
+      "sha256": "95a783b30d13ca5d74d145be389062310c92dc3cdb03ed037d649ea2eb9c4e65"
+    }
+  ],
+  "links": [
+    {
+      "from": "C1",
+      "relation": "replay:guide",
+      "to": "A7",
+      "note": "Reconstruction and odds check."
+    },
+    {
+      "from": "C2",
+      "relation": "replay:guide",
+      "to": "A7",
+      "note": "Independent noise and covariance controls."
+    },
+    {
+      "from": "T3",
+      "relation": "qualifies",
+      "to": "T2",
+      "note": "A specific device mechanism imposes more than the adjacent bound."
+    },
+    {
+      "from": "T4",
+      "relation": "extends",
+      "to": "T3",
+      "note": "The obstruction applies more generally to conditionally independent selectors."
+    }
+  ],
+  "history": [
+    {
+      "event": "Opened",
+      "detail": "Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?",
+      "time": "2026-12-29T16:53:08+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A1 / files/origin.md",
+      "time": "2026-12-29T16:54:50+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A2 / files/plan.md",
+      "time": "2026-12-29T16:54:50+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A3 / files/optics.py",
+      "time": "2026-12-29T16:56:10+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T1, T2",
+      "time": "2026-12-29T16:56:10+00:00"
+    },
+    {
+      "event": "Started T1",
+      "detail": "python3 -I -S optics.py frontier",
+      "time": "2026-12-29T16:56:10+00:00"
+    },
+    {
+      "event": "T1 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:56:10+00:00"
+    },
+    {
+      "event": "Started T2",
+      "detail": "python3 -I -S optics.py odds",
+      "time": "2026-12-29T16:56:11+00:00"
+    },
+    {
+      "event": "T2 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:56:11+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T1 / supported",
+      "time": "2026-12-29T16:56:37+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T2 / supported",
+      "time": "2026-12-29T16:56:37+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A4 / files/noise.py",
+      "time": "2026-12-29T16:57:13+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T3",
+      "time": "2026-12-29T16:57:14+00:00"
+    },
+    {
+      "event": "Started T3",
+      "detail": "python3 -I -S noise.py",
+      "time": "2026-12-29T16:57:14+00:00"
+    },
+    {
+      "event": "T3 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T16:57:14+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T3 / contradicted",
+      "time": "2026-12-29T16:59:00+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A5 / files/bounds.md",
+      "time": "2026-12-29T16:59:00+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A6 / files/dependence.md",
+      "time": "2026-12-29T17:00:07+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A7 / files/replay.md",
+      "time": "2026-12-29T17:00:07+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T4",
+      "time": "2026-12-29T17:00:19+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C1, C2",
+      "time": "2026-12-29T17:00:19+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links replay:guide, replay:guide, qualifies, extends",
+      "time": "2026-12-29T17:00:20+00:00"
+    },
+    {
+      "event": "Next",
+      "detail": "At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization.",
+      "time": "2026-12-29T17:00:33+00:00"
+    }
+  ],
+  "omissions": [],
+  "rights": "No reuse license specified.",
+  "id": "9b5d8a79c3824722a75fd65721540016",
+  "question": "Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?"
+}

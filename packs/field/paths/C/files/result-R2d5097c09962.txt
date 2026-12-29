@@ -1,0 +1,4 @@
+pairs per projection 5929
+max cell error both products 5.55e-16, pooled transmission error 7.77e-16
+original signs max pooled transmission error 0.500000
+tail intersection 0.057668885622, one-way deficit 0.008683456949, mismatch floor 0.017366913898

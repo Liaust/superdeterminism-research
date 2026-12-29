@@ -1,0 +1,6 @@
+k 11/5 minimum excess above 4p > 558173/5000000 = 0.1116346
+k 9/4 minimum excess above 4p > 5174237/52000000 = 0.09950455769230769
+k 2.2 pre-flip low, high for W sectors -0.486379666441058 0.986379666441058
+k 2.25 pre-flip low, high for W sectors -0.4500209204105309 0.9500209204105309
+k 5.0 pre-flip low, high for W sectors 0.017004871165133967 0.48299512883486606
+positive relaxed sector control passed for all four variation masks

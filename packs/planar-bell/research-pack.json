@@ -1,0 +1,789 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Leonardo Miranda (2026), A dependence–sensitivity trade-off in planar Bell models, v1.0.0",
+      "locator": "main.pdf, pp. 3–4, §2, equations (2)–(12) and Theorem 2.1",
+      "note": "The fixed representation, exact four-outcome law, uniform pair marginals and the two finite minima. The original paper is A1.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "S2",
+      "title": "Miranda (2026), universal lower bound",
+      "locator": "main.pdf, pp. 4–6, Proposition 3.1 and §3.1. Appendix A, pp. 14–20, especially A.2 and A.4",
+      "note": "Integrated triangle constraints, relative variation, diameter rows and exact dual scaling. Page 6 compares one family of direct quartet consequences.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "S3",
+      "title": "Miranda (2026), small-diameter construction",
+      "locator": "main.pdf, p. 7, Proposition 4.1. Appendix B.1–B.2, pp. 20–25, Lemma B.1 and Proposition B.2",
+      "note": "The trigonometric potential, exact identities, positivity cover, derivative estimate and second-order grid correction with seams.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "S4",
+      "title": "Miranda (2026), repaired histogram",
+      "locator": "main.pdf, pp. 7–8, §4.2. Appendix B.3–B.5, pp. 25–30, equations (44)–(59)",
+      "note": "The source has exact marginals and approximate correlations. Sector weights fix the outcomes. A potential then restores the marginals. Positivity and jump costs are separate checks.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "S5",
+      "title": "Miranda (2026), why both minima exist",
+      "locator": "main.pdf, pp. 8–9, Propositions 5.1 and 5.2. Appendix C, pp. 31–33, Proposition C.1, Corollary C.2 and Proposition C.3",
+      "note": "Covariance controls hidden translations in L1. Compact sublevels give attainment. Mixing in a common representation gives convexity.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "S6",
+      "title": "Leonardo Miranda (2026), Additional certificates and the uncapped problem, v1.0.0",
+      "locator": "extended-results.pdf, pp. 1–5, Lemmas 1.1 and 2.1, §3 and Proposition 4.1",
+      "note": "A separate lower bound uses every cyclic band. The diameter estimate for an averaged optimizer gives a sufficient plateau cap. See A2.",
+      "sha256": "8487be5a4fa69a889cae7477e16826328e5e308ea6339e6efb95ff93d814a38e"
+    },
+    {
+      "id": "S7",
+      "title": "Miranda (2026), precedents, scope and contributions",
+      "locator": "main.pdf, pp. 1–2 and 9–13, §§1 and 6, author disclosure and bibliography",
+      "note": "The article credits earlier results and describes internal AI contributions. This reconstruction does not repeat the primary literature search.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "S8",
+      "title": "Planar Bell companion v1.0.0, What is verified",
+      "locator": "companion/COVERAGE.md, verification table and paragraphs on the numerical and formal audits",
+      "note": "The inventory names 23 Lean modules, 230 theorem statements and 280 audited declarations. The paper describes the same boundary on pp. 10–11. The companion is separate.",
+      "sha256": "a1e22cf261b528557dda1f62cee6cf70193493ed8c19780ed0aacf57bdcbc292"
+    },
+    {
+      "id": "S9",
+      "title": "How the question changed, retrospective account of Path A",
+      "locator": "HISTORY.md, entries dated 27, 29, 30 and 31 October 2026",
+      "note": "New summary based on the original research notes. Historical exploratory results are reported with limits. The dated notes and reviews themselves are outside this pack.",
+      "sha256": "14e47e87edcb6f838bdc74fd11bf1ca941ce20c655d0ce937ce344d03816f6e7"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "hypothesis": "Do the two finite dual certificates pass every column and objective check and reject corrupted multipliers?",
+      "method": "Run the unchanged v1.0.0 Python verifiers. Check their rational conclusions. For each certificate make one inequality multiplier positive and separately inflate an equality multiplier. Require both copies to fail.",
+      "command": "python3 -I -B check_duals.py",
+      "status": "supported",
+      "evidence": [
+        "S2",
+        "S6",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "R2f14bf3f779b"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R2f14bf3f779b",
+        "inputs": [
+          "S2",
+          "S6",
+          "A5",
+          "A6",
+          "A7",
+          "A8",
+          "A9"
+        ]
+      },
+      "result": "All 14,305 DT2 and 57,409 all-band columns passed. Both objective bounds held. The checkers rejected all four modified certificates."
+    },
+    {
+      "id": "T2",
+      "hypothesis": "Do the exact inputs have the stated structure, and does the unrepaired histogram still miss the cosine target?",
+      "method": "Check the potential basis and rational cancellation, verify the source matrix identities, fold it and compare all 65 nodes. Apply the cosine double-angle identity six times to the interpolated first midpoint. An exact cosine there would give zero.",
+      "command": "python3 -I -B check_sources.py",
+      "status": "supported",
+      "evidence": [
+        "S3",
+        "S4",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "Rdeb6a0bcbb40"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "Rdeb6a0bcbb40",
+        "inputs": [
+          "S3",
+          "S4",
+          "A10",
+          "A11",
+          "A12",
+          "A13"
+        ]
+      },
+      "result": "The source identities and all 65 nodes matched. At π/128 in doubled coordinates the pre-repair interpolant fails an exact cosine identity. The small-diameter coefficient positions and base cancellation passed."
+    },
+    {
+      "id": "T3",
+      "hypothesis": "Do the printed bounds suffice for a strictly positive gap between the two optimal values?",
+      "method": "Use rational arithmetic on the printed grid and derivative enclosures. Include both seam allowances, the signed correction cost and the diameter lift. Check both cap inequalities, the quartet comparison, the earlier subtraction and the plateau estimates.",
+      "command": "python3 -I -B check_bounds.py",
+      "status": "supported",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S6",
+        "S9",
+        "A14",
+        "R6ea2afa9da30"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R6ea2afa9da30",
+        "inputs": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6",
+          "S9",
+          "A14"
+        ]
+      },
+      "result": "Both witness bounds fit their caps. The lower at 87/400 exceeds the upper at 8/25 by 6034881901039/500000000000000. The plateau cap 0.4274 suffices under the supplement’s averaging argument."
+    },
+    {
+      "id": "T4",
+      "hypothesis": "Which shortcuts did the original investigation reject?",
+      "method": "Retrospective reading of the research records. Separate the exploratory witnesses, failed repair and limiting-profile test from the premises retained in the preprint.",
+      "command": "Read HISTORY.md alongside main.pdf, pp. 2 and 7–10.",
+      "status": "observed",
+      "evidence": [
+        "S9",
+        "A3",
+        "S7",
+        "A1"
+      ],
+      "result": "The two models ranked the costs differently. A signed correction could violate positivity. A smaller endpoint lower bound could accompany larger sensitivity. These archival observations have no Pet Theory execution receipt."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In the preprint’s fixed exact planar class, F(0.2175) ≥ 0.556251795 > 0.544182031197922 ≥ F(0.32). Both minima are finite and attained.",
+      "status": "reported",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "A1",
+        "A2",
+        "A3",
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "limits": "Theorem 2.1 combines written analysis, rational checks and interval enclosures. This reconstruction replays selected steps. It neither finds an optimizer nor proves a result for arbitrary hidden representations."
+    },
+    {
+      "id": "C2",
+      "text": "The two finite certificates pass every column and multiplier check. Their objective enclosures support L + 1.618686 D ≥ 0.908316 and the separate strict floor L > 0.515749479975.",
+      "status": "supported",
+      "evidence": [
+        "S2",
+        "S6",
+        "A1",
+        "A2",
+        "T1"
+      ],
+      "limits": "T1 uses the original checkers. Applying these finite inequalities to every continuum model requires the written projection, variation and scaling arguments."
+    },
+    {
+      "id": "C3",
+      "text": "The rejected hypothesis was that the folded histogram already gives the exact cosine correlation at every setting before either repair.",
+      "status": "contradicted",
+      "evidence": [
+        "S4",
+        "A1",
+        "T2"
+      ],
+      "limits": "The first cell midpoint supplies an exact counterexample to this claim about the source alone. The paper’s final model H changes that source."
+    },
+    {
+      "id": "C4",
+      "text": "The diameter bounds put the first witness below 87/400 and the repaired witness below 8/25. The published sensitivity bounds imply a gap of at least 0.012069763802078 per radian.",
+      "status": "supported",
+      "evidence": [
+        "S1",
+        "S3",
+        "S4",
+        "A1",
+        "T3"
+      ],
+      "limits": "The calculation starts from the stated enclosures and the universal affine inequality. It does not regenerate the positivity covers, grid extrema or marginal integrals."
+    },
+    {
+      "id": "C5",
+      "text": "Every finite optimum in this class is attained. The frontier is nonincreasing and convex.",
+      "status": "reported",
+      "evidence": [
+        "S5",
+        "A1"
+      ],
+      "limits": "The proof uses rotation covariance, a common hidden angle and uniform convergence in conditional total variation. It makes no claim that an optimizer is smooth or unique."
+    },
+    {
+      "id": "C6",
+      "text": "The uncapped optimum lies strictly above 0.515749479975 and cannot exceed 0.544182031197922. A dependence cap of 0.4274 suffices to attain it.",
+      "status": "reported",
+      "evidence": [
+        "S5",
+        "S6",
+        "S9",
+        "A1",
+        "A2",
+        "A3",
+        "T1",
+        "T3"
+      ],
+      "limits": "The supplement bounds the diameter of a symmetry-averaged optimizer. The exact onset is unknown. A single feasible model below a cap would not establish a plateau."
+    },
+    {
+      "id": "C7",
+      "text": "The historical Lean work covers selected components. It checks zero columns of the concrete DT2 certificate. The 14,305-column replay here runs in Python.",
+      "status": "observed",
+      "evidence": [
+        "S7",
+        "S8",
+        "A1",
+        "T1"
+      ],
+      "limits": "The inventory is archival. No new Lean audit or full formal proof of the continuum theorem is claimed."
+    },
+    {
+      "id": "C8",
+      "text": "The investigation moved from comparing examples to separating optima. An earlier witness at cap 1/3 gave a smaller certified gap. The later repair improved the upper bound and reduced that cap to 0.32.",
+      "status": "reported",
+      "evidence": [
+        "S9",
+        "A3",
+        "T4",
+        "T3",
+        "S1",
+        "A1"
+      ],
+      "limits": "T3 verifies the earlier subtraction only. The exploratory constructions, their original reviews and the endpoint variant are outside this pack."
+    },
+    {
+      "id": "C9",
+      "text": "The direct quartet envelopes in §3.1 admit the numerical pair D = 87/400 and L = 1111/2000. It violates the continuum affine inequality by 0.000751795.",
+      "status": "supported",
+      "evidence": [
+        "S2",
+        "A1",
+        "T3"
+      ],
+      "limits": "The paper proves the sufficient conditions for the scalar envelopes. T3 checks the arithmetic. This pair of numbers does not specify an admissible law."
+    },
+    {
+      "id": "C10",
+      "text": "A lower limiting cost near coincident settings can accompany a higher worst-case sensitivity in the historical fixed-correlator family.",
+      "status": "reported",
+      "evidence": [
+        "S9",
+        "A3",
+        "T4"
+      ],
+      "limits": "This is a warning about one optimization shortcut. The variant and its supporting calculation are outside the pack. It supplies no bound on all models."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "files/main.pdf",
+      "description": "Original preprint, v1.0.0, 33 pages including the analytic appendices.",
+      "sha256": "88a48b3cc8a7f05ece22dfa32df5c86849f3433f1b85af0dbd71357e67e1f41a"
+    },
+    {
+      "id": "A2",
+      "path": "files/extended-results.pdf",
+      "description": "Original supplement, v1.0.0, 5 pages on the all-band certificate and plateau.",
+      "sha256": "8487be5a4fa69a889cae7477e16826328e5e308ea6339e6efb95ff93d814a38e"
+    },
+    {
+      "id": "A3",
+      "path": "files/HISTORY.md",
+      "description": "What the October investigation rejected, improved and left open.",
+      "sha256": "14e47e87edcb6f838bdc74fd11bf1ca941ce20c655d0ce937ce344d03816f6e7"
+    },
+    {
+      "id": "A4",
+      "path": "files/REPLAY.md",
+      "description": "Reproduction guide for T1, T2 and T3, including the boundary of each check.",
+      "sha256": "5111624155a33aa1b43e4d9507e4b41cad5c98ed243db62c006a3aae74aa5485"
+    },
+    {
+      "id": "A5",
+      "path": "files/check_duals.py",
+      "description": "Fresh replay wrapper and four negative controls.",
+      "sha256": "a7a4321a9b0fe45827a6d53edee20ae3003862574c7f8ec74aa206eb910ea0e7"
+    },
+    {
+      "id": "A6",
+      "path": "files/check_dt2.py",
+      "description": "Original DT2 integer-column and rational-objective checker.",
+      "sha256": "5a29c5d004a87e367ab6a9f0d7b4b888853cc60225b0407fd65c007350d65b33"
+    },
+    {
+      "id": "A7",
+      "path": "files/dt2-dual.json",
+      "description": "Original dual certificate with 271 diameter cuts on a 64 by 64 grid.",
+      "sha256": "715c2c7f6ad80f61061e18d33e80d452d44ce3ef07ada836ffb1f7415290536c"
+    },
+    {
+      "id": "A8",
+      "path": "files/check_all_band.py",
+      "description": "Original all-band integer-column and rational-objective checker.",
+      "sha256": "0f32637bfe3b048b536f65d88baf63a950dff32e4988f1c6d6b67d34974d69fe"
+    },
+    {
+      "id": "A9",
+      "path": "files/all-band-dual.json",
+      "description": "Original all-band certificate on a 128 by 128 grid.",
+      "sha256": "08724e0c0aa081538b0ab7779168be4c985021d9f372112410b151ba370be6e5"
+    },
+    {
+      "id": "A10",
+      "path": "files/check_sources.py",
+      "description": "Fresh exact checks on both witness inputs and a failure before repair.",
+      "sha256": "7026c5d581d69e84c0dde39a30260c517bed7ea9702199238ca68e6400ca9f57"
+    },
+    {
+      "id": "A11",
+      "path": "files/witness-second.json",
+      "description": "Original trigonometric coefficients. The search samples do not certify bounds.",
+      "sha256": "5595920cb2efcdef5c451a3ce306e9d3244ff74b8d697c28acd83b5a34e53259"
+    },
+    {
+      "id": "A12",
+      "path": "files/source-kernel.json",
+      "description": "Original 128 by 128 integer histogram before sector and marginal repair.",
+      "sha256": "ead4c0aeacfd08e8718a0e54f58e44406f608049aa320f7a0620208dc7ca4657"
+    },
+    {
+      "id": "A13",
+      "path": "files/folded-source-binding.json",
+      "description": "Original source digest, folded minimum and rational correlator nodes.",
+      "sha256": "4f5b413cb0fc0186915fae7ecbec5f533242ec50425b0a26c6b95e9256ba82a9"
+    },
+    {
+      "id": "A14",
+      "path": "files/check_bounds.py",
+      "description": "Fresh rational recombination of the published enclosures.",
+      "sha256": "7cf6b569fe860556ea426b8b8f70adac405565438eb23f34d63d864a169012d9"
+    },
+    {
+      "id": "A15",
+      "path": "files/LICENSE-CODE",
+      "description": "MIT license for original programs and mathematical inputs.",
+      "sha256": "df5e4c25b786567d311a46a6843386240d5fd5cdef5488003cafcf5e12480363"
+    },
+    {
+      "id": "A16",
+      "path": "files/LICENSE-TEXT",
+      "description": "Creative Commons Attribution 4.0 for the paper and explanatory text.",
+      "sha256": "ce9110f30772ca48ec3a045e56d4811459c7fb82bda152b69ff7ad5d09da9d78"
+    },
+    {
+      "id": "A17",
+      "path": "files/LICENSE-READER",
+      "description": "Apache 2.0 license for the embedded Pet Theory reader. Font licenses appear in index.html.",
+      "sha256": "fe023ba2e2cc2323dfbbd60e480a1469b67fbf6b00572223643b3a501d4cdaf5"
+    },
+    {
+      "id": "R2f14bf3f779b",
+      "path": "files/result-R2f14bf3f779b.txt",
+      "description": "Standard output of T1",
+      "sha256": "9475643a9b44ae4fef9322f5ad24ae5e77014fe53dffc271cee5f85c77d99814"
+    },
+    {
+      "id": "Rdeb6a0bcbb40",
+      "path": "files/result-Rdeb6a0bcbb40.txt",
+      "description": "Standard output of T2",
+      "sha256": "c2f128e4565eac73ea091fdce59af16dca95eb6b0ae46ce45e8134de52ca3ccd"
+    },
+    {
+      "id": "R6ea2afa9da30",
+      "path": "files/result-R6ea2afa9da30.txt",
+      "description": "Standard output of T3",
+      "sha256": "b69641c5202df11bb8d25846779cc6ae9fb4c3841ca9a6294474e36b86fdb538"
+    }
+  ],
+  "links": [
+    {
+      "from": "C1",
+      "to": "A4",
+      "relation": "replay:guide",
+      "note": "Three offline tests and their dependencies."
+    },
+    {
+      "from": "C2",
+      "to": "C1",
+      "relation": "supports",
+      "note": "The capped DT2 bound applies to every admissible law via Appendix A."
+    },
+    {
+      "from": "C3",
+      "to": "C4",
+      "relation": "qualifies",
+      "note": "A failed check on the source explains why the upper must use the repaired law."
+    },
+    {
+      "from": "C4",
+      "to": "C1",
+      "relation": "supports",
+      "note": "The rational comparison has the strict direction needed for a positive gap."
+    },
+    {
+      "from": "C5",
+      "to": "C1",
+      "relation": "supports",
+      "note": "The compactness argument rules out unattained finite infima."
+    },
+    {
+      "from": "C6",
+      "to": "C1",
+      "relation": "extends",
+      "note": "The supplement treats the problem without a cap."
+    },
+    {
+      "from": "C7",
+      "to": "C1",
+      "relation": "qualifies",
+      "note": "The main theorem still has written and numerical premises outside Lean."
+    },
+    {
+      "from": "C8",
+      "to": "C1",
+      "relation": "precedes",
+      "note": "An earlier comparison used a looser cap and a weaker upper."
+    },
+    {
+      "from": "C9",
+      "to": "C2",
+      "relation": "clarifies",
+      "note": "The stated four-setting scalar consequences alone miss this restriction."
+    },
+    {
+      "from": "C10",
+      "to": "C6",
+      "relation": "qualifies",
+      "note": "A decrease in one limiting profile cannot identify a global optimizer."
+    },
+    {
+      "from": "T2",
+      "to": "A13",
+      "relation": "replay:compares",
+      "note": "Reconstruct the minimum folded height and all 65 correlator nodes from A12."
+    },
+    {
+      "from": "T3",
+      "to": "T1",
+      "relation": "uses",
+      "note": "T3 starts with the paper’s printed rational inequalities. T1 separately checks their finite certificates."
+    }
+  ],
+  "history": [
+    {
+      "event": "Opened",
+      "detail": "Can tightening the dependence budget force a higher minimum sensitivity in the planar Bell model?",
+      "time": "2026-12-29T20:31:55+00:00"
+    },
+    {
+      "event": "Next",
+      "detail": "This is a retrospective reconstruction of Path A. Its timeline records preparation and fresh checks of the pack. The October investigation predates Pet Theory.",
+      "time": "2026-12-29T20:31:55+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "sources S1, S2, S3, S4, S5, S6, S7, S8, S9",
+      "time": "2026-12-29T20:31:55+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S1",
+      "time": "2026-12-29T20:31:55+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S2",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S3",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S4",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S5",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S6",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S7",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S8",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "pin",
+      "detail": "S9",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A1 / files/main.pdf",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A2 / files/extended-results.pdf",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A3 / files/HISTORY.md",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A4 / files/REPLAY.md",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A5 / files/check_duals.py",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A6 / files/check_dt2.py",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A7 / files/dt2-dual.json",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A8 / files/check_all_band.py",
+      "time": "2026-12-29T20:31:56+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A9 / files/all-band-dual.json",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A10 / files/check_sources.py",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A11 / files/witness-second.json",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A12 / files/source-kernel.json",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A13 / files/folded-source-binding.json",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A14 / files/check_bounds.py",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A15 / files/LICENSE-CODE",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A16 / files/LICENSE-TEXT",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A17 / files/LICENSE-READER",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T1, T2, T3, T4",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "Started T1",
+      "detail": "python3 -I -B check_duals.py",
+      "time": "2026-12-29T20:31:57+00:00"
+    },
+    {
+      "event": "T1 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T1 / supported",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "Started T2",
+      "detail": "python3 -I -B check_sources.py",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "T2 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T2 / supported",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "Started T3",
+      "detail": "python3 -I -B check_bounds.py",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "T3 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T3 / supported",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C1, C2, C3, C4, C5, C6, C7, C8, C9, C10",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links replay:guide, supports, qualifies, supports, supports, extends, qualifies, precedes, clarifies, qualifies, replay:compares, uses",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "rights",
+      "detail": "Leonardo Miranda, 2026. Papers and explanatory text are CC BY 4.0. Code and mathematical inputs are MIT. See files/LICENSE-TEXT and files/LICENSE-CODE. See files/LICENSE-READER for the Apache 2.0 license of the embedded Pet Theory reader. Font licenses appear in index.html. OpenAI Codex prepared this retrospective and the new checks.",
+      "time": "2026-12-29T20:31:58+00:00"
+    },
+    {
+      "event": "omit",
+      "detail": "The October notebooks, exploratory calculations, internal reviews and third-party papers are outside this pack. HISTORY.md summarizes selected decisions. The two original PDFs include their historical references.",
+      "time": "2026-12-29T20:31:59+00:00"
+    },
+    {
+      "event": "omit",
+      "detail": "The full interval verification, Lean sources, audit tools and COVERAGE.md are in the separate v1.0.0 companion. The three recorded runs here require only the selected inputs and Python.",
+      "time": "2026-12-29T20:31:59+00:00"
+    },
+    {
+      "event": "Next",
+      "detail": "The unrepaired source failed at a single midpoint. Use the corrected witness for the upper. Keep the continuum arguments and interval enclosures visible beside the replay.",
+      "time": "2026-12-29T20:31:59+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "paper",
+      "time": "2026-12-29T20:31:59+00:00"
+    },
+    {
+      "event": "Next",
+      "detail": "Fork the study and vary only the tight cap to 0.225. Test the sign of the certified difference before interpreting any change in the true optimum.",
+      "time": "2026-12-29T20:31:59+00:00"
+    }
+  ],
+  "omissions": [
+    "The October notebooks, exploratory calculations, internal reviews and third-party papers are outside this pack. HISTORY.md summarizes selected decisions. The two original PDFs include their historical references.",
+    "The full interval verification, Lean sources, audit tools and COVERAGE.md are in the separate v1.0.0 companion. The three recorded runs here require only the selected inputs and Python."
+  ],
+  "rights": "Leonardo Miranda, 2026. Papers and explanatory text are CC BY 4.0. Code and mathematical inputs are MIT. See files/LICENSE-TEXT and files/LICENSE-CODE. See files/LICENSE-READER for the Apache 2.0 license of the embedded Pet Theory reader. Font licenses appear in index.html. OpenAI Codex prepared this retrospective and the new checks.",
+  "id": "cca23deae48e49a184089cba151ad8f6",
+  "question": "Can tightening the dependence budget force a higher minimum sensitivity in the planar Bell model?",
+  "paper": {
+    "title": "The cost of tightening a Bell model’s dependence budget",
+    "authors": [
+      "Leonardo Miranda’s 2026 preprint, reconstructed by OpenAI Codex"
+    ],
+    "abstract": "How much faster must a hidden distribution change with the settings if we limit how far it can move? In one planar Bell model class, reducing the allowed diameter from 0.32 to 0.2175 raises the minimum sensitivity by at least 0.012069763802078 per radian. Both minima exist. The optimizing distributions remain unknown. [C1]",
+    "sections": [
+      {
+        "title": "What stays fixed",
+        "body": "Alice and Bob choose angles a and b independently and uniformly on a circle of length π. A hidden angle c has a conditional density that can depend on the pair of settings. Averaging over either setting gives the same uniform hidden law. The local outputs are the signs of cos 2(c−a) and cos 2(c−b). The model must give each pair of signs (u,v) probability (1 + uv cos 2(a−b))/4 at every setting. [S1]\n\nThe laws vary continuously in L1, rotate with the settings and respect exchange symmetry. D is their largest total variation distance, half the L1 distance. L is the least bound on how fast they change per radian, using the sum of the two circular distances. F(d) is the infimum of L over exact models with D at most d. [A1]"
+      },
+      {
+        "title": "Why two examples were insufficient",
+        "body": "The October investigation found examples that ranked the two costs in opposite orders. A third model might have beaten both. To compare optima, the proof had to exclude every sufficiently insensitive model at the tighter budget. [C8, A3]\n\nThe paper projects a continuum law onto integrated triangle masses. A rational certificate gives L + 1.618686 D ≥ 0.908316. At D ≤ 0.2175 this forces L ≥ 0.556251795. A pair of numbers passing the direct quartet bounds still violates this inequality. [C2, C9]"
+      },
+      {
+        "title": "Two different jobs for the witnesses",
+        "body": "The first model has certified diameter below 0.217456 and sensitivity below 2.612. That proves finite feasibility. The second model must have D at most 0.32 and L below 0.556251795. [S3, S4]\n\nIts starting histogram has the right marginals but misses the cosine target at the first cell midpoint. A sector reweighting fixes the outcome probabilities. A second correction restores the marginals. Counting moving jumps as well as changes inside cells gives an upper bound of 0.544182031197922. [T2, C4]\n\nWhy are the infima attained? Rotating both settings translates the hidden density. A uniform sensitivity bound therefore controls these translations. Cell averages and a finite setting net approximate the whole family uniformly. The constraints survive limits in conditional total variation, so a minimizing sequence has an admissible limit along a subsequence. [C5]"
+      },
+      {
+        "title": "What remains open",
+        "body": "The supplement shows that the uncapped minimum lies above 0.515749479975 and at or below 0.544182031197922. A cap of 0.4274 already permits that optimum. Earlier work on nearly coincident settings also warns that reducing one limiting cost can raise the worst cost elsewhere. [A2, C6, C10]\n\nThe affine lower bound crosses the repaired model’s upper bound near a cap of 0.22496. A fork can test what happens at 0.225. Losing this certificate’s strict gap would leave the actual ordering open. [T3]"
+      },
+      {
+        "title": "Which checks are new",
+        "body": "The original work predates Pet Theory. This pack preserves the preprint and supplement and reconstructs selected decisions. The dates in its activity history belong to the reconstruction. [A1, A2, A3]\n\nThe new runs check both finite lower certificates, selected witness identities and exact bound arithmetic. The analytic proofs and full interval checks remain separate. The original Lean formalization is partial. [A4, T1, T2, T3, C7]"
+      }
+    ],
+    "limitations": [
+      "The result depends on the specified representation, responses, prior and metric. It supplies no preparation mechanism or experimental test of superdeterminism.",
+      "The preprint credits precedents in Bell inequalities, constrained transport and probability kernels. Priority remains unresolved. There has been no external peer review.",
+      "The original investigation used AI extensively. This reconstruction neither repeats the literature review nor independently reimplements the certificate verifiers. [S7]"
+    ],
+    "questions": [
+      "At cap 0.225, does the same affine certificate still separate the optimum from the upper at 0.32? What stronger bound would be needed?",
+      "Can a model with sensitivity below 0.54 survive full checks of positivity, both marginals, every outcome sector and all moving jumps?",
+      "Which dependence cap first permits an uncapped optimizer? Is the optimizing law unique?"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+DT2: 14305 columns, L + 1.618686 D >= 0.908316
+DT2: rejected a positive inequality multiplier and a damaged equality multiplier
+All-band: 57409 columns, L > 0.515749479975
+All-band: rejected a positive inequality multiplier and a damaged equality multiplier

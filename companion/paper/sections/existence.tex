@@ -1,0 +1,39 @@
+\section{Existence and shape of the frontier}\label{sec:existence}
+The strict comparison would remain an inequality between infima without an existence argument. Here the chosen topology and covariance provide enough compactness to prove attainment.
+
+\begin{proposition}[Compactness and attainment]\label{prop:compact}
+For finite $K$, the sublevel of exact models in $\Rpair$ with $L\le K$ and $D\le d$ is compact in
+\[
+ d_\infty(\rho,\eta)=\sup_{a,b}\TV(\rho_{ab},\eta_{ab}).
+\]
+Consequently every finite value of $\Fp$ is attained.
+\end{proposition}
+
+\begin{proof}[Proof outline]
+Covariance turns sensitivity in settings into control of translations in the hidden angle:
+\begin{equation}\label{eq:translation}
+ \|\rho_{ab}(\cdot+t)-\rho_{ab}\|_1
+ \le4K\dist_\pi(t,0).
+\end{equation}
+Uniform cell averaging in $c$ therefore approximates every density uniformly in $L^1$. The averaged densities lie in a finite probability simplex. A finite setting net, together with setting equicontinuity, then gives total boundedness for the entire family of conditional laws. This is the finite-projection form of the standard translation-compactness argument~\cite{ref12}.
+
+Uniform conditional $L^1$ convergence preserves positivity, normalization, the symmetries, the pairwise integrals and every fixed-setting outcome probability. The diameter bound is closed and $L$ is lower semicontinuous. Closedness and completeness give compactness. A minimizing sequence for a finite infimum has bounded sensitivity, and its limit attains the infimum. Appendix~\ref{app:attainment} gives the estimates and all closure steps.
+\end{proof}
+
+Absolute continuity is retained in this argument: the limit is taken in $L^1$, not merely weakly as a joint measure. By contrast, restricting the densities to be pointwise smooth would give a class that need not be closed. The proposition makes no smoothness assertion about an optimizer.
+
+\begin{proposition}[Convexity]\label{prop:convex}
+The extended-valued frontier $\Fp$ is nonincreasing and convex. On the interior of its finite domain it is continuous.
+\end{proposition}
+\begin{proof}
+Increasing a budget enlarges the feasible set. For convexity, mix two densities in the \emph{same} hidden representation. All exact identities and positivity are preserved, while convexity of the $L^1$ norm gives
+\begin{align*}
+ D((1-t)\rho+t\eta)&\le(1-t)D(\rho)+tD(\eta),\\
+ L((1-t)\rho+t\eta)&\le(1-t)L(\rho)+tL(\eta).
+\end{align*}
+Apply this to minimizers at finite budgets; cases with an infinite right-hand side are immediate. Continuity on the interior of the finite domain is the usual property of a finite convex function.
+\end{proof}
+
+It follows that $\Fp$ cannot be constant on the whole interval $[d_-,d_+]$. A nonincreasing convex function that has equal values at two finite arguments stays constant thereafter. Since the small-diameter witness is feasible strictly below $d_-$, continuity at $d_-$ and the strict gap imply that $\Fp(d)>\Fp(d_+)$ on some interval to the right of $d_-$. On that interval an equal pair of values would force equality at $d_+$, a contradiction. Hence there is a nonempty strictly decreasing interval. This argument does not locate its endpoint or identify any eventual plateau.
+
+The existence result answers one optimizer question affirmatively: an optimal configuration exists at each of the two budgets. Its formula, exact resource values, uniqueness, and regularity beyond the declared $L^1$ class remain unknown. These are distinct questions from the existence proved here and are not prerequisites for the finite comparison.

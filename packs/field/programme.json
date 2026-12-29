@@ -1,0 +1,877 @@
+{
+  "id": "edc3de823c56451596dd9b1d698e33b8",
+  "version": "programme-1",
+  "interest": "Can the proposed 0.05 conditional covariance cost be met on the exact eight sectors in E, and does it survive a change of angular resolution?",
+  "limit": 8,
+  "used": 7,
+  "status": "paused",
+  "next": "F completed the E:A6 follow-up. F:C1 and F:C2 are provisional. A new investigator can check the fixed-law midpoint contrast from the stored definitions alone, including all 256 selector-specific pools. For a further research question, fix the conditioning register from an independently specified physical mechanism and test whether its assumptions imply either imposed cap. No authority to launch or download carries over.",
+  "paths": [
+    {
+      "id": "A",
+      "question": "Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?",
+      "why": "W9 pp.42–43 (3.19,3.25) uses signs. Its p.78 filter account calls back to (3.26) but leaves the conditioning ambiguous. W45 p.14 n.4 and W32 p.13 limit generality. W37 §5 already succeeds with different weights. Is there a quantitative constraint on reusing this particular law?",
+      "priority": 1,
+      "origin": "",
+      "origin_digest": "",
+      "status": "paused",
+      "worker": "coordinator",
+      "coverage": "Exact conditional table interval and sharp calibration costs with W9 (3.25). At 22.5° arbitrary couplings give at least 25.5122% disagreement vs 14.6447% required. Direct certified integration puts the gap above 0.108. Original signs and W37 atomic Malus control both work. Two independent mathematical helpers agreed.",
+      "remaining": "W9 p.78 does not say that the filter state ensemble retains Malus probabilities given a,b,c. The obstruction is conditional. Calibration after pooling the remote setting, implementability, and field relevance remain open. No formal independent novelty review.",
+      "next": "Reopen A if a source or dynamical argument fixes both conditional Malus marginals in the pair ensemble and the fixed-weight result adds an inference beyond prior bounds. For a separate child of A, retain (3.26) and require Malus only given a,c or b,c with the remote setting integrated using its conditional law. Seek an explicit coupling giving all four ideal cells almost everywhere or a separating integral inequality. The sign control alone fails even this pooled calibration.",
+      "novelty": "S1–S2 specify the particular CAI comparison. S3 (10–11) gives the bound already. Branciard 1305.4671v2 p.3 (4–9) already integrates and interpolates for uniform Bloch vectors. S4 succeeds for different weights. Only the evaluation for (3.25) and sharp costs might add information. A3 logs limited searches and the pending unregistered online comparison. Priority unestablished.",
+      "review": "Direct coordinator review, no independent challenge. T1 replay matched. I integrated w, wp and wq by trigonometric antiderivatives between sign, ordering and clipping crossings in c. At π/8 the sharp disagreement range is [0.25512228824,0.38408031166] versus 0.14644660941 required. The certified T1 gap exceeds 0.108. This excludes the T2 coupling rival. In general cos(4c−2a−2b) is uniform on [−1,1], giving both 2/3 moments in C1. Clipping attains C2 (summed mean 0.10867567884, cap 0.05593083000) with all cells correct. S1 signs and S4 atoms after the outcome flip both fit, changing response or weight respectively. Verified K1–K6. S3 (10–11) and Branciard arXiv:1305.4671v2 p.3 (4–9, online, registration pending) already give positivity and endpoint mixing, the latter for a uniform sphere. S8 assumes measurement independence. The particular weight and costs give a conditional consistency check. S2 p.78 specifies the same filter operation but does not fix the ensemble of filter states at given a,b,c. S5 n.4 allows model dependence and S6 allows a field ontology. Thus neither a conflict with CAI nor a novel field consequence is established. No formal novelty review.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S8",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "R01a6f95a1010",
+        "T1",
+        "T2",
+        "C1",
+        "C2"
+      ],
+      "history": [
+        {
+          "time": "2026-12-29T15:25:39+00:00",
+          "event": "Proposed",
+          "detail": "W9 pp.42–43 (3.19,3.25) uses signs. Its p.78 filter account calls back to (3.26) but leaves the conditioning ambiguous. W45 p.14 n.4 and W32 p.13 limit generality. W37 §5 already succeeds with different weights. Is there a quantitative constraint on reusing this particular law?"
+        },
+        {
+          "time": "2026-12-29T15:27:52+00:00",
+          "event": "Assigned",
+          "detail": "Unit 1 · coordinator · Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?"
+        },
+        {
+          "time": "2026-12-29T15:33:19+00:00",
+          "event": "Returned",
+          "detail": "Exact conditional table interval and sharp calibration costs with W9 (3.25). At 22.5° arbitrary couplings give at least 25.5122% disagreement vs 14.6447% required. Direct certified integration puts the gap above 0.108. Original signs and W37 atomic Malus control both work. Two independent mathematical helpers agreed. · Proposed next test: Fresh review should challenge conditioning and the overlap in A3 before any promotion. The consequential unresolved test is whether the same joint (3.26) can match the Bell table almost everywhere with only P(+|a,c) and P(+|b,c) calibrated after averaging over the other setting. Seek an explicit coupling or a separating integral inequality."
+        },
+        {
+          "time": "2026-12-29T15:35:28+00:00",
+          "event": "paused",
+          "detail": "coordinator · Direct coordinator review, no independent challenge. T1 replay matched. I integrated w, wp and wq by trigonometric antiderivatives between sign, ordering and clipping crossings in c. At π/8 the sharp disagreement range is [0.25512228824,0.38408031166] versus 0.14644660941 required. The certified T1 gap exceeds 0.108. This excludes the T2 coupling rival. In general cos(4c−2a−2b) is uniform on [−1,1], giving both 2/3 moments in C1. Clipping attains C2 (summed mean 0.10867567884, cap 0.05593083000) with all cells correct. S1 signs and S4 atoms after the outcome flip both fit, changing response or weight respectively. Verified K1–K6. S3 (10–11) and Branciard arXiv:1305.4671v2 p.3 (4–9, online, registration pending) already give positivity and endpoint mixing, the latter for a uniform sphere. S8 assumes measurement independence. The particular weight and costs give a conditional consistency check. S2 p.78 specifies the same filter operation but does not fix the ensemble of filter states at given a,b,c. S5 n.4 allows model dependence and S6 allows a field ontology. Thus neither a conflict with CAI nor a novel field consequence is established. No formal novelty review. · Reopen A if a source or dynamical argument fixes both conditional Malus marginals in the pair ensemble and the fixed-weight result adds an inference beyond prior bounds. For a separate child of A, retain (3.26) and require Malus only given a,c or b,c with the remote setting integrated using its conditional law. Seek an explicit coupling giving all four ideal cells almost everywhere or a separating integral inequality. The sign control alone fails even this pooled calibration."
+        }
+      ],
+      "rounds": [
+        {
+          "unit": 1,
+          "worker": "coordinator",
+          "start": "2026-12-29T15:27:52+00:00",
+          "before": "3157a05e14271dc7600b73201c3a8ae4562a156d4c28b2ad43c999dba8325488",
+          "inputs": [],
+          "state": "paused",
+          "design": {
+            "rival": "Even with both Malus marginals given a,b,c, a coupling of the filters might fit the whole table. The text may require calibration only in a coarser ensemble.",
+            "test": "At a=0, b=π/8 fix W9 (3.25). Optimize the disagreement over all binary couplings with the two conditional Malus marginals. Check normalization, unbiasedness, both bounds and attainability against (3.13), sign and W37 controls. Use exact algebra and an independent certified integration. Quantify any calibration cost.",
+            "stop_if": "A feasible coupling at this pair defeats exclusion there. Demand a certified gap for exclusion. A coarser calibration or different weight is out of scope. Drop any priority claim if the result is implied for this weight."
+          },
+          "discovery": "ec52862f11034a1ea50283e5eeb153f5",
+          "after": "cdd85176a0d9d933248d43aabcdaa227b7b189eada37b29037f116454ec97545",
+          "proposal": "Fresh review should challenge conditioning and the overlap in A3 before any promotion. The consequential unresolved test is whether the same joint (3.26) can match the Bell table almost everywhere with only P(+|a,c) and P(+|b,c) calibrated after averaging over the other setting. Seek an explicit coupling or a separating integral inequality.",
+          "coverage": "Exact conditional table interval and sharp calibration costs with W9 (3.25). At 22.5° arbitrary couplings give at least 25.5122% disagreement vs 14.6447% required. Direct certified integration puts the gap above 0.108. Original signs and W37 atomic Malus control both work. Two independent mathematical helpers agreed.",
+          "remaining": "W9 p.78 does not say that the filter state ensemble retains Malus probabilities given a,b,c. The obstruction is conditional. Calibration after pooling the remote setting, implementability, and field relevance remain open. No formal independent novelty review.",
+          "novelty": "S1–S2 specify the particular CAI comparison. S3 (10–11) gives the bound already. Branciard 1305.4671v2 p.3 (4–9) already integrates and interpolates for uniform Bloch vectors. S4 succeeds for different weights. Only the evaluation for (3.25) and sharp costs might add information. A3 logs limited searches and the pending unregistered online comparison. Priority unestablished.",
+          "next": "Reopen A if a source or dynamical argument fixes both conditional Malus marginals in the pair ensemble and the fixed-weight result adds an inference beyond prior bounds. For a separate child of A, retain (3.26) and require Malus only given a,c or b,c with the remote setting integrated using its conditional law. Seek an explicit coupling giving all four ideal cells almost everywhere or a separating integral inequality. The sign control alone fails even this pooled calibration.",
+          "evidence": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S8",
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "R01a6f95a1010",
+            "T1",
+            "T2",
+            "C1",
+            "C2"
+          ],
+          "by": "coordinator",
+          "review": "Direct coordinator review, no independent challenge. T1 replay matched. I integrated w, wp and wq by trigonometric antiderivatives between sign, ordering and clipping crossings in c. At π/8 the sharp disagreement range is [0.25512228824,0.38408031166] versus 0.14644660941 required. The certified T1 gap exceeds 0.108. This excludes the T2 coupling rival. In general cos(4c−2a−2b) is uniform on [−1,1], giving both 2/3 moments in C1. Clipping attains C2 (summed mean 0.10867567884, cap 0.05593083000) with all cells correct. S1 signs and S4 atoms after the outcome flip both fit, changing response or weight respectively. Verified K1–K6. S3 (10–11) and Branciard arXiv:1305.4671v2 p.3 (4–9, online, registration pending) already give positivity and endpoint mixing, the latter for a uniform sphere. S8 assumes measurement independence. The particular weight and costs give a conditional consistency check. S2 p.78 specifies the same filter operation but does not fix the ensemble of filter states at given a,b,c. S5 n.4 allows model dependence and S6 allows a field ontology. Thus neither a conflict with CAI nor a novel field consequence is established. No formal novelty review."
+        }
+      ],
+      "digest": "cdd85176a0d9d933248d43aabcdaa227b7b189eada37b29037f116454ec97545",
+      "design": {
+        "rival": "Correlated filter states can supply the joint statistics even when each conditional marginal is calibrated. Alternatively the calibration applies only to separately prepared photons.",
+        "test": "Keep (3.25) exactly. At a=0, b=π/8 allow every binary joint law given a,b,c with plus probabilities cos²(c−a), cos²(c−b). Bound the attainable integrated table by W36 (10–11), including unbiased marginals. Compare with (3.13), with the original signs and W37 (6–10) as controls. Seek an exact witness or a certified gap.",
+        "stop_if": "An explicit feasible coupling kills exclusion at this pair. A gap must survive arbitrary couplings and certified errors. Drop novelty if implied for this weight already. If only weaker calibration is warranted, do not claim a contradiction."
+      }
+    },
+    {
+      "id": "B",
+      "question": "Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?",
+      "why": "W9 pp.22,44 allows permutations and envisages quasar settings. W22 p.5 and W30 (3–4,20) challenge device invariance using a broader ensemble. W32 p.13 makes including the setting devices in one dynamics important.",
+      "priority": 2,
+      "origin": "",
+      "origin_digest": "",
+      "status": "continue",
+      "worker": "coordinator",
+      "coverage": "A7 proves the sharp D versus U boundary for the W9 optical example with ideal cells for all 64 records. At the selector floor D=0.1187184335 the full angle requires U≥0.0839890873. Eight sectors or matching parity allow 0.0732233047. Four bins per sector suffice to preserve the entire continuous boundary. T3 failed a midpoint tolerance. T4 split integration passed 17 checks with maximum error 9.02e-16. T5 independently reconstructed all five vertices by finite sums. A9 records two mathematical checks, disagreements and a successful hostile challenge to the simple lift.",
+      "remaining": "Exact angles, uniform devices, ideal tables, fixed signs and engineered stationary weights. Neither budget is an observed Bell statistic. No physical law fixing these budgets, unrestricted CAI consequence or proof of smallest partition. No formal independent challenge or novelty review.",
+      "next": "Keep C3 provisional. Test whether a physically justified restriction on stationary device preparations in this same optical model limits D or U independently of the Bell tables and discriminates between the eight-sector and full-law predictions. Check the 0.0026914457 gap against finite realization errors. Pause if only chosen weights give the restriction. Require separate challenge and novelty check before promotion.",
+      "novelty": "W30 v5 (11–12) and p.11 identify the unused-output issue. W46 §4.2 (12) covers the tables-only floor. W33 v1 Table I fixes a competing label pool. A7 distinguishes even preparations with identical pooled W and complete Bell tables via two conditional dependencies. Bounded public search and W9 v3, W30, W33, W46 and supplementary Friedman comparison in A9 leave priority open.",
+      "review": "Coordinator self-review of C3. T6 defeats eight-sector sufficiency under the stated assumptions. T3 missed tolerance at j=9. T4 and T5 replayed byte-for-byte. I checked A7 including the three positive-part bounds, signs, normalization and interpolation. The e allocation bounds are 0.00328804 and 0.01195399. Projection contracts both costs and restoring equal copies preserves the ideal cells. A2 transports any supplied row law by permutations.\n\nIndependent arithmetic without symmetrizing the 64 by 32 array gave wD+U at least (0.310660171780,0.436313674743,0.497806335861,0.558862821497) for w=(2,3,7/2,4). Reproduction using A7 column order and zero-based indices: h=min(weight index, bin index). Take (N,M,L)=(1,0,0),(1,1,1/3),(1/2,1,0),(0,1,0) indexed by h. Set A=w/2+N−1, C=A−M, H=A−L, B=w−H except B=w/2 for h=3, o=1−N. Test q minus its R mean with rows 0, (−A,A,C,−C), (−B,H,H,B−2H) for O,J,K. Test q minus its (s,I) mean with (o,N,N,0),(0,0,M,1),(o+B−w/2,L,L,1). Ranges ≤w,1 bound these by TV. Center each test on its own blocks and add. On J,K only subtract row offset (w/2−1)+(1−w)1{loss}. Minimize residual coefficient per state over records at fixed s, weight by integrated (3.25), average s and restore mean offset 3[(w/2−1)+(1−w)p]/4. Rational coefficients and trig integrals reproduce all vertices with the parity floor to 1e−12. At U≤p/2, D≥0.1214098792 versus attainable 0.1187184335 in sectors. At that floor full U≥0.0839890873.\n\nVerified K1–K12 anchors and relevant originals. W30 v5 (3–4) holds by design, (11) gives U=0 for this source, and (24) addresses another variable. W33 v1 Table I after Bayes and W46 §4.2 (12) via reference-law algebra account for the alternative pool and tables-only floor 0.0258883476, not this within-pool gap. W9 v3 (3.19,25) at four settings motivates the finite preparation check. Imposing W on every record collapses it to U=0,D=0.1553300859. The p.78 filter reading, W36 positivity and W37 atomic Malus model concern different assumptions. W32 v3 p.13 even allows no photon angle. No physical law sets these costs and Bell tables cannot distinguish them. Bounded public search on mechanisms and TV dependence leaves priority open. No independent challenge or novelty clearance.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S7",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "A2",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "C3",
+        "R4218f39bae41",
+        "Re8bb6d3d8218",
+        "R0ff02d251bd9"
+      ],
+      "history": [
+        {
+          "time": "2026-12-29T15:25:39+00:00",
+          "event": "Proposed",
+          "detail": "W9 pp.22,44 allows permutations and envisages quasar settings. W22 p.5 and W30 (3–4,20) challenge device invariance using a broader ensemble. W32 p.13 makes including the setting devices in one dynamics important."
+        },
+        {
+          "time": "2026-12-29T15:48:48+00:00",
+          "event": "Assigned",
+          "detail": "Unit 3 · coordinator · Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?"
+        },
+        {
+          "time": "2026-12-29T15:58:23+00:00",
+          "event": "Returned",
+          "detail": "Exact 64-record check and analytic proof for W9 (3.19,25) on four optical axes. Reversible shift and copy dynamics admit stationary reweightings with the same pooled angle law, three-output margins, unbiased singles and fixed CHSH in each unused pair, yet same-setting TV up to 1−1/√2. Interior witness has all 512 atoms. Separate control requiring ideal full-record tables gives sharp selector dependence minima 0.02588835 without and 0.11871843 with the pooled law. Two independent mathematical checks, hostile objection and controls in A3. · Proposed next test: Fresh review of B:C2 first. Verify both continuum witnesses, the losing-pair projection to S12 and whether conditional measurement-dependence bounds already imply the cost. Challenge whether the source restriction changes any viable CAI preparation. Require independent novelty check before promotion."
+        },
+        {
+          "time": "2026-12-29T16:01:22+00:00",
+          "event": "continue",
+          "detail": "coordinator · T1 contradicts universal full-record invariance in this finite model. Inspected A1–A4, matched the exact receipt and independently integrated the optical signs and densities on 65,536 midpoints across 64 records (absolute error below 1e-8). Dropping each bit forces alternating deviations, and positivity bounds their loss mass by p=(2−√2)/4. The interior and edge give same-setting TV p and 2p with all 16 CHSH scores 2√2. Product S=2 and baseline reset S=2.207107. This changes unused-output strata, not device averages. W30 v5 (3–4) already identifies this vulnerability. Rotation covariance removes it. W9 v3 pp.22,42–45 does not select cycle weights, and W32 v3 p.13 allows a different ontology. The reversible gates transport engineered preparations. No general CAI consequence follows. For T2, W46 §4.2 (12) applied algebraically at fixed raw outputs with both wings varying gives D≥(2√2−2)/32 after their 1/4 weight. The attaining control pools to W33 v1 Table I with the (13) flip. For pooled W9, reset matching parity is at least 3/8+p/4 versus actual 2p, yielding D≥(7√2−8)/16. Checked continuum saturation by splitting into min density and max minus min, with no sign cancellation in TV. Only that parity statistic is needed for the stronger lower bound. W30 (11–12,24) concerns additional independence and a different label. Neither an accessible reset nor priority or physical necessity of the coarse-source cost has been established. Direct review only. · Keep C2 provisional. Test whether the extra cost constrains preparations motivated by W30 (11). At fixed signs, uniform records and ideal tables, bound D against mean TV from removing unused-output dependence at fixed settings and selectors. Compare pooled W9 with its parity statistic alone and the W46/W33 control. Require a concrete excluded preparation or tradeoff beyond the known inequality, otherwise pause. Separate challenge and novelty review before any promotion."
+        },
+        {
+          "time": "2026-12-29T16:02:49+00:00",
+          "event": "Assigned",
+          "detail": "Unit 4 · coordinator · Keep C2 provisional. Test whether the extra cost constrains preparations motivated by W30 (11). At fixed signs, uniform records and ideal tables, bound D against mean TV from removing unused-output dependence at fixed settings and selectors. Compare pooled W9 with its parity statistic alone and the W46/W33 control. Require a concrete excluded preparation or tradeoff beyond the known inequality, otherwise pause. Separate challenge and novelty review before any promotion."
+        },
+        {
+          "time": "2026-12-29T16:11:39+00:00",
+          "event": "Returned",
+          "detail": "A7 proves the sharp D versus U boundary for the W9 optical example with ideal cells for all 64 records. At the selector floor D=0.1187184335 the full angle requires U≥0.0839890873. Eight sectors or matching parity allow 0.0732233047. Four bins per sector suffice to preserve the entire continuous boundary. T3 failed a midpoint tolerance. T4 split integration passed 17 checks with maximum error 9.02e-16. T5 independently reconstructed all five vertices by finite sums. A9 records two mathematical checks, disagreements and a successful hostile challenge to the simple lift. · Proposed next test: Fresh review of C3. Challenge the symmetrization and three supporting inequalities on the original 64 by 32 problem, check equivalent dependence results and assess the physical need for the budgets. If sound, test stability to approximate pooled masses and losses. Require separate challenge and novelty check before promotion."
+        },
+        {
+          "time": "2026-12-29T16:15:20+00:00",
+          "event": "continue",
+          "detail": "coordinator · Coordinator self-review of C3. T6 defeats eight-sector sufficiency under the stated assumptions. T3 missed tolerance at j=9. T4 and T5 replayed byte-for-byte. I checked A7 including the three positive-part bounds, signs, normalization and interpolation. The e allocation bounds are 0.00328804 and 0.01195399. Projection contracts both costs and restoring equal copies preserves the ideal cells. A2 transports any supplied row law by permutations.\n\nIndependent arithmetic without symmetrizing the 64 by 32 array gave wD+U at least (0.310660171780,0.436313674743,0.497806335861,0.558862821497) for w=(2,3,7/2,4). Reproduction using A7 column order and zero-based indices: h=min(weight index, bin index). Take (N,M,L)=(1,0,0),(1,1,1/3),(1/2,1,0),(0,1,0) indexed by h. Set A=w/2+N−1, C=A−M, H=A−L, B=w−H except B=w/2 for h=3, o=1−N. Test q minus its R mean with rows 0, (−A,A,C,−C), (−B,H,H,B−2H) for O,J,K. Test q minus its (s,I) mean with (o,N,N,0),(0,0,M,1),(o+B−w/2,L,L,1). Ranges ≤w,1 bound these by TV. Center each test on its own blocks and add. On J,K only subtract row offset (w/2−1)+(1−w)1{loss}. Minimize residual coefficient per state over records at fixed s, weight by integrated (3.25), average s and restore mean offset 3[(w/2−1)+(1−w)p]/4. Rational coefficients and trig integrals reproduce all vertices with the parity floor to 1e−12. At U≤p/2, D≥0.1214098792 versus attainable 0.1187184335 in sectors. At that floor full U≥0.0839890873.\n\nVerified K1–K12 anchors and relevant originals. W30 v5 (3–4) holds by design, (11) gives U=0 for this source, and (24) addresses another variable. W33 v1 Table I after Bayes and W46 §4.2 (12) via reference-law algebra account for the alternative pool and tables-only floor 0.0258883476, not this within-pool gap. W9 v3 (3.19,25) at four settings motivates the finite preparation check. Imposing W on every record collapses it to U=0,D=0.1553300859. The p.78 filter reading, W36 positivity and W37 atomic Malus model concern different assumptions. W32 v3 p.13 even allows no photon angle. No physical law sets these costs and Bell tables cannot distinguish them. Bounded public search on mechanisms and TV dependence leaves priority open. No independent challenge or novelty clearance. · Keep C3 provisional. Test whether a physically justified restriction on stationary device preparations in this same optical model limits D or U independently of the Bell tables and discriminates between the eight-sector and full-law predictions. Check the 0.0026914457 gap against finite realization errors. Pause if only chosen weights give the restriction. Require separate challenge and novelty check before promotion."
+        }
+      ],
+      "rounds": [
+        {
+          "unit": 3,
+          "worker": "coordinator",
+          "start": "2026-12-29T15:48:48+00:00",
+          "before": "ad01e45a51549b65d3d69c1e4ae3033a9db6a8d82300a4d49c39a97c8ee69c54",
+          "inputs": [],
+          "state": "continue",
+          "design": {
+            "rival": "The three-angle conditional law, reversibility, interchangeable generators and all lower-order source/device marginals might already force complete-record invariance. Conversely an apparent failure could be a stored Bell table, change in settings or loss of the pooled law.",
+            "test": "At CHSH optical angles use the exact sign-sector masses of W9 (3.19,25). Supply a finite reversible local rule for source and devices, and vary stationary cycle weights subject to a uniform six-bit record, label exchange, half-turn pairing and fixed joint source marginals after dropping ANY one raw output (retain both selectors). Compare all 64 outcome tables with the baseline, including unused-output stratified CHSH and unbiasedness. Bound any attainable gap exactly. Challenge physical and symmetry assumptions.",
+            "stop_if": "One admissible discrepancy kills universal invariance for this model. Shelve if wired in, unsupported records, loss of the selected law or Bell violation, trivial family, or no independent motivation for constraints. No inference to unrestricted CAI."
+          },
+          "discovery": "ec52862f11034a1ea50283e5eeb153f5",
+          "after": "d5752ddc77de510e7133cb066642d56fe369957986c7777aeac58e52d2ed5215",
+          "proposal": "Fresh review of B:C2 first. Verify both continuum witnesses, the losing-pair projection to S12 and whether conditional measurement-dependence bounds already imply the cost. Challenge whether the source restriction changes any viable CAI preparation. Require independent novelty check before promotion.",
+          "coverage": "Exact 64-record check and analytic proof for W9 (3.19,25) on four optical axes. Reversible shift and copy dynamics admit stationary reweightings with the same pooled angle law, three-output margins, unbiased singles and fixed CHSH in each unused pair, yet same-setting TV up to 1−1/√2. Interior witness has all 512 atoms. Separate control requiring ideal full-record tables gives sharp selector dependence minima 0.02588835 without and 0.11871843 with the pooled law. Two independent mathematical checks, hostile objection and controls in A3.",
+          "remaining": "Initial weights supply correlations. No dynamical selection or operational access to c. Added rotation covariance kills the parity effect. Uniform records, fixed optical signs and exact angles limit inference. S9 preview only. No formal independent challenge or novelty check.",
+          "novelty": "S2 (3–4,11–12,20) already identifies unused-output sensitivity. S12 Table I is the pooled control, with its own information objective. Potential difference is sharp average TV required upon selector reset conditional on raw outputs under the specific W9 law versus identical record tables alone. S10 (24) uses a different variable. A3 search is bounded. Priority open.",
+          "next": "Keep C2 provisional. Test whether the extra cost constrains preparations motivated by W30 (11). At fixed signs, uniform records and ideal tables, bound D against mean TV from removing unused-output dependence at fixed settings and selectors. Compare pooled W9 with its parity statistic alone and the W46/W33 control. Require a concrete excluded preparation or tradeoff beyond the known inequality, otherwise pause. Separate challenge and novelty review before any promotion.",
+          "evidence": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S12",
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "T1",
+            "T2",
+            "C1",
+            "C2",
+            "Rd4c9e9d9a3a1"
+          ],
+          "by": "coordinator",
+          "review": "T1 contradicts universal full-record invariance in this finite model. Inspected A1–A4, matched the exact receipt and independently integrated the optical signs and densities on 65,536 midpoints across 64 records (absolute error below 1e-8). Dropping each bit forces alternating deviations, and positivity bounds their loss mass by p=(2−√2)/4. The interior and edge give same-setting TV p and 2p with all 16 CHSH scores 2√2. Product S=2 and baseline reset S=2.207107. This changes unused-output strata, not device averages. W30 v5 (3–4) already identifies this vulnerability. Rotation covariance removes it. W9 v3 pp.22,42–45 does not select cycle weights, and W32 v3 p.13 allows a different ontology. The reversible gates transport engineered preparations. No general CAI consequence follows. For T2, W46 §4.2 (12) applied algebraically at fixed raw outputs with both wings varying gives D≥(2√2−2)/32 after their 1/4 weight. The attaining control pools to W33 v1 Table I with the (13) flip. For pooled W9, reset matching parity is at least 3/8+p/4 versus actual 2p, yielding D≥(7√2−8)/16. Checked continuum saturation by splitting into min density and max minus min, with no sign cancellation in TV. Only that parity statistic is needed for the stronger lower bound. W30 (11–12,24) concerns additional independence and a different label. Neither an accessible reset nor priority or physical necessity of the coarse-source cost has been established. Direct review only."
+        },
+        {
+          "unit": 4,
+          "worker": "coordinator",
+          "start": "2026-12-29T16:02:49+00:00",
+          "before": "d5752ddc77de510e7133cb066642d56fe369957986c7777aeac58e52d2ed5215",
+          "inputs": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "C1",
+            "C2",
+            "Rd4c9e9d9a3a1",
+            "S1",
+            "S10",
+            "S11",
+            "S12",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "T1",
+            "T2"
+          ],
+          "state": "continue",
+          "design": {
+            "rival": "The extra selector cost could be independent of Sen and Valentini (11), reducible to the reference-law CHSH bound, or an artifact of resolving the angle within sign sectors.",
+            "test": "Keep the T2 signs, uniform six bits and every ideal table. Bound D as a function of U, mean TV to averaging unused outputs given settings and selectors. Seek sharp endpoints and interpolation for W9 (3.25), compare parity alone, tables alone and the W33 label control. Require a concrete excluded preparation. Test symmetry assumptions and a continuum lift.",
+            "stop_if": "Set aside if no preparation constraint beyond the known score cost, if pooling or full-table constraints fail, or if the effect depends on an unjustified physical identification. Limit all conclusions to the specific model."
+          },
+          "discovery": "ec52862f11034a1ea50283e5eeb153f5",
+          "after": "e43fa93b10295753f94a8a493c6d2ce7a879ed70273df390cb77551f6b2b236d",
+          "proposal": "Fresh review of C3. Challenge the symmetrization and three supporting inequalities on the original 64 by 32 problem, check equivalent dependence results and assess the physical need for the budgets. If sound, test stability to approximate pooled masses and losses. Require separate challenge and novelty check before promotion.",
+          "coverage": "A7 proves the sharp D versus U boundary for the W9 optical example with ideal cells for all 64 records. At the selector floor D=0.1187184335 the full angle requires U≥0.0839890873. Eight sectors or matching parity allow 0.0732233047. Four bins per sector suffice to preserve the entire continuous boundary. T3 failed a midpoint tolerance. T4 split integration passed 17 checks with maximum error 9.02e-16. T5 independently reconstructed all five vertices by finite sums. A9 records two mathematical checks, disagreements and a successful hostile challenge to the simple lift.",
+          "remaining": "Exact angles, uniform devices, ideal tables, fixed signs and engineered stationary weights. Neither budget is an observed Bell statistic. No physical law fixing these budgets, unrestricted CAI consequence or proof of smallest partition. No formal independent challenge or novelty review.",
+          "novelty": "W30 v5 (11–12) and p.11 identify the unused-output issue. W46 §4.2 (12) covers the tables-only floor. W33 v1 Table I fixes a competing label pool. A7 distinguishes even preparations with identical pooled W and complete Bell tables via two conditional dependencies. Bounded public search and W9 v3, W30, W33, W46 and supplementary Friedman comparison in A9 leave priority open.",
+          "next": "Keep C3 provisional. Test whether a physically justified restriction on stationary device preparations in this same optical model limits D or U independently of the Bell tables and discriminates between the eight-sector and full-law predictions. Check the 0.0026914457 gap against finite realization errors. Pause if only chosen weights give the restriction. Require separate challenge and novelty check before promotion.",
+          "evidence": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S7",
+            "S10",
+            "S12",
+            "S13",
+            "S14",
+            "A2",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "A9",
+            "A10",
+            "T3",
+            "T4",
+            "T5",
+            "T6",
+            "C3",
+            "R4218f39bae41",
+            "Re8bb6d3d8218",
+            "R0ff02d251bd9"
+          ],
+          "by": "coordinator",
+          "review": "Coordinator self-review of C3. T6 defeats eight-sector sufficiency under the stated assumptions. T3 missed tolerance at j=9. T4 and T5 replayed byte-for-byte. I checked A7 including the three positive-part bounds, signs, normalization and interpolation. The e allocation bounds are 0.00328804 and 0.01195399. Projection contracts both costs and restoring equal copies preserves the ideal cells. A2 transports any supplied row law by permutations.\n\nIndependent arithmetic without symmetrizing the 64 by 32 array gave wD+U at least (0.310660171780,0.436313674743,0.497806335861,0.558862821497) for w=(2,3,7/2,4). Reproduction using A7 column order and zero-based indices: h=min(weight index, bin index). Take (N,M,L)=(1,0,0),(1,1,1/3),(1/2,1,0),(0,1,0) indexed by h. Set A=w/2+N−1, C=A−M, H=A−L, B=w−H except B=w/2 for h=3, o=1−N. Test q minus its R mean with rows 0, (−A,A,C,−C), (−B,H,H,B−2H) for O,J,K. Test q minus its (s,I) mean with (o,N,N,0),(0,0,M,1),(o+B−w/2,L,L,1). Ranges ≤w,1 bound these by TV. Center each test on its own blocks and add. On J,K only subtract row offset (w/2−1)+(1−w)1{loss}. Minimize residual coefficient per state over records at fixed s, weight by integrated (3.25), average s and restore mean offset 3[(w/2−1)+(1−w)p]/4. Rational coefficients and trig integrals reproduce all vertices with the parity floor to 1e−12. At U≤p/2, D≥0.1214098792 versus attainable 0.1187184335 in sectors. At that floor full U≥0.0839890873.\n\nVerified K1–K12 anchors and relevant originals. W30 v5 (3–4) holds by design, (11) gives U=0 for this source, and (24) addresses another variable. W33 v1 Table I after Bayes and W46 §4.2 (12) via reference-law algebra account for the alternative pool and tables-only floor 0.0258883476, not this within-pool gap. W9 v3 (3.19,25) at four settings motivates the finite preparation check. Imposing W on every record collapses it to U=0,D=0.1553300859. The p.78 filter reading, W36 positivity and W37 atomic Malus model concern different assumptions. W32 v3 p.13 even allows no photon angle. No physical law sets these costs and Bell tables cannot distinguish them. Bounded public search on mechanisms and TV dependence leaves priority open. No independent challenge or novelty clearance."
+        }
+      ],
+      "digest": "e43fa93b10295753f94a8a493c6d2ce7a879ed70273df390cb77551f6b2b236d",
+      "design": {
+        "rival": "One orbit or a tuned mixture can encode a Bell table. Equality after averaging over unused device outputs can hide a dependence on those outputs.",
+        "test": "Require a specified local finite reversible rule, two binary generators and a selector per wing. Hold readouts and preparation constraints fixed. Compare full outcome tables across complete records yielding the same settings, before and after independently admissible cycle reweighting. Check all records have support, unchanged setting frequencies, unbiased marginals and CHSH above 2. Use exact counts.",
+        "stop_if": "One admissible discrepancy kills robustness for that model. Shelve if there is no justified nontrivial preparation family, if equality is wired in, or if support or Bell violation is lost. No inference to unrestricted CAI."
+      }
+    },
+    {
+      "id": "C",
+      "question": "With W9 (3.26), can both filters obey Malus after pooling only the remote setting, while every setting pair retains all four ideal cells?",
+      "why": "W9 §5.7.7 p.78 specifies the same filter operation but leaves its conditional ensemble open. K1–K3, K5–K6 and A give no answer with remote settings pooled. This tests that precise freedom before introducing a new preparation family as in B.",
+      "priority": 1,
+      "origin": "A",
+      "origin_digest": "cdd85176a0d9d933248d43aabcdaa227b7b189eada37b29037f116454ec97545",
+      "status": "paused",
+      "worker": "coordinator",
+      "coverage": "Exact solution under W9 (3.26). A setting-correlated shared bit multiplying local sine signs gives both pooled Malus means and all four ideal cells. At fixed c, calibration forces a product change from (3.19) on probability ≥ (3√3−2−π)/π ≈ 1.737%, excluding every common reversal of the cosine signs. T1 checked 5929 pairs per projection, errors <8e−16. Two independent mathematical helpers found the construction. Hostile check and T2 show exact equivalence under a setting-dependent relabeling of c for pair observations.",
+      "remaining": "The filter reading is an assumption. No independent physical identification of c, dynamics for the shared bit, stability across preparations, sharp cost or testable difference in ordinary Bell data. No formal independent novelty review. The published filter chapter remains unchecked.",
+      "next": "Weigh queued B against W9 p.44 and W30 (3–4). Reopen C if a physical preparation or CAI rule fixes c and the filter ensemble across setting changes. Test whether that constraint excludes the relabeling and produces a distinct prediction or rules out a specified mechanism.",
+      "novelty": "S1,S7 and published S8 already give the full pair statistics and the angle law. S2 motivates filter calibration. S3 gives stronger-conditioning positivity, S4 changes the measure. S5 and S6 limit transfer to CAI. The added distinction concerns joint compatibility at fixed polarization and a bound on product changes. Search and limitations in A3. No priority claim.",
+      "review": "Direct coordinator review, no independent challenge or novelty check. Verified K1–K6 and S5. T1 replay matched exactly. T2 meets the exact stop and defeats joint infeasibility. At fixed x in [0,π], w=(x+y) mod π has density sin(w)/2 and A is positive for w>x, giving cos²(x/2). Periodicity with outcome reversal and exchange cover both wings. At fixed settings cos(x+y) is uniform and each product splits evenly by c→c+π/2. All cells agree for both rules. Original signs fail pooled calibration. Independently checked all 16 cases of (2U−1)I+(2V−1)J ≤ |I−J|+2UV in A2 notation. Integrating the Fourier series of |sin(x+y)| over the central square mod π gave P(UV)=0.05766888562244 and product mismatch ≥0.01736691389779 at the same labels, excluding common flips. W36 (10–13) concerns stronger conditioning, W37 (6–10) changes the measure. Public Springer HTML checked via scholarly web search 2026-12-29, W8 §3.7 (3.16,22–23) and 10.1007/978-3-319-41285-6_5 §5.7.8 paras 3–5 (library registration pending). As in W9 p.78, same filter action leaves the microstate ensemble unspecified. C3 permutes equal-weight half-turn pairs before a π/4 shift. It preserves Bell data but need not preserve the fixed c counterfactual after (3.23). At y=π/3 changing x from π/4 to 3π/4 reverses F and changes c′ by π/2. No preparation or dynamics establishes pooled calibration at an independently fixed c. W9 p.74 n.22 and S5–6 limit generalization. Limited mouse dropping function/Malus/alternative response search and A3 leave priority open. No demonstrated novel CAI consequence.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "T1",
+        "T2",
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "history": [
+        {
+          "time": "2026-12-29T15:37:33+00:00",
+          "event": "Proposed",
+          "detail": "W9 §5.7.7 p.78 specifies the same filter operation but leaves its conditional ensemble open. K1–K3, K5–K6 and A give no answer with remote settings pooled. This tests that precise freedom before introducing a new preparation family as in B."
+        },
+        {
+          "time": "2026-12-29T15:37:33+00:00",
+          "event": "Assigned",
+          "detail": "Unit 2 · coordinator · With W9 (3.26), can both filters obey Malus after pooling only the remote setting, while every setting pair retains all four ideal cells?"
+        },
+        {
+          "time": "2026-12-29T15:43:35+00:00",
+          "event": "Returned",
+          "detail": "Exact solution under W9 (3.26). A setting-correlated shared bit multiplying local sine signs gives both pooled Malus means and all four ideal cells. At fixed c, calibration forces a product change from (3.19) on probability ≥ (3√3−2−π)/π ≈ 1.737%, excluding every common reversal of the cosine signs. T1 checked 5929 pairs per projection, errors <8e−16. Two independent mathematical helpers found the construction. Hostile check and T2 show exact equivalence under a setting-dependent relabeling of c for pair observations. · Proposed next test: Fresh review should try to invalidate the cut and relabeling and check for prior equivalents. Determine whether a source or physically justified preparation fixes c across filter ensembles and excludes relabeling. Without that constraint, weigh B before further refinement. Require a separate novelty check before promotion."
+        },
+        {
+          "time": "2026-12-29T15:46:50+00:00",
+          "event": "paused",
+          "detail": "coordinator · Direct coordinator review, no independent challenge or novelty check. Verified K1–K6 and S5. T1 replay matched exactly. T2 meets the exact stop and defeats joint infeasibility. At fixed x in [0,π], w=(x+y) mod π has density sin(w)/2 and A is positive for w>x, giving cos²(x/2). Periodicity with outcome reversal and exchange cover both wings. At fixed settings cos(x+y) is uniform and each product splits evenly by c→c+π/2. All cells agree for both rules. Original signs fail pooled calibration. Independently checked all 16 cases of (2U−1)I+(2V−1)J ≤ |I−J|+2UV in A2 notation. Integrating the Fourier series of |sin(x+y)| over the central square mod π gave P(UV)=0.05766888562244 and product mismatch ≥0.01736691389779 at the same labels, excluding common flips. W36 (10–13) concerns stronger conditioning, W37 (6–10) changes the measure. Public Springer HTML checked via scholarly web search 2026-12-29, W8 §3.7 (3.16,22–23) and 10.1007/978-3-319-41285-6_5 §5.7.8 paras 3–5 (library registration pending). As in W9 p.78, same filter action leaves the microstate ensemble unspecified. C3 permutes equal-weight half-turn pairs before a π/4 shift. It preserves Bell data but need not preserve the fixed c counterfactual after (3.23). At y=π/3 changing x from π/4 to 3π/4 reverses F and changes c′ by π/2. No preparation or dynamics establishes pooled calibration at an independently fixed c. W9 p.74 n.22 and S5–6 limit generalization. Limited mouse dropping function/Malus/alternative response search and A3 leave priority open. No demonstrated novel CAI consequence. · Weigh queued B against W9 p.44 and W30 (3–4). Reopen C if a physical preparation or CAI rule fixes c and the filter ensemble across setting changes. Test whether that constraint excludes the relabeling and produces a distinct prediction or rules out a specified mechanism."
+        }
+      ],
+      "rounds": [
+        {
+          "unit": 2,
+          "worker": "coordinator",
+          "start": "2026-12-29T15:37:33+00:00",
+          "before": "a20f91c2d43d7fa800b9ac508d022ebdf83873975915958f30f13ccc9dda3f65",
+          "inputs": [],
+          "state": "paused",
+          "design": {
+            "rival": "The three conditional projections may still violate a joint capacity constraint even though the pointwise positivity obstruction of A no longer applies. Shared random reversal preserves the sign product and is a control.",
+            "test": "Keep the exact continuum law (3.26). Seek a measurable joint response kernel giving E[A|a,c]=cos 2(a−c), E[B|b,c]=cos 2(b−c), and P(A=s,B=t|a,b)=(1+st cos 2(a−b))/4 almost everywhere, or an integrated separating inequality. Check the original signs and common reversals separately.",
+            "stop_if": "Stop at an exact construction or a rigorous obstruction. If inconclusive, bound the failed response family and specify what a general solution needs. No claim about all CAI or dynamical realization."
+          },
+          "discovery": "ec52862f11034a1ea50283e5eeb153f5",
+          "after": "444bb851c22f9f8f24ff9fdbe3bae76eb86ba894314e8e58f0ce72f5b4dac6ee",
+          "proposal": "Fresh review should try to invalidate the cut and relabeling and check for prior equivalents. Determine whether a source or physically justified preparation fixes c across filter ensembles and excludes relabeling. Without that constraint, weigh B before further refinement. Require a separate novelty check before promotion.",
+          "coverage": "Exact solution under W9 (3.26). A setting-correlated shared bit multiplying local sine signs gives both pooled Malus means and all four ideal cells. At fixed c, calibration forces a product change from (3.19) on probability ≥ (3√3−2−π)/π ≈ 1.737%, excluding every common reversal of the cosine signs. T1 checked 5929 pairs per projection, errors <8e−16. Two independent mathematical helpers found the construction. Hostile check and T2 show exact equivalence under a setting-dependent relabeling of c for pair observations.",
+          "remaining": "The filter reading is an assumption. No independent physical identification of c, dynamics for the shared bit, stability across preparations, sharp cost or testable difference in ordinary Bell data. No formal independent novelty review. The published filter chapter remains unchecked.",
+          "novelty": "S1,S7 and published S8 already give the full pair statistics and the angle law. S2 motivates filter calibration. S3 gives stronger-conditioning positivity, S4 changes the measure. S5 and S6 limit transfer to CAI. The added distinction concerns joint compatibility at fixed polarization and a bound on product changes. Search and limitations in A3. No priority claim.",
+          "next": "Weigh queued B against W9 p.44 and W30 (3–4). Reopen C if a physical preparation or CAI rule fixes c and the filter ensemble across setting changes. Test whether that constraint excludes the relabeling and produces a distinct prediction or rules out a specified mechanism.",
+          "evidence": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "T1",
+            "T2",
+            "C1",
+            "C2",
+            "C3"
+          ],
+          "by": "coordinator",
+          "review": "Direct coordinator review, no independent challenge or novelty check. Verified K1–K6 and S5. T1 replay matched exactly. T2 meets the exact stop and defeats joint infeasibility. At fixed x in [0,π], w=(x+y) mod π has density sin(w)/2 and A is positive for w>x, giving cos²(x/2). Periodicity with outcome reversal and exchange cover both wings. At fixed settings cos(x+y) is uniform and each product splits evenly by c→c+π/2. All cells agree for both rules. Original signs fail pooled calibration. Independently checked all 16 cases of (2U−1)I+(2V−1)J ≤ |I−J|+2UV in A2 notation. Integrating the Fourier series of |sin(x+y)| over the central square mod π gave P(UV)=0.05766888562244 and product mismatch ≥0.01736691389779 at the same labels, excluding common flips. W36 (10–13) concerns stronger conditioning, W37 (6–10) changes the measure. Public Springer HTML checked via scholarly web search 2026-12-29, W8 §3.7 (3.16,22–23) and 10.1007/978-3-319-41285-6_5 §5.7.8 paras 3–5 (library registration pending). As in W9 p.78, same filter action leaves the microstate ensemble unspecified. C3 permutes equal-weight half-turn pairs before a π/4 shift. It preserves Bell data but need not preserve the fixed c counterfactual after (3.23). At y=π/3 changing x from π/4 to 3π/4 reverses F and changes c′ by π/2. No preparation or dynamics establishes pooled calibration at an independently fixed c. W9 p.74 n.22 and S5–6 limit generalization. Limited mouse dropping function/Malus/alternative response search and A3 leave priority open. No demonstrated novel CAI consequence."
+        }
+      ],
+      "digest": "444bb851c22f9f8f24ff9fdbe3bae76eb86ba894314e8e58f0ce72f5b4dac6ee"
+    },
+    {
+      "id": "D",
+      "question": "How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?",
+      "why": "W9 v3 pp.44–45 explicitly considers other experiments using the same quasars. B found hidden preparation costs but no independent selector budget. Identical readouts and independent source blocks are a concrete composition test, strengthening common astronomical origin and changing the ensemble. W32 p.13 limits its interpretation. A and C still lack a filter ensemble.",
+      "priority": 5,
+      "origin": "B",
+      "origin_digest": "e43fa93b10295753f94a8a493c6d2ce7a879ed70273df390cb77551f6b2b236d",
+      "status": "paused",
+      "worker": "coordinator",
+      "coverage": "A2 gives exact maxima at one shared uniform setting pair from the four CHSH choices. With unconditional mutual independence of sources, W9 v3 (3.19,25) permits two emissions, its eight integrated sectors three, both with full conditional product outcome tables. A binary refinement restores the two-source limit. At three, joint TV from the ideal angle product is at least 0.02238605163. T1 checked 320 cells plus marginals and gaps to 1e−12. T2 and A3 include a second derivation, two independent helpers and a hostile check.",
+      "remaining": "Identical settings and independent ontic source blocks are extra assumptions. Conditional independence given settings permits every n. Bell data alone cannot check the hidden TV. No physical independence argument, general CAI claim, sharp TV optimum, formal challenge or novelty check. The new mathematical prior is inspected online but unpinned because shared registration rejected the unit flag.",
+      "next": "Reopen if a specified CAI preparation supports the common readout and a quantitative bound on joint source dependence. Check whether three-site vote TV plus summed local calibration and parity disagreement errors is below 0.02238605163. Pairwise field decay alone cannot certify this. Prefer a direction with a preparation fixed by the physics over further tuning of this witness. Cite W47 directly before any future challenge.",
+      "novelty": "W9 pp.42–45 motivates reuse, W45 n.4 and W32 p.13 limit its scope. W30 (3–4) compares different generator records. W33 Table I has another parity profile. Arieli et al. arXiv:2002.11362v4 Theorem 3 (8), three-uniform example and Props.2–3 already supply the posterior criterion and qualitative obstruction. A3 isolates the remaining optical thresholds and product-cell constructions. Limited search only.",
+      "review": "Coordinator self-review of C1. The resolution test passes under its stated preparation. A1–A4 and the output match their hashes. T1 replay matched byte for byte. From W9 v3 (3.19,25) I get losing labels 11,01,00,10 twice and equal prior label masses. At fixed ranks the excess probability of X following a matched bit is a/8−(d/2)a/(4d)=0. Its parity match probability (a+d)/2 averages to (1−r f(r))/2 given r. A fair independent X would halve the required pair loss coincidence. For the triple, 2q2+3q3=q1/3 cancels the 5/12 correction. Separately summed 4^n label tuples at each s, averaging pair orders with E f(max)=2(√2−1). All 16 pair and 32 triple conditional loss patterns agree with the Bernoulli products within 2.3e−16. Independent sector repeats restore fair signs.\n\nFor four unit votes, three votes split at .5 and three layered at .3,.7, I enumerated signed marginal deciles. Product E|sum| is 1.5, .9375, 1.743 versus required n Σ[√(2−t²)−1] of 1.65685424949, .96862696660, 1.83254420656. Half the deficits reproduce T1. The last minority cost ranges from 0 to 2, yielding TV ≥ .0223860516397 to displayed precision and the A2 error budget. Conditional correlations cannot fix the obstruction. Conversely drawing independently given s works for any n and induces unconditional parity correlation (√2−1)². Thus the product Bell tables alone do not diagnose the hidden dependence.\n\nChecked K1–K12 anchors and pertinent originals. The K3 filter links concern a different response assumption. W30 v5 (3–4,11–12) compares generator records. W33 v1 Table I gives p+(1−p)/3 for a parity match versus 2p here. W47 v4 (online, now registered) Thm 3 (8) with signed normalized votes gives precisely the binary inequality. Prop 2 and Lemma 1 cover pair parity feasibility by contraction, and Prop 3 gives eventual failure. Those results alone do not ensure X fairness and simultaneous product cells. Bounded searches on same quasars, mouse dropping function and shared inputs with independent sources leave priority unresolved. C1 lacks a direct W47 source record and separate challenge and novelty checks.\n\nPause on field relevance. W9 pp.44–45 suggests shared quasars, without requiring identical decoded settings or independent source angles. Its pp.227–228 field correlators and p.22 permutation supply no joint vote bound. W45 v1 (4.6) n.4 stresses model dependence and W32 v3 p.13 allows no individual angle. This checks a stipulated simulator, with no established constraint on CAI or observable Bell data. As in B, a physical restriction on the hidden preparation is missing.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "T1",
+        "T2",
+        "C1"
+      ],
+      "history": [
+        {
+          "time": "2026-12-29T16:18:40+00:00",
+          "event": "Proposed",
+          "detail": "W9 v3 pp.44–45 explicitly considers other experiments using the same quasars. B found hidden preparation costs but no independent selector budget. Identical readouts and independent source blocks are a concrete composition test, strengthening common astronomical origin and changing the ensemble. W32 p.13 limits its interpretation. A and C still lack a filter ensemble."
+        },
+        {
+          "time": "2026-12-29T16:18:40+00:00",
+          "event": "Assigned",
+          "detail": "Unit 5 · coordinator · How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?"
+        },
+        {
+          "time": "2026-12-29T16:24:53+00:00",
+          "event": "Returned",
+          "detail": "A2 gives exact maxima at one shared uniform setting pair from the four CHSH choices. With unconditional mutual independence of sources, W9 v3 (3.19,25) permits two emissions, its eight integrated sectors three, both with full conditional product outcome tables. A binary refinement restores the two-source limit. At three, joint TV from the ideal angle product is at least 0.02238605163. T1 checked 320 cells plus marginals and gaps to 1e−12. T2 and A3 include a second derivation, two independent helpers and a hostile check. · Proposed next test: Fresh review should try to break conditional bit fairness and the three-source count, verify the prior in A3 and register its metadata when coordinator writes are permitted. Check whether a physically justified clustering condition in a specified CAI preparation bounds the joint vote TV and decoded parity errors below 0.022386. Two-point decay alone is insufficient. Require separate challenge and novelty check before promotion."
+        },
+        {
+          "time": "2026-12-29T16:27:38+00:00",
+          "event": "paused",
+          "detail": "coordinator · Coordinator self-review of C1. The resolution test passes under its stated preparation. A1–A4 and the output match their hashes. T1 replay matched byte for byte. From W9 v3 (3.19,25) I get losing labels 11,01,00,10 twice and equal prior label masses. At fixed ranks the excess probability of X following a matched bit is a/8−(d/2)a/(4d)=0. Its parity match probability (a+d)/2 averages to (1−r f(r))/2 given r. A fair independent X would halve the required pair loss coincidence. For the triple, 2q2+3q3=q1/3 cancels the 5/12 correction. Separately summed 4^n label tuples at each s, averaging pair orders with E f(max)=2(√2−1). All 16 pair and 32 triple conditional loss patterns agree with the Bernoulli products within 2.3e−16. Independent sector repeats restore fair signs.\n\nFor four unit votes, three votes split at .5 and three layered at .3,.7, I enumerated signed marginal deciles. Product E|sum| is 1.5, .9375, 1.743 versus required n Σ[√(2−t²)−1] of 1.65685424949, .96862696660, 1.83254420656. Half the deficits reproduce T1. The last minority cost ranges from 0 to 2, yielding TV ≥ .0223860516397 to displayed precision and the A2 error budget. Conditional correlations cannot fix the obstruction. Conversely drawing independently given s works for any n and induces unconditional parity correlation (√2−1)². Thus the product Bell tables alone do not diagnose the hidden dependence.\n\nChecked K1–K12 anchors and pertinent originals. The K3 filter links concern a different response assumption. W30 v5 (3–4,11–12) compares generator records. W33 v1 Table I gives p+(1−p)/3 for a parity match versus 2p here. W47 v4 (online, now registered) Thm 3 (8) with signed normalized votes gives precisely the binary inequality. Prop 2 and Lemma 1 cover pair parity feasibility by contraction, and Prop 3 gives eventual failure. Those results alone do not ensure X fairness and simultaneous product cells. Bounded searches on same quasars, mouse dropping function and shared inputs with independent sources leave priority unresolved. C1 lacks a direct W47 source record and separate challenge and novelty checks.\n\nPause on field relevance. W9 pp.44–45 suggests shared quasars, without requiring identical decoded settings or independent source angles. Its pp.227–228 field correlators and p.22 permutation supply no joint vote bound. W45 v1 (4.6) n.4 stresses model dependence and W32 v3 p.13 allows no individual angle. This checks a stipulated simulator, with no established constraint on CAI or observable Bell data. As in B, a physical restriction on the hidden preparation is missing. · Reopen if a specified CAI preparation supports the common readout and a quantitative bound on joint source dependence. Check whether three-site vote TV plus summed local calibration and parity disagreement errors is below 0.02238605163. Pairwise field decay alone cannot certify this. Prefer a direction with a preparation fixed by the physics over further tuning of this witness. Cite W47 directly before any future challenge."
+        }
+      ],
+      "rounds": [
+        {
+          "unit": 5,
+          "worker": "coordinator",
+          "start": "2026-12-29T16:18:40+00:00",
+          "before": "c9dcea7e81d9d0360aa7c040f96afb5924a451429f00cffa0ee02230c97b304b",
+          "inputs": [],
+          "state": "paused",
+          "design": {
+            "rival": "The apparent penalty of reusing the same setting could follow from Bell tables or sign sectors alone, or disappear when arbitrary conditional correlations between source angles are allowed. The binary posterior test itself is known (Arieli et al. 2002.11362v4).",
+            "test": "For the four settings of B with a single common uniform pair, require unconditional iid source angles, each with W9 (3.25) conditional on that pair and signs (3.19). Determine feasibility at two and three emissions. Compare integrated eight sectors, imposing product ideal outcomes given settings for positive constructions. Seek a bounded exclusion robust to errors and a conditional independence control.",
+            "stop_if": "Set aside the claimed resolution effect if full and sector laws have the same threshold or product cells destroy the control. No field inference unless tied to the specified shared-setting preparation. No claim that CAI imposes unconditional source independence."
+          },
+          "discovery": "ec52862f11034a1ea50283e5eeb153f5",
+          "after": "5c7708cdb123ac3691fbe5520f18fd37e8fdc5f89d7ebf7e610652faecc2662c",
+          "proposal": "Fresh review should try to break conditional bit fairness and the three-source count, verify the prior in A3 and register its metadata when coordinator writes are permitted. Check whether a physically justified clustering condition in a specified CAI preparation bounds the joint vote TV and decoded parity errors below 0.022386. Two-point decay alone is insufficient. Require separate challenge and novelty check before promotion.",
+          "coverage": "A2 gives exact maxima at one shared uniform setting pair from the four CHSH choices. With unconditional mutual independence of sources, W9 v3 (3.19,25) permits two emissions, its eight integrated sectors three, both with full conditional product outcome tables. A binary refinement restores the two-source limit. At three, joint TV from the ideal angle product is at least 0.02238605163. T1 checked 320 cells plus marginals and gaps to 1e−12. T2 and A3 include a second derivation, two independent helpers and a hostile check.",
+          "remaining": "Identical settings and independent ontic source blocks are extra assumptions. Conditional independence given settings permits every n. Bell data alone cannot check the hidden TV. No physical independence argument, general CAI claim, sharp TV optimum, formal challenge or novelty check. The new mathematical prior is inspected online but unpinned because shared registration rejected the unit flag.",
+          "novelty": "W9 pp.42–45 motivates reuse, W45 n.4 and W32 p.13 limit its scope. W30 (3–4) compares different generator records. W33 Table I has another parity profile. Arieli et al. arXiv:2002.11362v4 Theorem 3 (8), three-uniform example and Props.2–3 already supply the posterior criterion and qualitative obstruction. A3 isolates the remaining optical thresholds and product-cell constructions. Limited search only.",
+          "next": "Reopen if a specified CAI preparation supports the common readout and a quantitative bound on joint source dependence. Check whether three-site vote TV plus summed local calibration and parity disagreement errors is below 0.02238605163. Pairwise field decay alone cannot certify this. Prefer a direction with a preparation fixed by the physics over further tuning of this witness. Cite W47 directly before any future challenge.",
+          "evidence": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "T1",
+            "T2",
+            "C1"
+          ],
+          "by": "coordinator",
+          "review": "Coordinator self-review of C1. The resolution test passes under its stated preparation. A1–A4 and the output match their hashes. T1 replay matched byte for byte. From W9 v3 (3.19,25) I get losing labels 11,01,00,10 twice and equal prior label masses. At fixed ranks the excess probability of X following a matched bit is a/8−(d/2)a/(4d)=0. Its parity match probability (a+d)/2 averages to (1−r f(r))/2 given r. A fair independent X would halve the required pair loss coincidence. For the triple, 2q2+3q3=q1/3 cancels the 5/12 correction. Separately summed 4^n label tuples at each s, averaging pair orders with E f(max)=2(√2−1). All 16 pair and 32 triple conditional loss patterns agree with the Bernoulli products within 2.3e−16. Independent sector repeats restore fair signs.\n\nFor four unit votes, three votes split at .5 and three layered at .3,.7, I enumerated signed marginal deciles. Product E|sum| is 1.5, .9375, 1.743 versus required n Σ[√(2−t²)−1] of 1.65685424949, .96862696660, 1.83254420656. Half the deficits reproduce T1. The last minority cost ranges from 0 to 2, yielding TV ≥ .0223860516397 to displayed precision and the A2 error budget. Conditional correlations cannot fix the obstruction. Conversely drawing independently given s works for any n and induces unconditional parity correlation (√2−1)². Thus the product Bell tables alone do not diagnose the hidden dependence.\n\nChecked K1–K12 anchors and pertinent originals. The K3 filter links concern a different response assumption. W30 v5 (3–4,11–12) compares generator records. W33 v1 Table I gives p+(1−p)/3 for a parity match versus 2p here. W47 v4 (online, now registered) Thm 3 (8) with signed normalized votes gives precisely the binary inequality. Prop 2 and Lemma 1 cover pair parity feasibility by contraction, and Prop 3 gives eventual failure. Those results alone do not ensure X fairness and simultaneous product cells. Bounded searches on same quasars, mouse dropping function and shared inputs with independent sources leave priority unresolved. C1 lacks a direct W47 source record and separate challenge and novelty checks.\n\nPause on field relevance. W9 pp.44–45 suggests shared quasars, without requiring identical decoded settings or independent source angles. Its pp.227–228 field correlators and p.22 permutation supply no joint vote bound. W45 v1 (4.6) n.4 stresses model dependence and W32 v3 p.13 allows no individual angle. This checks a stipulated simulator, with no established constraint on CAI or observable Bell data. As in B, a physical restriction on the hidden preparation is missing."
+        }
+      ],
+      "digest": "5c7708cdb123ac3691fbe5520f18fd37e8fdc5f89d7ebf7e610652faecc2662c"
+    },
+    {
+      "id": "E",
+      "question": "Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?",
+      "why": "B:C3, B:A2 and B:A7 leave stationary weights free. A finite energy change for one selector at preparation bounds adjacent odds. Near zeros of the full density this may overfill records with no changing setting.",
+      "priority": 1,
+      "origin": "B",
+      "origin_digest": "e43fa93b10295753f94a8a493c6d2ce7a879ed70273df390cb77551f6b2b236d",
+      "status": "paused",
+      "worker": "solo",
+      "coverage": "Recomputed B:C3 on all 64 records. For general odds-bounded preparations derived sharp thresholds for sectors, old 32 bins, a 16-state cut and the full law. Tested a mechanism that destroys separation.",
+      "remaining": "Assumed hidden conditional odds. No physical scale inferred. Sharp residual covariance cost open. See E:A6 for the resolution of the last question in E:A5.",
+      "next": "At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization.",
+      "novelty": "B:A2 and A7 supply the model and TV optimum. B:A9 questions physical budgets. Checked only this archive. PDFs absent and no priority assessment.",
+      "review": "Solo self-review only. Three new outputs reproduced byte for byte in a fresh directory. Checked raw involution, diagonal pool factors, endpoint inequalities and inverse noise signs. A strictly positive sector control defeats a support objection. E:T3 and T4 rule out a simple independent mechanism, so an energy scale or CAI prediction cannot be inferred. Retain provisional results. Reopen to bound the required joint dependence with new authority.",
+      "evidence": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "C1",
+        "C2"
+      ],
+      "history": [
+        {
+          "time": "2026-12-29T16:53:08+00:00",
+          "event": "Proposed",
+          "detail": "B:C3, B:A2 and B:A7 leave stationary weights free. A finite energy change for one selector at preparation bounds adjacent odds. Near zeros of the full density this may overfill records with no changing setting."
+        },
+        {
+          "time": "2026-12-29T16:53:08+00:00",
+          "event": "Assigned",
+          "detail": "Unit 6 · solo · Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?"
+        },
+        {
+          "time": "2026-12-29T17:00:33+00:00",
+          "event": "Returned",
+          "detail": "Recomputed B:C3 on all 64 records. For general odds-bounded preparations derived sharp thresholds for sectors, old 32 bins, a 16-state cut and the full law. Tested a mechanism that destroys separation. · Proposed next test: At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization."
+        },
+        {
+          "time": "2026-12-29T17:00:45+00:00",
+          "event": "paused",
+          "detail": "solo · Solo self-review only. Three new outputs reproduced byte for byte in a fresh directory. Checked raw involution, diagonal pool factors, endpoint inequalities and inverse noise signs. A strictly positive sector control defeats a support objection. E:T3 and T4 rule out a simple independent mechanism, so an energy scale or CAI prediction cannot be inferred. Retain provisional results. Reopen to bound the required joint dependence with new authority. · At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization."
+        }
+      ],
+      "rounds": [
+        {
+          "unit": 6,
+          "worker": "solo",
+          "start": "2026-12-29T16:53:08+00:00",
+          "before": "b5202b7bab5284bbcaf0d36f6a25e9c1c8d1ee4920d0c0429533d0cf5c1cdf65",
+          "inputs": [],
+          "state": "paused",
+          "design": {
+            "rival": "A reallocation across the four raw variation patterns can lift the sectors while respecting the same finite odds.",
+            "test": "At odds 11/5 audit an explicit sector law on 64 records, then bound the full law on a finite angular window, allowing all correlated weights. Quantify tolerance and check a control.",
+            "stop_if": "Drop separation if a sector check fails, the necessary full-law inequality has no strict violation, or it requires extra symmetry of the apparatus."
+          },
+          "after": "b17795af07e97b9b153ace61297a6a9177ab7de79c8afc766962d062b798b2e4",
+          "proposal": "At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization.",
+          "coverage": "Recomputed B:C3 on all 64 records. For general odds-bounded preparations derived sharp thresholds for sectors, old 32 bins, a 16-state cut and the full law. Tested a mechanism that destroys separation.",
+          "remaining": "Assumed hidden conditional odds. No physical scale inferred. Sharp residual covariance cost open. See E:A6 for the resolution of the last question in E:A5.",
+          "novelty": "B:A2 and A7 supply the model and TV optimum. B:A9 questions physical budgets. Checked only this archive. PDFs absent and no priority assessment.",
+          "next": "At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization.",
+          "evidence": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "C1",
+            "C2"
+          ],
+          "by": "solo",
+          "review": "Solo self-review only. Three new outputs reproduced byte for byte in a fresh directory. Checked raw involution, diagonal pool factors, endpoint inequalities and inverse noise signs. A strictly positive sector control defeats a support objection. E:T3 and T4 rule out a simple independent mechanism, so an energy scale or CAI prediction cannot be inferred. Retain provisional results. Reopen to bound the required joint dependence with new authority."
+        }
+      ],
+      "digest": "b17795af07e97b9b153ace61297a6a9177ab7de79c8afc766962d062b798b2e4",
+      "design": {
+        "rival": "A reallocation across the four raw variation patterns can lift the sectors while respecting the same finite odds.",
+        "test": "At odds 11/5 audit an explicit sector law on 64 records, then bound the full law on a finite angular window, allowing all correlated weights. Quantify tolerance and check a control.",
+        "stop_if": "Drop separation if a sector check fails, the necessary full-law inequality has no strict violation, or it requires extra symmetry of the apparatus."
+      }
+    },
+    {
+      "id": "F",
+      "question": "At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?",
+      "why": "E:A6 leaves 0.03489 to 0.07317 open. B:A2 and W9 K1–2 specify signs and setting pools. The supplied AI leads in inputs/eight.md and finer.txt suggest a cell bound and a different partition. Check whether coarse certification can decide feasibility when the source variable changes.",
+      "priority": 5,
+      "origin": "E",
+      "origin_digest": "b17795af07e97b9b153ace61297a6a9177ab7de79c8afc766962d062b798b2e4",
+      "status": "paused",
+      "worker": "coordinator",
+      "coverage": "At k=11/5 eight-sector γ exceeds .050869728639550. The supplied 16-atom band and a contiguous midpoint split attain the fine-conditioned minimum .049027516208 rounded. Both project to .052316728676. Midpoint rows pass even (s,I) pools. E’s distinct window and full law fail odds. A3 gives the proofs. T1 and T2 check every record.",
+      "remaining": "Solo exploratory work. No sharp eight-sector minimum, independent challenge, physical preparation fixing the hidden source or covariance cap, or implication for general CAI or empirical Bell data. No access to original W9 pages here.",
+      "next": "Reopen only with fresh authority for independent challenge of the fixed-law midpoint reversal at k=11/5. Starting from B:A2 and E:A5–6, certify the sector inequality without symmetry and reconstruct the 64×16 midpoint table with exact radical arithmetic. Test all cells, directed flips and 256 (s,I) pools. Sum each pair within each R,I before recomputing posteriors. Require fine γ≤1/20 and merged γ>1/20 on the same weights. A failing constraint defeats that witness, a valid 64×8 law at or below 1/20 refutes C1. Keep the physical applicability question separate.",
+      "novelty": "Credit inputs/eight.md and finer.txt for the exclusion lead and band weights. E:A6 only bounded cost below by .03489. B:C3 concerns TV. Added the posterior supporting inequality and contiguous-halves control. W9 K1–2 mapped only, local library and baseline only. No priority claim or promotion.",
+      "review": "Coordinator self-review of F:C1–2 (T1–3, A1–4 and both receipts). Local files match pins. No imported code run. Credit the AI leads inputs/eight.md for the signed-cell pairing and inputs/finer.txt for the band and mixture. E:A6 only bracketed .05, E:A5 addressed odds, B:A7 total variation. None settled this cap. C1 survives asymmetric K rows. Recomputed all signed groups from B:A2 axes. Each loss cell fixes one sector, each win takes two distinct neighbors and one diagonal, using each deficit once. Alternate check in A3 notation with D=B+Z. Subtract the two single-deficit increments at fixed Z from F−F(0,0,Z). Remainder is XY/(D−X−Y) times [1−n(D−n)/D times (1/(D−X)+1/(D−Y))], nonnegative since X,Y<n and D>2n. Each single increment −n(D−n)X/[D(D−X)] increases with D. Thus the separation holds. Convex h pairs the deficits and the decreasing secant at a gives the stated bound. Rational bounds on sqrt(2) of width 1e−28 give .050869728639550 < certificate < .050869728639551. No sharp sector minimum inferred.\nFor C2 minimize (x−λ)(y−λ) on [e,z]². Below λ for z the minimum is (z−λ)², otherwise (e−λ)(z−λ). Substitution gives n²(P−r)², then a line decreasing to zero at b and increasing thereafter (slope magnitudes >.136 and >.536). With the J diagonal budget this gives the floor .04902751620775 to .04902751620776. Fresh calculations integrated each signed side, formed rows by selected and unused bits, solved O by pool residual and scored centered match products. Per partition 64 rows, 256 cells, 2048 directed odds and 64 setting pools pass within 1.2e−15. Both attain the floor and give .05231672867575 after merging. Band fails 64/256 extra (s,I) pools by up to .002781. Midpoint passes all 256, max nonzero O flip ratio 1.22724 rounded, shared zeros allowed. Hence only changing the conditioning can rescue the cap. A simulator cannot replace its finer register by the sector for this check. Neither split retains E’s radial window, whose excess >.00317504 excludes that cut and the full law before cost. The original eight versus continuum separation disappears under this cap. Identical Bell cells and reversible transport supply no physical register choice, cap or CAI prediction.\nOnly S1 matches W9. Local anchors K1,K2,K3,K5,K6 unavailable. Filter calibration and alternative hidden laws do not establish this preparation restriction. Local model only. Pause at authorization boundary, provisional, no independent challenge or priority assessment.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "T1",
+        "T2",
+        "T3",
+        "C1",
+        "C2",
+        "R857157d22dcf",
+        "R669040ae99af"
+      ],
+      "history": [
+        {
+          "time": "2026-12-29T17:33:56+00:00",
+          "event": "Proposed",
+          "detail": "E:A6 leaves 0.03489 to 0.07317 open. B:A2 and W9 K1–2 specify signs and setting pools. The supplied AI leads in inputs/eight.md and finer.txt suggest a cell bound and a different partition. Check whether coarse certification can decide feasibility when the source variable changes."
+        },
+        {
+          "time": "2026-12-29T17:33:56+00:00",
+          "event": "Assigned",
+          "detail": "Unit 7 · coordinator · At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?"
+        },
+        {
+          "time": "2026-12-29T17:40:02+00:00",
+          "event": "Returned",
+          "detail": "At k=11/5 eight-sector γ exceeds .050869728639550. The supplied 16-atom band and a contiguous midpoint split attain the fine-conditioned minimum .049027516208 rounded. Both project to .052316728676. Midpoint rows pass even (s,I) pools. E’s distinct window and full law fail odds. A3 gives the proofs. T1 and T2 check every record. · Proposed next test: Separate assessment only. Attack C1 by checking the deficit pairing on each signed cell and C2 by minimizing (1) at fixed loss, then verify the O flip ratios and all 256 selector-specific pools for midpoint halves. Recondition after merging. Reject the reversal if the sector bound fails to clear .05 or neither fine witness passes. Keep the physical gap explicit."
+        },
+        {
+          "time": "2026-12-29T17:42:43+00:00",
+          "event": "paused",
+          "detail": "coordinator · Coordinator self-review of F:C1–2 (T1–3, A1–4 and both receipts). Local files match pins. No imported code run. Credit the AI leads inputs/eight.md for the signed-cell pairing and inputs/finer.txt for the band and mixture. E:A6 only bracketed .05, E:A5 addressed odds, B:A7 total variation. None settled this cap. C1 survives asymmetric K rows. Recomputed all signed groups from B:A2 axes. Each loss cell fixes one sector, each win takes two distinct neighbors and one diagonal, using each deficit once. Alternate check in A3 notation with D=B+Z. Subtract the two single-deficit increments at fixed Z from F−F(0,0,Z). Remainder is XY/(D−X−Y) times [1−n(D−n)/D times (1/(D−X)+1/(D−Y))], nonnegative since X,Y<n and D>2n. Each single increment −n(D−n)X/[D(D−X)] increases with D. Thus the separation holds. Convex h pairs the deficits and the decreasing secant at a gives the stated bound. Rational bounds on sqrt(2) of width 1e−28 give .050869728639550 < certificate < .050869728639551. No sharp sector minimum inferred.\nFor C2 minimize (x−λ)(y−λ) on [e,z]². Below λ for z the minimum is (z−λ)², otherwise (e−λ)(z−λ). Substitution gives n²(P−r)², then a line decreasing to zero at b and increasing thereafter (slope magnitudes >.136 and >.536). With the J diagonal budget this gives the floor .04902751620775 to .04902751620776. Fresh calculations integrated each signed side, formed rows by selected and unused bits, solved O by pool residual and scored centered match products. Per partition 64 rows, 256 cells, 2048 directed odds and 64 setting pools pass within 1.2e−15. Both attain the floor and give .05231672867575 after merging. Band fails 64/256 extra (s,I) pools by up to .002781. Midpoint passes all 256, max nonzero O flip ratio 1.22724 rounded, shared zeros allowed. Hence only changing the conditioning can rescue the cap. A simulator cannot replace its finer register by the sector for this check. Neither split retains E’s radial window, whose excess >.00317504 excludes that cut and the full law before cost. The original eight versus continuum separation disappears under this cap. Identical Bell cells and reversible transport supply no physical register choice, cap or CAI prediction.\nOnly S1 matches W9. Local anchors K1,K2,K3,K5,K6 unavailable. Filter calibration and alternative hidden laws do not establish this preparation restriction. Local model only. Pause at authorization boundary, provisional, no independent challenge or priority assessment. · Reopen only with fresh authority for independent challenge of the fixed-law midpoint reversal at k=11/5. Starting from B:A2 and E:A5–6, certify the sector inequality without symmetry and reconstruct the 64×16 midpoint table with exact radical arithmetic. Test all cells, directed flips and 256 (s,I) pools. Sum each pair within each R,I before recomputing posteriors. Require fine γ≤1/20 and merged γ>1/20 on the same weights. A failing constraint defeats that witness, a valid 64×8 law at or below 1/20 refutes C1. Keep the physical applicability question separate."
+        }
+      ],
+      "rounds": [
+        {
+          "unit": 7,
+          "worker": "coordinator",
+          "start": "2026-12-29T17:33:56+00:00",
+          "before": "db9f74ba84565e309e9c4de5ee6407401805b42a9c6bac6f06221116f734b82f",
+          "inputs": [],
+          "state": "paused",
+          "design": {
+            "rival": "Asymmetric K records may evade the sector bound, or a putative fine witness may break a cell, flip or integrated pool or only pass by changing the cost variable.",
+            "test": "Derive a universal sector inequality without symmetry. Rebuild the proposed finer law from angular integrals, check every record and posterior and its sector projection, and test the E window on both partitions.",
+            "stop_if": "Reject exclusion if the rigorous inequality fails to clear 0.05. Reject any witness with a wrong bin integral, negative mass, broken constraint or excessive cost. Restrict conclusions to the proved conditioning and partition."
+          },
+          "discovery": "edc3de823c56451596dd9b1d698e33b8",
+          "after": "19cc7888c495b9661be5007ef5651a6343329664273dc4020f05518b2ef034ad",
+          "proposal": "Separate assessment only. Attack C1 by checking the deficit pairing on each signed cell and C2 by minimizing (1) at fixed loss, then verify the O flip ratios and all 256 selector-specific pools for midpoint halves. Recondition after merging. Reject the reversal if the sector bound fails to clear .05 or neither fine witness passes. Keep the physical gap explicit.",
+          "coverage": "At k=11/5 eight-sector γ exceeds .050869728639550. The supplied 16-atom band and a contiguous midpoint split attain the fine-conditioned minimum .049027516208 rounded. Both project to .052316728676. Midpoint rows pass even (s,I) pools. E’s distinct window and full law fail odds. A3 gives the proofs. T1 and T2 check every record.",
+          "remaining": "Solo exploratory work. No sharp eight-sector minimum, independent challenge, physical preparation fixing the hidden source or covariance cap, or implication for general CAI or empirical Bell data. No access to original W9 pages here.",
+          "novelty": "Credit inputs/eight.md and finer.txt for the exclusion lead and band weights. E:A6 only bounded cost below by .03489. B:C3 concerns TV. Added the posterior supporting inequality and contiguous-halves control. W9 K1–2 mapped only, local library and baseline only. No priority claim or promotion.",
+          "next": "Reopen only with fresh authority for independent challenge of the fixed-law midpoint reversal at k=11/5. Starting from B:A2 and E:A5–6, certify the sector inequality without symmetry and reconstruct the 64×16 midpoint table with exact radical arithmetic. Test all cells, directed flips and 256 (s,I) pools. Sum each pair within each R,I before recomputing posteriors. Require fine γ≤1/20 and merged γ>1/20 on the same weights. A failing constraint defeats that witness, a valid 64×8 law at or below 1/20 refutes C1. Keep the physical applicability question separate.",
+          "evidence": [
+            "S1",
+            "S2",
+            "S3",
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "T1",
+            "T2",
+            "T3",
+            "C1",
+            "C2",
+            "R857157d22dcf",
+            "R669040ae99af"
+          ],
+          "by": "coordinator",
+          "review": "Coordinator self-review of F:C1–2 (T1–3, A1–4 and both receipts). Local files match pins. No imported code run. Credit the AI leads inputs/eight.md for the signed-cell pairing and inputs/finer.txt for the band and mixture. E:A6 only bracketed .05, E:A5 addressed odds, B:A7 total variation. None settled this cap. C1 survives asymmetric K rows. Recomputed all signed groups from B:A2 axes. Each loss cell fixes one sector, each win takes two distinct neighbors and one diagonal, using each deficit once. Alternate check in A3 notation with D=B+Z. Subtract the two single-deficit increments at fixed Z from F−F(0,0,Z). Remainder is XY/(D−X−Y) times [1−n(D−n)/D times (1/(D−X)+1/(D−Y))], nonnegative since X,Y<n and D>2n. Each single increment −n(D−n)X/[D(D−X)] increases with D. Thus the separation holds. Convex h pairs the deficits and the decreasing secant at a gives the stated bound. Rational bounds on sqrt(2) of width 1e−28 give .050869728639550 < certificate < .050869728639551. No sharp sector minimum inferred.\nFor C2 minimize (x−λ)(y−λ) on [e,z]². Below λ for z the minimum is (z−λ)², otherwise (e−λ)(z−λ). Substitution gives n²(P−r)², then a line decreasing to zero at b and increasing thereafter (slope magnitudes >.136 and >.536). With the J diagonal budget this gives the floor .04902751620775 to .04902751620776. Fresh calculations integrated each signed side, formed rows by selected and unused bits, solved O by pool residual and scored centered match products. Per partition 64 rows, 256 cells, 2048 directed odds and 64 setting pools pass within 1.2e−15. Both attain the floor and give .05231672867575 after merging. Band fails 64/256 extra (s,I) pools by up to .002781. Midpoint passes all 256, max nonzero O flip ratio 1.22724 rounded, shared zeros allowed. Hence only changing the conditioning can rescue the cap. A simulator cannot replace its finer register by the sector for this check. Neither split retains E’s radial window, whose excess >.00317504 excludes that cut and the full law before cost. The original eight versus continuum separation disappears under this cap. Identical Bell cells and reversible transport supply no physical register choice, cap or CAI prediction.\nOnly S1 matches W9. Local anchors K1,K2,K3,K5,K6 unavailable. Filter calibration and alternative hidden laws do not establish this preparation restriction. Local model only. Pause at authorization boundary, provisional, no independent challenge or priority assessment."
+        }
+      ],
+      "digest": "19cc7888c495b9661be5007ef5651a6343329664273dc4020f05518b2ef034ad"
+    }
+  ],
+  "history": [
+    {
+      "time": "2026-12-29T15:16:00+00:00",
+      "event": "Opened",
+      "detail": "Find me an original contribution to superdeterminism, specifically regarding Gerard ’t Hooft’s Cellular Automaton Interpretation of quantum mechanics. It must be genuinely novel and useful to researchers working in this field."
+    },
+    {
+      "time": "2026-12-29T15:25:39+00:00",
+      "event": "Path A",
+      "detail": "Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?"
+    },
+    {
+      "time": "2026-12-29T15:25:39+00:00",
+      "event": "Path B",
+      "detail": "Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?"
+    },
+    {
+      "time": "2026-12-29T15:27:52+00:00",
+      "event": "A · take",
+      "detail": "Unit 1 · coordinator · Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?"
+    },
+    {
+      "time": "2026-12-29T15:33:19+00:00",
+      "event": "A · submit",
+      "detail": "Exact conditional table interval and sharp calibration costs with W9 (3.25). At 22.5° arbitrary couplings give at least 25.5122% disagreement vs 14.6447% required. Direct certified integration puts the gap above 0.108. Original signs and W37 atomic Malus control both work. Two independent mathematical helpers agreed. · Proposed next test: Fresh review should challenge conditioning and the overlap in A3 before any promotion. The consequential unresolved test is whether the same joint (3.26) can match the Bell table almost everywhere with only P(+|a,c) and P(+|b,c) calibrated after averaging over the other setting. Seek an explicit coupling or a separating integral inequality."
+    },
+    {
+      "time": "2026-12-29T15:35:28+00:00",
+      "event": "A · decide",
+      "detail": "coordinator · Direct coordinator review, no independent challenge. T1 replay matched. I integrated w, wp and wq by trigonometric antiderivatives between sign, ordering and clipping crossings in c. At π/8 the sharp disagreement range is [0.25512228824,0.38408031166] versus 0.14644660941 required. The certified T1 gap exceeds 0.108. This excludes the T2 coupling rival. In general cos(4c−2a−2b) is uniform on [−1,1], giving both 2/3 moments in C1. Clipping attains C2 (summed mean 0.10867567884, cap 0.05593083000) with all cells correct. S1 signs and S4 atoms after the outcome flip both fit, changing response or weight respectively. Verified K1–K6. S3 (10–11) and Branciard arXiv:1305.4671v2 p.3 (4–9, online, registration pending) already give positivity and endpoint mixing, the latter for a uniform sphere. S8 assumes measurement independence. The particular weight and costs give a conditional consistency check. S2 p.78 specifies the same filter operation but does not fix the ensemble of filter states at given a,b,c. S5 n.4 allows model dependence and S6 allows a field ontology. Thus neither a conflict with CAI nor a novel field consequence is established. No formal novelty review. · Reopen A if a source or dynamical argument fixes both conditional Malus marginals in the pair ensemble and the fixed-weight result adds an inference beyond prior bounds. For a separate child of A, retain (3.26) and require Malus only given a,c or b,c with the remote setting integrated using its conditional law. Seek an explicit coupling giving all four ideal cells almost everywhere or a separating integral inequality. The sign control alone fails even this pooled calibration."
+    },
+    {
+      "time": "2026-12-29T15:37:33+00:00",
+      "event": "Path C",
+      "detail": "With W9 (3.26), can both filters obey Malus after pooling only the remote setting, while every setting pair retains all four ideal cells?"
+    },
+    {
+      "time": "2026-12-29T15:37:33+00:00",
+      "event": "C · take",
+      "detail": "Unit 2 · coordinator · With W9 (3.26), can both filters obey Malus after pooling only the remote setting, while every setting pair retains all four ideal cells?"
+    },
+    {
+      "time": "2026-12-29T15:43:35+00:00",
+      "event": "C · submit",
+      "detail": "Exact solution under W9 (3.26). A setting-correlated shared bit multiplying local sine signs gives both pooled Malus means and all four ideal cells. At fixed c, calibration forces a product change from (3.19) on probability ≥ (3√3−2−π)/π ≈ 1.737%, excluding every common reversal of the cosine signs. T1 checked 5929 pairs per projection, errors <8e−16. Two independent mathematical helpers found the construction. Hostile check and T2 show exact equivalence under a setting-dependent relabeling of c for pair observations. · Proposed next test: Fresh review should try to invalidate the cut and relabeling and check for prior equivalents. Determine whether a source or physically justified preparation fixes c across filter ensembles and excludes relabeling. Without that constraint, weigh B before further refinement. Require a separate novelty check before promotion."
+    },
+    {
+      "time": "2026-12-29T15:46:50+00:00",
+      "event": "C · decide",
+      "detail": "coordinator · Direct coordinator review, no independent challenge or novelty check. Verified K1–K6 and S5. T1 replay matched exactly. T2 meets the exact stop and defeats joint infeasibility. At fixed x in [0,π], w=(x+y) mod π has density sin(w)/2 and A is positive for w>x, giving cos²(x/2). Periodicity with outcome reversal and exchange cover both wings. At fixed settings cos(x+y) is uniform and each product splits evenly by c→c+π/2. All cells agree for both rules. Original signs fail pooled calibration. Independently checked all 16 cases of (2U−1)I+(2V−1)J ≤ |I−J|+2UV in A2 notation. Integrating the Fourier series of |sin(x+y)| over the central square mod π gave P(UV)=0.05766888562244 and product mismatch ≥0.01736691389779 at the same labels, excluding common flips. W36 (10–13) concerns stronger conditioning, W37 (6–10) changes the measure. Public Springer HTML checked via scholarly web search 2026-12-29, W8 §3.7 (3.16,22–23) and 10.1007/978-3-319-41285-6_5 §5.7.8 paras 3–5 (library registration pending). As in W9 p.78, same filter action leaves the microstate ensemble unspecified. C3 permutes equal-weight half-turn pairs before a π/4 shift. It preserves Bell data but need not preserve the fixed c counterfactual after (3.23). At y=π/3 changing x from π/4 to 3π/4 reverses F and changes c′ by π/2. No preparation or dynamics establishes pooled calibration at an independently fixed c. W9 p.74 n.22 and S5–6 limit generalization. Limited mouse dropping function/Malus/alternative response search and A3 leave priority open. No demonstrated novel CAI consequence. · Weigh queued B against W9 p.44 and W30 (3–4). Reopen C if a physical preparation or CAI rule fixes c and the filter ensemble across setting changes. Test whether that constraint excludes the relabeling and produces a distinct prediction or rules out a specified mechanism."
+    },
+    {
+      "time": "2026-12-29T15:48:48+00:00",
+      "event": "B · take",
+      "detail": "Unit 3 · coordinator · Does equal-setting invariance across physical generators survive changes of stationary preparation in a reversible CAI model?"
+    },
+    {
+      "time": "2026-12-29T15:58:23+00:00",
+      "event": "B · submit",
+      "detail": "Exact 64-record check and analytic proof for W9 (3.19,25) on four optical axes. Reversible shift and copy dynamics admit stationary reweightings with the same pooled angle law, three-output margins, unbiased singles and fixed CHSH in each unused pair, yet same-setting TV up to 1−1/√2. Interior witness has all 512 atoms. Separate control requiring ideal full-record tables gives sharp selector dependence minima 0.02588835 without and 0.11871843 with the pooled law. Two independent mathematical checks, hostile objection and controls in A3. · Proposed next test: Fresh review of B:C2 first. Verify both continuum witnesses, the losing-pair projection to S12 and whether conditional measurement-dependence bounds already imply the cost. Challenge whether the source restriction changes any viable CAI preparation. Require independent novelty check before promotion."
+    },
+    {
+      "time": "2026-12-29T16:01:22+00:00",
+      "event": "B · decide",
+      "detail": "coordinator · T1 contradicts universal full-record invariance in this finite model. Inspected A1–A4, matched the exact receipt and independently integrated the optical signs and densities on 65,536 midpoints across 64 records (absolute error below 1e-8). Dropping each bit forces alternating deviations, and positivity bounds their loss mass by p=(2−√2)/4. The interior and edge give same-setting TV p and 2p with all 16 CHSH scores 2√2. Product S=2 and baseline reset S=2.207107. This changes unused-output strata, not device averages. W30 v5 (3–4) already identifies this vulnerability. Rotation covariance removes it. W9 v3 pp.22,42–45 does not select cycle weights, and W32 v3 p.13 allows a different ontology. The reversible gates transport engineered preparations. No general CAI consequence follows. For T2, W46 §4.2 (12) applied algebraically at fixed raw outputs with both wings varying gives D≥(2√2−2)/32 after their 1/4 weight. The attaining control pools to W33 v1 Table I with the (13) flip. For pooled W9, reset matching parity is at least 3/8+p/4 versus actual 2p, yielding D≥(7√2−8)/16. Checked continuum saturation by splitting into min density and max minus min, with no sign cancellation in TV. Only that parity statistic is needed for the stronger lower bound. W30 (11–12,24) concerns additional independence and a different label. Neither an accessible reset nor priority or physical necessity of the coarse-source cost has been established. Direct review only. · Keep C2 provisional. Test whether the extra cost constrains preparations motivated by W30 (11). At fixed signs, uniform records and ideal tables, bound D against mean TV from removing unused-output dependence at fixed settings and selectors. Compare pooled W9 with its parity statistic alone and the W46/W33 control. Require a concrete excluded preparation or tradeoff beyond the known inequality, otherwise pause. Separate challenge and novelty review before any promotion."
+    },
+    {
+      "time": "2026-12-29T16:02:49+00:00",
+      "event": "B · take",
+      "detail": "Unit 4 · coordinator · Keep C2 provisional. Test whether the extra cost constrains preparations motivated by W30 (11). At fixed signs, uniform records and ideal tables, bound D against mean TV from removing unused-output dependence at fixed settings and selectors. Compare pooled W9 with its parity statistic alone and the W46/W33 control. Require a concrete excluded preparation or tradeoff beyond the known inequality, otherwise pause. Separate challenge and novelty review before any promotion."
+    },
+    {
+      "time": "2026-12-29T16:11:39+00:00",
+      "event": "B · submit",
+      "detail": "A7 proves the sharp D versus U boundary for the W9 optical example with ideal cells for all 64 records. At the selector floor D=0.1187184335 the full angle requires U≥0.0839890873. Eight sectors or matching parity allow 0.0732233047. Four bins per sector suffice to preserve the entire continuous boundary. T3 failed a midpoint tolerance. T4 split integration passed 17 checks with maximum error 9.02e-16. T5 independently reconstructed all five vertices by finite sums. A9 records two mathematical checks, disagreements and a successful hostile challenge to the simple lift. · Proposed next test: Fresh review of C3. Challenge the symmetrization and three supporting inequalities on the original 64 by 32 problem, check equivalent dependence results and assess the physical need for the budgets. If sound, test stability to approximate pooled masses and losses. Require separate challenge and novelty check before promotion."
+    },
+    {
+      "time": "2026-12-29T16:15:20+00:00",
+      "event": "B · decide",
+      "detail": "coordinator · Coordinator self-review of C3. T6 defeats eight-sector sufficiency under the stated assumptions. T3 missed tolerance at j=9. T4 and T5 replayed byte-for-byte. I checked A7 including the three positive-part bounds, signs, normalization and interpolation. The e allocation bounds are 0.00328804 and 0.01195399. Projection contracts both costs and restoring equal copies preserves the ideal cells. A2 transports any supplied row law by permutations.\n\nIndependent arithmetic without symmetrizing the 64 by 32 array gave wD+U at least (0.310660171780,0.436313674743,0.497806335861,0.558862821497) for w=(2,3,7/2,4). Reproduction using A7 column order and zero-based indices: h=min(weight index, bin index). Take (N,M,L)=(1,0,0),(1,1,1/3),(1/2,1,0),(0,1,0) indexed by h. Set A=w/2+N−1, C=A−M, H=A−L, B=w−H except B=w/2 for h=3, o=1−N. Test q minus its R mean with rows 0, (−A,A,C,−C), (−B,H,H,B−2H) for O,J,K. Test q minus its (s,I) mean with (o,N,N,0),(0,0,M,1),(o+B−w/2,L,L,1). Ranges ≤w,1 bound these by TV. Center each test on its own blocks and add. On J,K only subtract row offset (w/2−1)+(1−w)1{loss}. Minimize residual coefficient per state over records at fixed s, weight by integrated (3.25), average s and restore mean offset 3[(w/2−1)+(1−w)p]/4. Rational coefficients and trig integrals reproduce all vertices with the parity floor to 1e−12. At U≤p/2, D≥0.1214098792 versus attainable 0.1187184335 in sectors. At that floor full U≥0.0839890873.\n\nVerified K1–K12 anchors and relevant originals. W30 v5 (3–4) holds by design, (11) gives U=0 for this source, and (24) addresses another variable. W33 v1 Table I after Bayes and W46 §4.2 (12) via reference-law algebra account for the alternative pool and tables-only floor 0.0258883476, not this within-pool gap. W9 v3 (3.19,25) at four settings motivates the finite preparation check. Imposing W on every record collapses it to U=0,D=0.1553300859. The p.78 filter reading, W36 positivity and W37 atomic Malus model concern different assumptions. W32 v3 p.13 even allows no photon angle. No physical law sets these costs and Bell tables cannot distinguish them. Bounded public search on mechanisms and TV dependence leaves priority open. No independent challenge or novelty clearance. · Keep C3 provisional. Test whether a physically justified restriction on stationary device preparations in this same optical model limits D or U independently of the Bell tables and discriminates between the eight-sector and full-law predictions. Check the 0.0026914457 gap against finite realization errors. Pause if only chosen weights give the restriction. Require separate challenge and novelty check before promotion."
+    },
+    {
+      "time": "2026-12-29T16:18:40+00:00",
+      "event": "Path D",
+      "detail": "How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?"
+    },
+    {
+      "time": "2026-12-29T16:18:40+00:00",
+      "event": "D · take",
+      "detail": "Unit 5 · coordinator · How many independent optical sources can reuse a single pair of quasar settings in the CAI angle example?"
+    },
+    {
+      "time": "2026-12-29T16:24:53+00:00",
+      "event": "D · submit",
+      "detail": "A2 gives exact maxima at one shared uniform setting pair from the four CHSH choices. With unconditional mutual independence of sources, W9 v3 (3.19,25) permits two emissions, its eight integrated sectors three, both with full conditional product outcome tables. A binary refinement restores the two-source limit. At three, joint TV from the ideal angle product is at least 0.02238605163. T1 checked 320 cells plus marginals and gaps to 1e−12. T2 and A3 include a second derivation, two independent helpers and a hostile check. · Proposed next test: Fresh review should try to break conditional bit fairness and the three-source count, verify the prior in A3 and register its metadata when coordinator writes are permitted. Check whether a physically justified clustering condition in a specified CAI preparation bounds the joint vote TV and decoded parity errors below 0.022386. Two-point decay alone is insufficient. Require separate challenge and novelty check before promotion."
+    },
+    {
+      "time": "2026-12-29T16:27:38+00:00",
+      "event": "D · decide",
+      "detail": "coordinator · Coordinator self-review of C1. The resolution test passes under its stated preparation. A1–A4 and the output match their hashes. T1 replay matched byte for byte. From W9 v3 (3.19,25) I get losing labels 11,01,00,10 twice and equal prior label masses. At fixed ranks the excess probability of X following a matched bit is a/8−(d/2)a/(4d)=0. Its parity match probability (a+d)/2 averages to (1−r f(r))/2 given r. A fair independent X would halve the required pair loss coincidence. For the triple, 2q2+3q3=q1/3 cancels the 5/12 correction. Separately summed 4^n label tuples at each s, averaging pair orders with E f(max)=2(√2−1). All 16 pair and 32 triple conditional loss patterns agree with the Bernoulli products within 2.3e−16. Independent sector repeats restore fair signs.\n\nFor four unit votes, three votes split at .5 and three layered at .3,.7, I enumerated signed marginal deciles. Product E|sum| is 1.5, .9375, 1.743 versus required n Σ[√(2−t²)−1] of 1.65685424949, .96862696660, 1.83254420656. Half the deficits reproduce T1. The last minority cost ranges from 0 to 2, yielding TV ≥ .0223860516397 to displayed precision and the A2 error budget. Conditional correlations cannot fix the obstruction. Conversely drawing independently given s works for any n and induces unconditional parity correlation (√2−1)². Thus the product Bell tables alone do not diagnose the hidden dependence.\n\nChecked K1–K12 anchors and pertinent originals. The K3 filter links concern a different response assumption. W30 v5 (3–4,11–12) compares generator records. W33 v1 Table I gives p+(1−p)/3 for a parity match versus 2p here. W47 v4 (online, now registered) Thm 3 (8) with signed normalized votes gives precisely the binary inequality. Prop 2 and Lemma 1 cover pair parity feasibility by contraction, and Prop 3 gives eventual failure. Those results alone do not ensure X fairness and simultaneous product cells. Bounded searches on same quasars, mouse dropping function and shared inputs with independent sources leave priority unresolved. C1 lacks a direct W47 source record and separate challenge and novelty checks.\n\nPause on field relevance. W9 pp.44–45 suggests shared quasars, without requiring identical decoded settings or independent source angles. Its pp.227–228 field correlators and p.22 permutation supply no joint vote bound. W45 v1 (4.6) n.4 stresses model dependence and W32 v3 p.13 allows no individual angle. This checks a stipulated simulator, with no established constraint on CAI or observable Bell data. As in B, a physical restriction on the hidden preparation is missing. · Reopen if a specified CAI preparation supports the common readout and a quantitative bound on joint source dependence. Check whether three-site vote TV plus summed local calibration and parity disagreement errors is below 0.02238605163. Pairwise field decay alone cannot certify this. Prefer a direction with a preparation fixed by the physics over further tuning of this witness. Cite W47 directly before any future challenge."
+    },
+    {
+      "time": "2026-12-29T16:45:50+00:00",
+      "event": "pause",
+      "detail": "Five investigations reviewed across four paths. No claim has cleared the independent novelty checks. Two host interruptions before the next assignment left the search incomplete. To resume, check whether a justified preparation constraint in B distinguishes the full angular law from its sector approximation. Retain the calibration objections on A and C and the source independence caveat on D."
+    },
+    {
+      "time": "2026-12-29T16:52:23+00:00",
+      "event": "Fork",
+      "detail": "Test whether bounded conditional selector odds in stationary reversible optical preparations distinguish the full angle law from its sector surrogate, using the supplied dossier only. · 1 additional units"
+    },
+    {
+      "time": "2026-12-29T16:53:08+00:00",
+      "event": "Path E",
+      "detail": "Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?"
+    },
+    {
+      "time": "2026-12-29T16:53:08+00:00",
+      "event": "E · take",
+      "detail": "Unit 6 · solo · Does a bound on single-selector conditional odds separate eight sectors from the full optical law even without D and U budgets?"
+    },
+    {
+      "time": "2026-12-29T17:00:33+00:00",
+      "event": "E · submit",
+      "detail": "Recomputed B:C3 on all 64 records. For general odds-bounded preparations derived sharp thresholds for sectors, old 32 bins, a 16-state cut and the full law. Tested a mechanism that destroys separation. · Proposed next test: At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization."
+    },
+    {
+      "time": "2026-12-29T17:00:45+00:00",
+      "event": "E · decide",
+      "detail": "solo · Solo self-review only. Three new outputs reproduced byte for byte in a fresh directory. Checked raw involution, diagonal pool factors, endpoint inequalities and inverse noise signs. A strictly positive sector control defeats a support objection. E:T3 and T4 rule out a simple independent mechanism, so an energy scale or CAI prediction cannot be inferred. Retain provisional results. Reopen to bound the required joint dependence with new authority. · At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization."
+    },
+    {
+      "time": "2026-12-29T17:00:45+00:00",
+      "event": "pause",
+      "detail": "Single authorized local unit completed. No driver. At k=11/5 test the 64 by 8 sector table with mean negative conditional covariance on K at most 0.05. Exhibit weights preserving all odds, cells and pools or prove a lower bound above 0.05. See E:A6. Requires fresh authorization."
+    },
+    {
+      "time": "2026-12-29T17:31:56+00:00",
+      "event": "Fork",
+      "detail": "Can the proposed 0.05 conditional covariance cost be met on the exact eight sectors in E, and does it survive a change of angular resolution? · 2 additional units"
+    },
+    {
+      "time": "2026-12-29T17:33:56+00:00",
+      "event": "Path F",
+      "detail": "At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?"
+    },
+    {
+      "time": "2026-12-29T17:33:56+00:00",
+      "event": "F · take",
+      "detail": "Unit 7 · coordinator · At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?"
+    },
+    {
+      "time": "2026-12-29T17:40:02+00:00",
+      "event": "F · submit",
+      "detail": "At k=11/5 eight-sector γ exceeds .050869728639550. The supplied 16-atom band and a contiguous midpoint split attain the fine-conditioned minimum .049027516208 rounded. Both project to .052316728676. Midpoint rows pass even (s,I) pools. E’s distinct window and full law fail odds. A3 gives the proofs. T1 and T2 check every record. · Proposed next test: Separate assessment only. Attack C1 by checking the deficit pairing on each signed cell and C2 by minimizing (1) at fixed loss, then verify the O flip ratios and all 256 selector-specific pools for midpoint halves. Recondition after merging. Reject the reversal if the sector bound fails to clear .05 or neither fine witness passes. Keep the physical gap explicit."
+    },
+    {
+      "time": "2026-12-29T17:42:43+00:00",
+      "event": "F · decide",
+      "detail": "coordinator · Coordinator self-review of F:C1–2 (T1–3, A1–4 and both receipts). Local files match pins. No imported code run. Credit the AI leads inputs/eight.md for the signed-cell pairing and inputs/finer.txt for the band and mixture. E:A6 only bracketed .05, E:A5 addressed odds, B:A7 total variation. None settled this cap. C1 survives asymmetric K rows. Recomputed all signed groups from B:A2 axes. Each loss cell fixes one sector, each win takes two distinct neighbors and one diagonal, using each deficit once. Alternate check in A3 notation with D=B+Z. Subtract the two single-deficit increments at fixed Z from F−F(0,0,Z). Remainder is XY/(D−X−Y) times [1−n(D−n)/D times (1/(D−X)+1/(D−Y))], nonnegative since X,Y<n and D>2n. Each single increment −n(D−n)X/[D(D−X)] increases with D. Thus the separation holds. Convex h pairs the deficits and the decreasing secant at a gives the stated bound. Rational bounds on sqrt(2) of width 1e−28 give .050869728639550 < certificate < .050869728639551. No sharp sector minimum inferred.\nFor C2 minimize (x−λ)(y−λ) on [e,z]². Below λ for z the minimum is (z−λ)², otherwise (e−λ)(z−λ). Substitution gives n²(P−r)², then a line decreasing to zero at b and increasing thereafter (slope magnitudes >.136 and >.536). With the J diagonal budget this gives the floor .04902751620775 to .04902751620776. Fresh calculations integrated each signed side, formed rows by selected and unused bits, solved O by pool residual and scored centered match products. Per partition 64 rows, 256 cells, 2048 directed odds and 64 setting pools pass within 1.2e−15. Both attain the floor and give .05231672867575 after merging. Band fails 64/256 extra (s,I) pools by up to .002781. Midpoint passes all 256, max nonzero O flip ratio 1.22724 rounded, shared zeros allowed. Hence only changing the conditioning can rescue the cap. A simulator cannot replace its finer register by the sector for this check. Neither split retains E’s radial window, whose excess >.00317504 excludes that cut and the full law before cost. The original eight versus continuum separation disappears under this cap. Identical Bell cells and reversible transport supply no physical register choice, cap or CAI prediction.\nOnly S1 matches W9. Local anchors K1,K2,K3,K5,K6 unavailable. Filter calibration and alternative hidden laws do not establish this preparation restriction. Local model only. Pause at authorization boundary, provisional, no independent challenge or priority assessment. · Reopen only with fresh authority for independent challenge of the fixed-law midpoint reversal at k=11/5. Starting from B:A2 and E:A5–6, certify the sector inequality without symmetry and reconstruct the 64×16 midpoint table with exact radical arithmetic. Test all cells, directed flips and 256 (s,I) pools. Sum each pair within each R,I before recomputing posteriors. Require fine γ≤1/20 and merged γ>1/20 on the same weights. A failing constraint defeats that witness, a valid 64×8 law at or below 1/20 refutes C1. Keep the physical applicability question separate."
+    },
+    {
+      "time": "2026-12-29T17:43:29+00:00",
+      "event": "pause",
+      "detail": "F completed the E:A6 follow-up. F:C1 and F:C2 are provisional. A new investigator can check the fixed-law midpoint contrast from the stored definitions alone, including all 256 selector-specific pools. For a further research question, fix the conditioning register from an independently specified physical mechanism and test whether its assumptions imply either imposed cap. No authority to launch or download carries over."
+    }
+  ],
+  "guided": true,
+  "parent": {
+    "id": "9cbfc5fd4d9a49509eb12b0d4c925f6b",
+    "interest": "Test whether bounded conditional selector odds in stationary reversible optical preparations distinguish the full angle law from its sector surrogate, using the supplied dossier only.",
+    "sha256": "91b547fac08572aa0e139bef104f7f9314166c9b6d817a6f475265bdb5e21260"
+  },
+  "discovery": true
+}

@@ -1,0 +1,4 @@
+Small-diameter input: base cancellation and all 100 rational coefficient positions
+Histogram: positive, 128 rows, columns and cyclic diagonals normalized, both symmetries
+Folded input: 65 matching nodes, normalized slices, reflection and exchange
+Unrepaired source misses the cosine target at pi/128 in doubled coordinates

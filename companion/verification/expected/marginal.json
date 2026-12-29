@@ -1,0 +1,47 @@
+{
+  "status": "PASS_conditional_positivity_gate",
+  "M_positivity_gate_passed": true,
+  "safe_positivity_threshold": "468549/125000000",
+  "outward_rational_upper_bounds": {
+    "M": "643492839943/1000000000000000",
+    "mean_abs_a": "67261769997/1000000000000000",
+    "mean_abs_A": "87339763/2500000000000",
+    "bulk_TV_a": "2230495438483/500000000000000",
+    "jump_TV_a": "38620650533/100000000000000",
+    "TV_a": "969439476459/200000000000000",
+    "C_cost": "1747306197461/500000000000000",
+    "maximum_endpoint_abs_a": "637977005089/1000000000000000",
+    "maximum_derivative_cover": "5735016010709/125000000000000",
+    "maximum_primitive_radius": "109/1000000000000000"
+  },
+  "arb_enclosures": {
+    "M": "[0.000643492839942005522327335538041010825849331321358381322725 +/- 3.78e-61]",
+    "mean_abs_a": "[6.72617699966025781737964686939324483928674764836391246e-5 +/- 5.38e-59]",
+    "mean_abs_A": "[3.49359051996115281639678328467823937169594075809188936e-5 +/- 2.85e-59]",
+    "bulk_TV_a": "[0.00446099087696531676497349282774592227946563235796618537 +/- 4.46e-57]",
+    "jump_TV_a": "[0.00038620650532917916062687049014802341762683211536703583650 +/- 4.44e-60]",
+    "TV_a": "[0.00484719738229449592560036331789394569709246447333322121 +/- 3.19e-57]",
+    "C_cost": "[0.00349461239492191458229771801210635741911824519939027838 +/- 3.81e-57]",
+    "maximum_endpoint_abs_a": "[0.000637977005088804044353581696056629254897046972075219446600 +/- 4.45e-63]",
+    "maximum_derivative_cover": "[0.0458801280856719867279577928163474316191736259147727294740 +/- 2.59e-59]",
+    "maximum_primitive_radius": "[1.08588704489616177332328428306595924368593841791152954102e-13 +/- 4.38e-70]"
+  },
+  "marginal_mesh": 4096,
+  "primitive_mesh": 16384,
+  "source_columns": 64,
+  "one_sided_marginal_nodes": 4160,
+  "precision_bits": 192,
+  "flint_version": "0.9.0",
+  "candidate_calls": 1,
+  "optimizer_calls": 0,
+  "physical_sensitivity_grid_calls": 0,
+  "CPU_seconds": 1.016684838,
+  "peak_rss_KiB": 44216,
+  "preserved_frozen_bindings": 14,
+  "output_sha256": {
+    "actual-cells.json": "5dec4ea92937c86ad00a1d04537a764f36139ef2798223a8e59d46810bed9470",
+    "actual-traces.json": "6216f8c59d83a7a344ac280c366e199b0a7ab974b322cfa45e9e3c49d589da5c",
+    "actual-source.json": "b376b91b343c85768777624edda35df14d9b885558b586017b294e7a397b3296"
+  },
+  "qualification": "One-dimensional continuum marginal/correction enclosure only. No bound on reweighted G or total H sensitivity; independent review required."
+}

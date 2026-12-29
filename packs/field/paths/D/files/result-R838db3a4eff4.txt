@@ -1,0 +1,5 @@
+sources 2 bins per sector 10 joint outcome cells 64 max error 5e-16
+sources 3 bins per sector 1 joint outcome cells 256 max error 2.22e-16
+levels [1] forced 1.250000000000 allowed 1.171572875254 gap 0.078427124746 TV bound 0.039213562373
+levels [0, 1] forced 0.281250000000 allowed 0.265686516702 gap 0.015563483298 TV bound 0.015563483298
+levels [0, 0, 0, 1, 1, 1, 1, 2, 2, 2] forced 0.628500000000 allowed 0.583727896721 gap 0.044772103279 TV bound 0.022386051640

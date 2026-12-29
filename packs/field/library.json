@@ -1,0 +1,1051 @@
+{
+  "version": "literature-1",
+  "works": [
+    {
+      "title": "Probability Theory as a Physical Theory Points to Superdeterminism",
+      "doi": "10.3390/e21090848",
+      "openalex": "W2965550415",
+      "year": 2019,
+      "url": "https://doi.org/10.3390/e21090848",
+      "id": "W1"
+    },
+    {
+      "title": "Rethinking Superdeterminism",
+      "doi": "10.3389/fphy.2020.00139",
+      "openalex": "W2995132430",
+      "year": 2020,
+      "url": "https://doi.org/10.3389/fphy.2020.00139",
+      "id": "W2"
+    },
+    {
+      "title": "Superdeterminism: A Guide for the Perplexed",
+      "doi": "10.48550/arxiv.2010.01324",
+      "openalex": "W3089648502",
+      "year": 2020,
+      "url": "https://doi.org/10.48550/arxiv.2010.01324",
+      "id": "W3"
+    },
+    {
+      "title": "Superdeterminism: a reappraisal",
+      "doi": "10.1007/s11229-022-03832-6",
+      "openalex": "W4293113078",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s11229-022-03832-6",
+      "id": "W4"
+    },
+    {
+      "title": "Superdeterminism without Conspiracy",
+      "doi": "10.3390/universe10010047",
+      "openalex": "W4390971668",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/universe10010047",
+      "id": "W5"
+    },
+    {
+      "title": "The Cellular Automaton",
+      "doi": "10.1007/978-3-319-41285-6_21",
+      "year": 2016,
+      "url": "https://doi.org/10.1007/978-3-319-41285-6_21",
+      "id": "W6"
+    },
+    {
+      "title": "Deterministic Quantum Mechanics",
+      "doi": "10.1007/978-3-319-41285-6_4",
+      "year": 2016,
+      "url": "https://doi.org/10.1007/978-3-319-41285-6_4",
+      "id": "W7"
+    },
+    {
+      "title": "Interpreting Quantum Mechanics",
+      "doi": "10.1007/978-3-319-41285-6_3",
+      "year": 2016,
+      "url": "https://doi.org/10.1007/978-3-319-41285-6_3",
+      "id": "W8"
+    },
+    {
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "doi": "10.48550/arxiv.1405.1548",
+      "openalex": "W3119317176",
+      "year": 2014,
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "id": "W9",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e",
+      "pdf_url": "https://arxiv.org/pdf/1405.1548v3"
+    },
+    {
+      "title": "Determinism, superdeterminism, and measurement independence in Bell-type setups",
+      "doi": "10.48550/arxiv.2612.04518",
+      "openalex": "W7242542689",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.04518",
+      "id": "W10",
+      "sha256": "541be574c1305fa73bc7571bf50e92da9428f58f15a79ffe559ceec6c800cc57",
+      "pdf_url": "https://arxiv.org/pdf/2612.04518v1"
+    },
+    {
+      "title": "Free will - you only think you have it",
+      "openalex": "W114810830",
+      "year": 2006,
+      "url": "https://openalex.org/W114810830",
+      "id": "W11"
+    },
+    {
+      "title": "Quantum Mechanics: A Modern Introduction",
+      "openalex": "W620793029",
+      "year": 1986,
+      "url": "https://openalex.org/W620793029",
+      "id": "W12"
+    },
+    {
+      "title": "Quantum Theory as an Emergent Phenomenon: The Statistical Mechanics of Matrix Models as the Precursor of Quantum Field Theory",
+      "doi": "10.1017/cbo9780511535277",
+      "openalex": "W641600881",
+      "year": 2004,
+      "url": "https://doi.org/10.1017/cbo9780511535277",
+      "id": "W13"
+    },
+    {
+      "title": "THE CONCEPTUAL BASIS OF QUANTUM FIELD THEORY",
+      "doi": "10.1016/b978-044451560-5/50010-5",
+      "openalex": "W1535245747",
+      "year": 2007,
+      "url": "https://doi.org/10.1016/b978-044451560-5/50010-5",
+      "id": "W14"
+    },
+    {
+      "title": "Second-Order Ordering and the Origin of Quantum Coherence in Entanglement–Algebraic Spacetime",
+      "doi": "10.5281/zenodo.18870475",
+      "openalex": "W7133915258",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.18870475",
+      "id": "W15"
+    },
+    {
+      "title": "Phase Transitions in Artificial General Intelligence: Scaling Laws, Predictability Limits, and Singularity",
+      "doi": "10.21203/rs.3.rs-9055490/v1",
+      "openalex": "W7134953105",
+      "year": 2026,
+      "url": "https://doi.org/10.21203/rs.3.rs-9055490/v1",
+      "id": "W16"
+    },
+    {
+      "title": "Minimal proper-time in quantum field theory",
+      "doi": "10.1016/j.nuclphysb.2026.117409",
+      "openalex": "W7136043569",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.nuclphysb.2026.117409",
+      "id": "W17"
+    },
+    {
+      "title": "Neural Activity in Quarks Language: Lattice Field Theory for a Network of Real Neurons",
+      "doi": "10.3390/e26060495",
+      "openalex": "W4399387384",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/e26060495",
+      "id": "W18"
+    },
+    {
+      "title": "Completing Quantum Theory: A Proposal for a Deterministic Substrate Field, Hidden Variables, and the Limits of Scalable Quantum Computation",
+      "doi": "10.5281/zenodo.17650565",
+      "openalex": "W7106159863",
+      "year": 2025,
+      "url": "https://doi.org/10.5281/zenodo.17650565",
+      "id": "W19"
+    },
+    {
+      "title": "Bell’s concept of local causality does not preclude Bell correlations in local realist field ontologies",
+      "doi": "10.20935/acadquant8384",
+      "openalex": "W7166086552",
+      "year": 2026,
+      "url": "https://doi.org/10.20935/acadquant8384",
+      "id": "W20"
+    },
+    {
+      "title": "Synchronicity from Synchronized Chaos",
+      "doi": "10.3390/e17041701",
+      "openalex": "W2076173714",
+      "year": 2015,
+      "url": "https://doi.org/10.3390/e17041701",
+      "id": "W21"
+    },
+    {
+      "title": "Superdeterministic hidden-variables models I: non-equilibrium and signalling",
+      "doi": "10.1098/rspa.2020.0212",
+      "openalex": "W3013869223",
+      "year": 2020,
+      "url": "https://doi.org/10.1098/rspa.2020.0212",
+      "id": "W22",
+      "sha256": "cc6bf22b155f7ad2ebfef5e1cb68f12576530964585557c2e01a41962eafc0d4",
+      "pdf_url": "https://arxiv.org/pdf/2003.11989v4"
+    },
+    {
+      "title": "Bell violation with topological solitons",
+      "doi": "10.5281/zenodo.23860500",
+      "openalex": "W7225046414",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.23860500",
+      "id": "W23"
+    },
+    {
+      "title": "The Burden of Fundamentality: Metaphysical Ambiguities and the Issue of Superdeterminism",
+      "doi": "10.1017/psa.2026.10279",
+      "openalex": "W7223217550",
+      "year": 2026,
+      "url": "https://doi.org/10.1017/psa.2026.10279",
+      "id": "W24"
+    },
+    {
+      "title": "Taxonomy for physics beyond quantum mechanics",
+      "doi": "10.1098/rspa.2023.0779",
+      "openalex": "W4400958682",
+      "year": 2024,
+      "url": "https://doi.org/10.1098/rspa.2023.0779",
+      "id": "W25"
+    },
+    {
+      "title": "Implications of Local Friendliness Violation for Quantum Causality",
+      "doi": "10.3390/e23080925",
+      "openalex": "W3171564644",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/e23080925",
+      "id": "W26"
+    },
+    {
+      "title": "Supermeasured: Violating Bell-Statistical Independence Without Violating Physical Statistical Independence",
+      "doi": "10.1007/s10701-022-00602-9",
+      "openalex": "W4285796519",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s10701-022-00602-9",
+      "id": "W27"
+    },
+    {
+      "title": "Toy model for local and deterministic wave-function collapse",
+      "doi": "10.1103/physreva.106.022212",
+      "openalex": "W3195065168",
+      "year": 2022,
+      "url": "https://doi.org/10.1103/physreva.106.022212",
+      "id": "W28"
+    },
+    {
+      "title": "Counterfactual restrictions and Bell’s theorem",
+      "doi": "10.1088/2399-6528/ad9b6d",
+      "openalex": "W4405099101",
+      "year": 2024,
+      "url": "https://doi.org/10.1088/2399-6528/ad9b6d",
+      "id": "W29"
+    },
+    {
+      "title": "Superdeterministic hidden-variables models II: conspiracy",
+      "doi": "10.1098/rspa.2020.0214",
+      "openalex": "W3044845940",
+      "year": 2020,
+      "url": "https://doi.org/10.1098/rspa.2020.0214",
+      "id": "W30",
+      "sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f",
+      "pdf_url": "https://arxiv.org/pdf/2003.12195v5"
+    },
+    {
+      "title": "Explicit Construction of Local Hidden Variables for Any Quantum Theory Up to Any Desired Accuracy: Version 4",
+      "doi": "10.1007/978-3-030-99642-0_13",
+      "openalex": "W3133729144",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/978-3-030-99642-0_13",
+      "id": "W31"
+    },
+    {
+      "title": "Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "doi": "10.48550/arxiv.2103.04335",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2103.04335v3",
+      "id": "W32",
+      "sha256": "e57d5588fe48876c27027ce173f63d360bbc507b50dad7392a15bdd7fec2a924",
+      "pdf_url": "https://arxiv.org/pdf/2103.04335v3"
+    },
+    {
+      "title": "Measurement-dependence cost for Bell nonlocality: Causal versus retrocausal models",
+      "doi": "10.1103/physreva.102.052228",
+      "openalex": "W3044190576",
+      "year": 2020,
+      "url": "https://doi.org/10.1103/physreva.102.052228",
+      "id": "W33",
+      "sha256": "3e41b3ef346e2a331a4c423c18164cde5fde06fa97084cd3dd304581fab16772",
+      "pdf_url": "https://arxiv.org/pdf/2007.11903v1"
+    },
+    {
+      "title": "From statistical dependence to the space of possible superdeterministic theories",
+      "doi": "10.1007/s13194-025-00693-x",
+      "openalex": "W4415271989",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s13194-025-00693-x",
+      "id": "W34",
+      "sha256": "01bf6c356bc10f3a039de8183921a644f9d1c4f8fd6dec057ba98719feb0f068",
+      "pdf_url": "https://arxiv.org/pdf/2509.23047v1"
+    },
+    {
+      "title": "The wave function as a true ensemble",
+      "doi": "10.1098/rspa.2021.0705",
+      "openalex": "W3198469033",
+      "year": 2022,
+      "url": "https://doi.org/10.1098/rspa.2021.0705",
+      "id": "W35"
+    },
+    {
+      "title": "Testing quantum correlations versus single-particle properties within Leggett’s model and beyond",
+      "doi": "10.1038/nphys1020",
+      "openalex": "W2062709927",
+      "year": 2008,
+      "url": "https://doi.org/10.1038/nphys1020",
+      "id": "W36",
+      "sha256": "05c71b37e7d946f000648802e83a94fcbe84a880a4e7b90e81a5ded50b839323",
+      "pdf_url": "https://arxiv.org/pdf/0801.2241v2"
+    },
+    {
+      "title": "A simple model for the spin singlet: mathematical equivalence of non-locality, slave will and conspiracy",
+      "doi": "10.1088/1751-8113/45/26/265302",
+      "openalex": "W2025638413",
+      "year": 2012,
+      "url": "https://doi.org/10.1088/1751-8113/45/26/265302",
+      "id": "W37",
+      "sha256": "6062d1e5f35dbc06411391566c8decd5a1d34277d91f4534368617aba0c393f0",
+      "pdf_url": "https://arxiv.org/pdf/1104.1797v4"
+    },
+    {
+      "title": "Determination of hidden-variable models reproducing the spin singlet",
+      "doi": "10.1103/physreva.86.042119",
+      "openalex": "W1989339923",
+      "year": 2012,
+      "url": "https://doi.org/10.1103/physreva.86.042119",
+      "id": "W38",
+      "sha256": "2871be371bfcaf0c6cc92138ed59c454d2e6c5b7bfd50293a9c45203938420c3",
+      "pdf_url": "https://arxiv.org/pdf/1105.1286v6"
+    },
+    {
+      "title": "Quantum Mechanics and Fundamentality: Naturalizing Quantum Theory between Scientific Realism and Ontological Indeterminacy",
+      "doi": "10.1007/978-3-030-99642-0",
+      "openalex": "W4288064117",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/978-3-030-99642-0",
+      "id": "W39"
+    },
+    {
+      "title": "Colloquium: Bell’s theorem and locally mediated reformulations of quantum mechanics",
+      "doi": "10.1103/revmodphys.92.021002",
+      "openalex": "W3026981332",
+      "year": 2020,
+      "url": "https://doi.org/10.1103/revmodphys.92.021002",
+      "id": "W40"
+    },
+    {
+      "title": "Are Hidden-Variable Theories for Pilot-Wave Systems Possible?",
+      "doi": "10.1007/s10701-018-0184-x",
+      "openalex": "W2584168331",
+      "year": 2018,
+      "url": "https://doi.org/10.1007/s10701-018-0184-x",
+      "id": "W41"
+    },
+    {
+      "title": "Time and nonlocal realism: Consequences of the before-before experiment",
+      "doi": "10.48550/arxiv.0708.1997",
+      "openalex": "W1517166524",
+      "year": 2007,
+      "url": "https://doi.org/10.48550/arxiv.0708.1997",
+      "id": "W42"
+    },
+    {
+      "title": "Quantum Correlations with Spacelike Separated Beam Splitters in Motion: Experimental Test of Multisimultaneity",
+      "doi": "10.1103/physrevlett.88.120404",
+      "openalex": "W1969930494",
+      "year": 2002,
+      "url": "https://doi.org/10.1103/physrevlett.88.120404",
+      "id": "W43"
+    },
+    {
+      "title": "High-efficiency entangled photon pair collection in type-II parametric fluorescence",
+      "doi": "10.1103/physreva.64.023802",
+      "openalex": "W1971334101",
+      "year": 2001,
+      "url": "https://doi.org/10.1103/physreva.64.023802",
+      "id": "W44"
+    },
+    {
+      "title": "Ontology in quantum mechanics",
+      "doi": "10.48550/arxiv.2107.14191",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2107.14191v1",
+      "id": "W45",
+      "sha256": "39aba246f19bf49ee212f80f9acea58637ff59909d5e96ab167f5d6c039f9835",
+      "pdf_url": "https://arxiv.org/pdf/2107.14191v1"
+    },
+    {
+      "title": "Bell–CHSH Under Setting-Dependent Selection: Sharp Total-Variation Bounds and an Experimental Audit Protocol",
+      "doi": "10.3390/quantum8010008",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/quantum8010008",
+      "id": "W46"
+    },
+    {
+      "title": "Feasible Joint Posterior Beliefs",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2002.11362v4",
+      "id": "W47"
+    },
+    {
+      "title": "Relative Entropy and Mutual Information in Gaussian Statistical Field Theory",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2307.15548v2",
+      "id": "W48",
+      "sha256": "7e68cc1359dac8808d2c258d5a1f467ac1ebb8a832c24b637d180e60cbc2d04c",
+      "pdf_url": "https://arxiv.org/pdf/2307.15548v2"
+    },
+    {
+      "title": "Measurement dependent locality",
+      "year": 2016,
+      "url": "https://arxiv.org/abs/1510.09087v2",
+      "id": "W49",
+      "sha256": "8ff72093a036c5b6aeafccf014999fa49a61c3ebbf4a04b69c8080421de461aa",
+      "pdf_url": "https://arxiv.org/pdf/1510.09087v2"
+    }
+  ],
+  "citations": [
+    {
+      "from": "W3",
+      "to": "W2"
+    },
+    {
+      "from": "W4",
+      "to": "W1"
+    },
+    {
+      "from": "W4",
+      "to": "W2"
+    },
+    {
+      "from": "W5",
+      "to": "W2"
+    },
+    {
+      "from": "W10",
+      "to": "W2"
+    },
+    {
+      "from": "W8",
+      "to": "W13"
+    },
+    {
+      "from": "W9",
+      "to": "W11"
+    },
+    {
+      "from": "W9",
+      "to": "W14"
+    },
+    {
+      "from": "W9",
+      "to": "W12"
+    },
+    {
+      "from": "W9",
+      "to": "W13"
+    },
+    {
+      "from": "W3",
+      "to": "W22"
+    },
+    {
+      "from": "W15",
+      "to": "W9"
+    },
+    {
+      "from": "W16",
+      "to": "W9"
+    },
+    {
+      "from": "W17",
+      "to": "W9"
+    },
+    {
+      "from": "W18",
+      "to": "W9"
+    },
+    {
+      "from": "W19",
+      "to": "W9"
+    },
+    {
+      "from": "W20",
+      "to": "W9"
+    },
+    {
+      "from": "W21",
+      "to": "W9"
+    },
+    {
+      "from": "W22",
+      "to": "W9"
+    },
+    {
+      "from": "W3",
+      "to": "W28"
+    },
+    {
+      "from": "W4",
+      "to": "W28"
+    },
+    {
+      "from": "W5",
+      "to": "W27"
+    },
+    {
+      "from": "W17",
+      "to": "W25"
+    },
+    {
+      "from": "W23",
+      "to": "W2"
+    },
+    {
+      "from": "W23",
+      "to": "W22"
+    },
+    {
+      "from": "W23",
+      "to": "W27"
+    },
+    {
+      "from": "W23",
+      "to": "W25"
+    },
+    {
+      "from": "W24",
+      "to": "W2"
+    },
+    {
+      "from": "W24",
+      "to": "W22"
+    },
+    {
+      "from": "W24",
+      "to": "W3"
+    },
+    {
+      "from": "W24",
+      "to": "W28"
+    },
+    {
+      "from": "W24",
+      "to": "W27"
+    },
+    {
+      "from": "W24",
+      "to": "W4"
+    },
+    {
+      "from": "W24",
+      "to": "W5"
+    },
+    {
+      "from": "W24",
+      "to": "W25"
+    },
+    {
+      "from": "W24",
+      "to": "W29"
+    },
+    {
+      "from": "W25",
+      "to": "W22"
+    },
+    {
+      "from": "W25",
+      "to": "W27"
+    },
+    {
+      "from": "W26",
+      "to": "W2"
+    },
+    {
+      "from": "W26",
+      "to": "W22"
+    },
+    {
+      "from": "W27",
+      "to": "W2"
+    },
+    {
+      "from": "W27",
+      "to": "W22"
+    },
+    {
+      "from": "W27",
+      "to": "W3"
+    },
+    {
+      "from": "W27",
+      "to": "W28"
+    },
+    {
+      "from": "W28",
+      "to": "W2"
+    },
+    {
+      "from": "W28",
+      "to": "W22"
+    },
+    {
+      "from": "W28",
+      "to": "W3"
+    },
+    {
+      "from": "W29",
+      "to": "W2"
+    },
+    {
+      "from": "W29",
+      "to": "W22"
+    },
+    {
+      "from": "W29",
+      "to": "W3"
+    },
+    {
+      "from": "W29",
+      "to": "W28"
+    },
+    {
+      "from": "W29",
+      "to": "W27"
+    },
+    {
+      "from": "W29",
+      "to": "W25"
+    },
+    {
+      "from": "W3",
+      "to": "W30"
+    },
+    {
+      "from": "W10",
+      "to": "W30"
+    },
+    {
+      "from": "W22",
+      "to": "W30"
+    },
+    {
+      "from": "W24",
+      "to": "W30"
+    },
+    {
+      "from": "W25",
+      "to": "W30"
+    },
+    {
+      "from": "W27",
+      "to": "W30"
+    },
+    {
+      "from": "W28",
+      "to": "W30"
+    },
+    {
+      "from": "W30",
+      "to": "W22"
+    },
+    {
+      "from": "W23",
+      "to": "W33"
+    },
+    {
+      "from": "W30",
+      "to": "W33"
+    },
+    {
+      "from": "W4",
+      "to": "W35"
+    },
+    {
+      "from": "W10",
+      "to": "W34"
+    },
+    {
+      "from": "W24",
+      "to": "W34"
+    },
+    {
+      "from": "W25",
+      "to": "W35"
+    },
+    {
+      "from": "W28",
+      "to": "W35"
+    },
+    {
+      "from": "W34",
+      "to": "W2"
+    },
+    {
+      "from": "W34",
+      "to": "W22"
+    },
+    {
+      "from": "W34",
+      "to": "W30"
+    },
+    {
+      "from": "W34",
+      "to": "W3"
+    },
+    {
+      "from": "W34",
+      "to": "W28"
+    },
+    {
+      "from": "W34",
+      "to": "W35"
+    },
+    {
+      "from": "W34",
+      "to": "W27"
+    },
+    {
+      "from": "W34",
+      "to": "W4"
+    },
+    {
+      "from": "W34",
+      "to": "W5"
+    },
+    {
+      "from": "W34",
+      "to": "W25"
+    },
+    {
+      "from": "W34",
+      "to": "W29"
+    },
+    {
+      "from": "W35",
+      "to": "W2"
+    },
+    {
+      "from": "W35",
+      "to": "W22"
+    },
+    {
+      "from": "W35",
+      "to": "W30"
+    },
+    {
+      "from": "W35",
+      "to": "W3"
+    },
+    {
+      "from": "W35",
+      "to": "W28"
+    },
+    {
+      "from": "W35",
+      "to": "W27"
+    },
+    {
+      "from": "W2",
+      "to": "W37"
+    },
+    {
+      "from": "W37",
+      "to": "W36"
+    },
+    {
+      "from": "W38",
+      "to": "W37"
+    },
+    {
+      "from": "W38",
+      "to": "W36"
+    },
+    {
+      "from": "W1",
+      "to": "W41"
+    },
+    {
+      "from": "W23",
+      "to": "W40"
+    },
+    {
+      "from": "W24",
+      "to": "W40"
+    },
+    {
+      "from": "W25",
+      "to": "W40"
+    },
+    {
+      "from": "W26",
+      "to": "W40"
+    },
+    {
+      "from": "W27",
+      "to": "W40"
+    },
+    {
+      "from": "W28",
+      "to": "W40"
+    },
+    {
+      "from": "W29",
+      "to": "W40"
+    },
+    {
+      "from": "W34",
+      "to": "W40"
+    },
+    {
+      "from": "W35",
+      "to": "W40"
+    },
+    {
+      "from": "W40",
+      "to": "W37"
+    },
+    {
+      "from": "W41",
+      "to": "W37"
+    },
+    {
+      "from": "W36",
+      "to": "W42"
+    },
+    {
+      "from": "W36",
+      "to": "W43"
+    },
+    {
+      "from": "W36",
+      "to": "W44"
+    },
+    {
+      "from": "W42",
+      "to": "W43"
+    }
+  ],
+  "claims": [
+    {
+      "id": "K1",
+      "work": "W9",
+      "text": "The shared angle c feeds two local signs of the cosine of twice the relative angle. The target product mean is cos 2(a−b).",
+      "scope": "Ideal two-output linear polarizers, angles modulo π, transmission positive. Equality at the threshold has zero mass for the continuous law.",
+      "page": 42,
+      "locator": "PDF p. 42 · §3.6.1 (3.18–22), cf. (3.13) p.39",
+      "span_sha256": "20e686412dfe486282aa342f04147f1d29d1c996254c30d99c01588db4b08bfa",
+      "offset": 1274,
+      "length": 40,
+      "source_sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "K2",
+      "work": "W9",
+      "text": "With x=c−(a+b)/2 and no dependence on the half-difference, the author gives W(c|a,b)=|sin 4x|/2 as a solution for the sign response.",
+      "scope": "Continuous example with the stated symmetries. The joint density additionally takes a,b uniform and independent. No general uniqueness or dynamical derivation.",
+      "page": 43,
+      "locator": "PDF p. 43 · §3.6.1 after (3.23), (3.25–26), Fig. 5",
+      "span_sha256": "bc2788e3093814f53ec0f9841645cb40961343e292572e59a46d28e98ba5d5bb",
+      "offset": 385,
+      "length": 37,
+      "source_sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "K3",
+      "work": "W9",
+      "text": "The single-filter description gives cos² transmission for relative incidence and invokes the same filter behavior for the pair with shared c and the three-angle law.",
+      "scope": "Simplest proposed description with hidden filter states. The text does not specify their joint law conditioned on both settings and c.",
+      "page": 78,
+      "locator": "PDF p. 78 · §5.7.7 paragraphs 3–4, back-reference to (3.26)",
+      "span_sha256": "c75da6b21d3d61e65a06ffa7afbe9e57b641074dbdc26fc162632c317e479d29",
+      "offset": 2195,
+      "length": 46,
+      "source_sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "K4",
+      "work": "W32",
+      "text": "In one implementation rotations act on fields and an individual photon with a pre-existing polarization need not be real.",
+      "scope": "arXiv v3 only. A possible basis choice, with a gauge caveat, limits extrapolation from the book’s photon model.",
+      "page": 13,
+      "locator": "PDF p. 13 · §5, printed p.12, rotation and vector-potential example",
+      "span_sha256": "cbd8af0cbf319839e86fc9fe5a73e340371bb8d8c5e7e40855e980fbd935c06c",
+      "offset": 2169,
+      "length": 25,
+      "source_sha256": "e57d5588fe48876c27027ce173f63d360bbc507b50dad7392a15bdd7fec2a924"
+    },
+    {
+      "id": "K5",
+      "work": "W36",
+      "text": "Nonnegative binary joint probabilities require |mA ± mB| ≤ 1 ± C for the means and product mean at each hidden state.",
+      "scope": "Both signs at fixed settings. Their subsequent comparison across different settings averages with a common distribution in (13) on p.5.",
+      "page": 4,
+      "locator": "PDF p. 4 · Methods A.1 (10–11), right column, cf. pp.1–2 (1–4)",
+      "span_sha256": "c459b98cdfea8b80428dfb2227871b9d36f3a014bb31b4092fee90c304e8bff3",
+      "offset": 3313,
+      "length": 46,
+      "source_sha256": "05c71b37e7d946f000648802e83a94fcbe84a880a4e7b90e81a5ded50b839323"
+    },
+    {
+      "id": "K6",
+      "work": "W37",
+      "text": "A setting-dependent equal mixture over opposite unit vectors aligned with either analyzer gives the singlet table with factorized Malus responses.",
+      "scope": "Spin singlet, four signed choices counting multiplicity. The distribution is singular and depends on both settings. A causal account requires further assumptions.",
+      "page": 6,
+      "locator": "PDF p. 6 · §5 (6–10), continuation p.7",
+      "span_sha256": "fe6ed667b659165a0b93cc8c2eab82f17bf2df65db0842efae2af3b52dffaad8",
+      "offset": 968,
+      "length": 63,
+      "source_sha256": "6062d1e5f35dbc06411391566c8decd5a1d34277d91f4534368617aba0c393f0"
+    },
+    {
+      "id": "K7",
+      "work": "W9",
+      "text": "The author expects the three-angle prescription to hold also for settings obtained from distant quasars, invoking shared history.",
+      "scope": "Qualitative extension to alternative physical setting sources. No conditioning on simultaneous records from unused devices is specified here.",
+      "page": 44,
+      "locator": "PDF p. 44 · §3.6.2 final paragraph, cf. p.45 and §10.3.3",
+      "span_sha256": "520ff57f56767849a86135bf1e99adfbc34a251dafba477742e51ed1a4f8c096",
+      "offset": 3118,
+      "length": 50,
+      "source_sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "K8",
+      "work": "W22",
+      "text": "In a nonequilibrium extension, different device pairs can give different outcome statistics at identical settings.",
+      "scope": "Two mechanisms per wing with variable conditional hidden distributions and fixed local responses. This possibility is distinct from causal signalling.",
+      "page": 5,
+      "locator": "PDF p. 5 · §II before and around (2–4), cf. p.4",
+      "span_sha256": "e87c0c996d4bf62852d9e2792db878b4d18106ddad093dce9db041f5cb6398d7",
+      "offset": 1139,
+      "length": 42,
+      "source_sha256": "cc6bf22b155f7ad2ebfef5e1cb68f12576530964585557c2e01a41962eafc0d4"
+    },
+    {
+      "id": "K9",
+      "work": "W30",
+      "text": "Their criterion compares the full joint outcome probabilities for any two complete generator records and selectors yielding the same settings.",
+      "scope": "Includes unused outputs. With response independent of the mechanism given λ and settings, only the response averages must agree.",
+      "page": 3,
+      "locator": "PDF p. 3 · §II Fig. 1 and (3–4), cf. (2) p.2",
+      "span_sha256": "774f789f12e687f958c57d08b2e2cceda933b1ede3a0eebe87b20856cc619629",
+      "offset": 1563,
+      "length": 37,
+      "source_sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    },
+    {
+      "id": "K10",
+      "work": "W30",
+      "text": "For more than one device per wing the authors obtain a positive overhead under their count of hidden-distribution configurations.",
+      "scope": "General case with nontrivial restrictions in (15–18), discretized probabilities and arbitrary nonequilibrium choices. The separate equilibrium argument invokes (11).",
+      "page": 7,
+      "locator": "PDF p. 7 · §III (16–20) and §IV opening, cf. pp.4–6 (9–15)",
+      "span_sha256": "9c67633f58391468fe0158767d60839956b116a7117d56372bba66e9d5743b54",
+      "offset": 2040,
+      "length": 59,
+      "source_sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    },
+    {
+      "id": "K11",
+      "work": "W9",
+      "text": "In the reversible setup the ontological update permutes basis states, with a fixed step iterated for time-independent evolution.",
+      "scope": "Discrete reversible part of the treatment. This specifies evolution, without selecting probabilities over cycles.",
+      "page": 22,
+      "locator": "PDF p. 22 · (2.4–5), cf. (2.3) p.21",
+      "span_sha256": "75909a209486371f6676356c9356548f29d141ae6c729ea4909ee553a4d78153",
+      "offset": 412,
+      "length": 23,
+      "source_sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "K12",
+      "work": "W30",
+      "text": "The proposed subensemble label E matches the selected pair, giving 2 log₂ N bits per run under the uniform sequence prior.",
+      "scope": "Equilibrium argument using (11) and the E construction. E labels a device pair, distinct from a source polarization or a full microstate.",
+      "page": 9,
+      "locator": "PDF p. 9 · §IV Fig.4 and (24), cf. pp.7–8 (11),(21)",
+      "span_sha256": "9229fc002d9bf56faf107d184f5ccad12aa3fefcd17475c642c044807f1dcd2c",
+      "offset": 1454,
+      "length": 33,
+      "source_sha256": "c337d77c8cd08402226ba6874cd71b3fc7f70145eb9390674426d82dd4bd6e3f"
+    }
+  ],
+  "links": [
+    {
+      "from": "K2",
+      "to": "K1",
+      "relation": "supports",
+      "note": "Proposed density for exactly this response and target, with an additional restriction on angular dependence."
+    },
+    {
+      "from": "K3",
+      "to": "K2",
+      "relation": "needs-review",
+      "note": "Does the same density admit the filter description if its marginal transmission rule is required after conditioning on both settings and c?"
+    },
+    {
+      "from": "K4",
+      "to": "K3",
+      "relation": "qualifies",
+      "note": "The alternative field ontology can dispense with the individual photon angle assumed in this particular filter description."
+    },
+    {
+      "from": "K5",
+      "to": "K3",
+      "relation": "needs-review",
+      "note": "Check the binary constraints separately at each angle triple before averaging with the model’s setting-dependent weights. Conditional Malus calibration is an added reading."
+    },
+    {
+      "from": "K6",
+      "to": "K5",
+      "relation": "qualifies",
+      "note": "An explicit model retains pointwise positivity while changing the measure with the settings. The common-measure extension cannot exclude this case."
+    },
+    {
+      "from": "K6",
+      "to": "K3",
+      "relation": "needs-review",
+      "note": "Check what depends on the specified W by comparing the atomic distribution after doubling optical angles and flipping one outcome. Agreement of observed tables alone would not identify the hidden law."
+    },
+    {
+      "from": "K7",
+      "to": "K2",
+      "relation": "extends",
+      "note": "The same conditional is proposed for a different physical origin of the settings."
+    },
+    {
+      "from": "K8",
+      "to": "K7",
+      "relation": "needs-review",
+      "note": "A shared past may permit correlations. Does it enforce invariance across devices under admissible preparation changes? The equilibrium scope differs."
+    },
+    {
+      "from": "K9",
+      "to": "K8",
+      "relation": "extends",
+      "note": "The later criterion retains unused outputs in addition to the selected mechanism pair."
+    },
+    {
+      "from": "K10",
+      "to": "K9",
+      "relation": "supports",
+      "note": "The configuration count quantifies the cost of imposing the equality within the authors’ ensemble class."
+    },
+    {
+      "from": "K11",
+      "to": "K10",
+      "relation": "needs-review",
+      "note": "Do restrictions to stationary measures of a specified permutation change what can vary in the count? Stationarity needs separate physical motivation."
+    },
+    {
+      "from": "K12",
+      "to": "K10",
+      "relation": "qualifies",
+      "note": "Dropping arbitrary nonequilibrium variations leaves a separate objection for models satisfying the extra restriction (11)."
+    }
+  ]
+}

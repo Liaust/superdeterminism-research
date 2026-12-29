@@ -1,0 +1,34 @@
+\section{Two exact feasible models}\label{sec:constructions}
+The witnesses have different roles. A small-diameter model proves that the tighter budget is feasible at finite sensitivity. A second model gives a sufficiently low sensitivity at the looser budget. The first model need not have low sensitivity, and neither needs to minimize it.
+
+\begin{proposition}[Certified witnesses]\label{prop:witnesses}
+There are exact models $\rho^\dagger,H\in\Rpair$ with
+\begin{align}
+ D(\rho^\dagger)&\le
+ \frac{5586445577531817581}{25690112000000000000}
+ <\frac{87}{400}, & L(\rho^\dagger)&<2.612,\label{eq:witness-small}\\
+ D(H)&\le\frac{63944565642991}{200000000000000}
+ <\frac8{25}, & L(H)&\le
+ \frac{272091015598961}{500000000000000}.\label{eq:witness-repair}
+\end{align}
+\end{proposition}
+
+Appendix~\ref{app:witnesses} defines the two models, proves their exact identities and derives the enclosures in this proposition. Finite coefficient arrays and analytic formulas define the models; interval computations certify their bounds. Their inclusion in the repository makes the constructions reproducible; the analytic error bounds explain why a finite computation proves a continuum assertion.
+
+\subsection{The small-diameter model}
+The first construction uses a finite trigonometric potential. Differentiating it in the appropriate diagonal direction produces a correction whose integrals vanish on every outcome sector and on the two hidden-setting marginals. This provides directions in which a known exact pairwise density can be changed without altering the observed law or violating pairwise independence. The chosen potential has rational coefficients, so the model is specified by a finite array together with a fixed analytic formula.
+
+The exact linear constraints alone do not guarantee nonnegativity. That is a separate part of the verification. The potential and its derivatives obey explicit interval bounds on a finite partition; the resulting enclosure proves that the corrected density remains nonnegative everywhere. Diameter is bounded by a finite comparison grid together with a second-order interpolation remainder. The Hessian estimate in this remainder is an analytic bound, not an observed mesh-convergence rate. A separate derivative estimate yields the finite sensitivity bound in~\eqref{eq:witness-small}.
+
+The certified diameter upper bound is approximately $0.21745509$, slightly below the required budget $0.2175$. The sensitivity upper bound $2.612$ is much larger than the main theorem's lower bound. This does not weaken its logical role: finite feasibility rules out an empty or infinite-valued tighter-budget problem. An accurate upper estimate for this first model is unnecessary for the strict comparison.
+
+\subsection{An exact repair of a low-sensitivity source}
+The second construction starts from a nonnegative rational histogram source with controlled dependence and sensitivity. Its pairwise marginals are already exact, while its outcome probabilities approximate the target. Approximation alone would not establish an exact feasible upper. The following two steps first correct the probabilities and then remove the marginal defect introduced by that correction.
+
+First, each response sector is reweighted by the ratio of its desired mass to its source mass. This makes all four probabilities exact. Such reweighting is familiar from measurement-dependent Bell models~\cite{ref2,ref7} and constrained-distribution fitting~\cite{ref31}. It can spoil the hidden-setting marginals, so it is not the whole construction.
+
+Second, a periodic potential is built from the marginal defect. It vanishes on the response thresholds. Subtracting its diagonal derivative restores both pairwise marginals, while its vanishing boundary values preserve every sector integral. The identities are exact. Positivity does not follow from subtraction in general; it is proved for this particular source and correction by a quantitative lower bound. No general theorem that an arbitrary approximate model admits a comparably cheap positive repair is claimed.
+
+The histogram has moving density jumps. They cannot be omitted from the sensitivity estimate: the derivative of a translated discontinuity has a variation contribution concentrated on its boundary. The bound for $H$ includes both the ordinary variation of its weights and all moving-jump contributions. Bounds for the correction include the marginal defect, its periodic primitive and their full BV variation, including jumps. The verified sum is the rational $C_+$ in~\eqref{eq:witness-repair}.
+
+This exact construction is what allows an approximate numerical source to enter Theorem~\ref{thm:main}. The source's uncorrected resource values are not substituted for those of $H$. Likewise, the positivity check, full-probability identities and resource enclosures are separate obligations. Appendix~\ref{app:witnesses} makes their dependence on the stored source and certificates explicit.

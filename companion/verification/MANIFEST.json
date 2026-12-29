@@ -1,0 +1,126 @@
+{
+  "schema": "bell-dependence-sensitivity-verification-v1",
+  "scope": "Selected mathematical inputs, standalone six-stage numerical checkers, comparison values, tests and method explanations; no private research history or external dataset is required.",
+  "files": [
+    {
+      "path": ".python-version",
+      "sha256": "861b3dd8083d28f336ef70f6755bc399538ddad627b1d095820ca34cb953cf14"
+    },
+    {
+      "path": "README.md",
+      "sha256": "327450d9f54663698cfc13e01f1cb3dddb00d65e64242f41d36adac3dd743878"
+    },
+    {
+      "path": "SOURCE-IDENTITIES.json",
+      "sha256": "fb7bf9416f3d3fb335f7b25393a24742fe678b998a39fdd3f9c3a7b30815a7f6"
+    },
+    {
+      "path": "code/check_all_band.py",
+      "sha256": "0f32637bfe3b048b536f65d88baf63a950dff32e4988f1c6d6b67d34974d69fe"
+    },
+    {
+      "path": "code/check_approximate.py",
+      "sha256": "8b289c20a26550426cbf2505fba055538b256d56fdbc58eac6d994e09dd176ba"
+    },
+    {
+      "path": "code/check_dt2.py",
+      "sha256": "5a29c5d004a87e367ab6a9f0d7b4b888853cc60225b0407fd65c007350d65b33"
+    },
+    {
+      "path": "code/check_repair.py",
+      "sha256": "312b2724b19297d817641b278a035f0efd3b5b7ab852bab4c27a2dcfa4744e0e"
+    },
+    {
+      "path": "code/check_second_order.py",
+      "sha256": "c25fcc2d599c485f20ebaf0d3e9d711afcfe9c8d6e0f856318ac870324718121"
+    },
+    {
+      "path": "code/enclosure.py",
+      "sha256": "d4d0920f9eb27c5f95bbacbdf8215a20f6635d34bddfad54cb3085a8277f4c9f"
+    },
+    {
+      "path": "code/isolated_worker.py",
+      "sha256": "db25895bd4dba808b6b6b042811ed9c2c09ebc508447babe192b6ecfadd4af09"
+    },
+    {
+      "path": "code/scalar_g.py",
+      "sha256": "6e76a29cec98319b9f363599d41d35f7d04853890a1a0e1e0b5c45328dcb9d51"
+    },
+    {
+      "path": "code/verify_second.py",
+      "sha256": "ad69f5680b4bc32ab641e6211e86a864a676814a8a815ec68e808288bb9e7134"
+    },
+    {
+      "path": "expected/marginal.json",
+      "sha256": "ff42505066311ecb3f52d5129c0639848ec58edc27eb42b3bf9b8568bb0e58a5"
+    },
+    {
+      "path": "expected/raw-g.json",
+      "sha256": "5cb4626b7c333010f3fd074c3450b54fa76eb508076fd699af9d033e4c8e1c56"
+    },
+    {
+      "path": "expected/second-order.json",
+      "sha256": "68a6df54438d80444cd5514fbcba1e87b33d1972015ddcdd5dd60ae995262fee"
+    },
+    {
+      "path": "expected/witness-second.json",
+      "sha256": "2d1c50092499007ed35cf88d08e374d5f1062e3db1dadf35dd202e3241a875b6"
+    },
+    {
+      "path": "inputs/all-band-dual.json",
+      "sha256": "08724e0c0aa081538b0ab7779168be4c985021d9f372112410b151ba370be6e5"
+    },
+    {
+      "path": "inputs/dt2-dual.json",
+      "sha256": "715c2c7f6ad80f61061e18d33e80d452d44ce3ef07ada836ffb1f7415290536c"
+    },
+    {
+      "path": "inputs/folded-source-binding.json",
+      "sha256": "4f5b413cb0fc0186915fae7ecbec5f533242ec50425b0a26c6b95e9256ba82a9"
+    },
+    {
+      "path": "inputs/source-kernel.json",
+      "sha256": "ead4c0aeacfd08e8718a0e54f58e44406f608049aa320f7a0620208dc7ca4657"
+    },
+    {
+      "path": "inputs/witness-second.json",
+      "sha256": "5595920cb2efcdef5c451a3ce306e9d3244ff74b8d697c28acd83b5a34e53259"
+    },
+    {
+      "path": "methods/approximate-source-lift.md",
+      "sha256": "d4f0bdb664ce7c8d0434dd919a39cd79fd8e701ef95eac66db7ac2aaf557576e"
+    },
+    {
+      "path": "methods/combination.md",
+      "sha256": "a5fc7352e38bd487d33868ce5355efffb1211100c45daf5d322dd7851c5bbe49"
+    },
+    {
+      "path": "methods/marginal-enclosure.md",
+      "sha256": "20bd0264e50456403d43ef0cd86258f4fe9137520aea43d837b19db0e3289efb"
+    },
+    {
+      "path": "methods/raw-G-enclosure.md",
+      "sha256": "c44e20bd2f19afe787e976797988c37807b56bbd96711950cf4b9f1e268c3bf9"
+    },
+    {
+      "path": "methods/small-D-second-order.md",
+      "sha256": "04734e5071d93ab80900202025024f4a794e239efd77848cbc8b19ef9a3932b3"
+    },
+    {
+      "path": "methods/weighted-positivity.md",
+      "sha256": "08d7608aa694929f7f9fc80bb45f3a9c416693cd23c50885f1253ad0c8d39189"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "b1d37fe94cdf5bb5446c69733686063d1a96c6ced6d0f533b602098a584cb6e1"
+    },
+    {
+      "path": "tests/test_lower_adapters.py",
+      "sha256": "69d359106f637467a2a0b76399eeb2cccfc6e2225b3263fb3ef4a64e263632e4"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "636551dbf12d27f0d9fbc9429b87c3b99288bf9c22e571f9ca3995bcdb162615"
+    }
+  ]
+}

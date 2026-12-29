@@ -1,0 +1,317 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 43 · §3.6.1 after (3.23), (3.25–26), Fig. 5 · arXiv:1405.1548v3 PDF pp.38–40 (3.12–16), 42–43 (3.18–26)",
+      "note": "Equal-weight parallel polarization state, transmission coded +1, sign solution K1 and conditional weight K2. The 22.5 degree separation occurs in (3.16). (passage SHA-256 bc2788e3093814f53ec0f9841645cb40961343e292572e59a46d28e98ba5d5bb)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S2",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "PDF p. 78 · §5.7.7 paragraphs 3–4, back-reference to (3.26) · arXiv:1405.1548v3 PDF p.78 §5.7.7 paragraphs 2–5",
+      "note": "Transfer of a filter description to a pair with common c motivates testing conditional calibration. The ensemble given a,b,c is unspecified. (passage SHA-256 c75da6b21d3d61e65a06ffa7afbe9e57b641074dbdc26fc162632c317e479d29)",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S3",
+      "title": "Testing quantum correlations versus single-particle properties within Leggett’s model and beyond",
+      "locator": "PDF p. 4 · Methods A.1 (10–11), right column, cf. pp.1–2 (1–4) · arXiv:0801.2241v2 PDF pp.4–5 Methods A (10–13)",
+      "note": "Binary positivity at each fixed setting pair is enough. The common measure entering (13) would be unjustified here. (passage SHA-256 c459b98cdfea8b80428dfb2227871b9d36f3a014bb31b4092fee90c304e8bff3)",
+      "url": "https://doi.org/10.1038/nphys1020",
+      "sha256": "05c71b37e7d946f000648802e83a94fcbe84a880a4e7b90e81a5ded50b839323"
+    },
+    {
+      "id": "S4",
+      "title": "A simple model for the spin singlet: mathematical equivalence of non-locality, slave will and conspiracy",
+      "locator": "PDF p. 6 · §5 (6–10), continuation p.7 · arXiv:1104.1797v4 PDF pp.6–7 §5 (6–11)",
+      "note": "Malus success with a different, atomic, setting-dependent distribution. Only the probability law is used. (passage SHA-256 fe6ed667b659165a0b93cc8c2eab82f17bf2df65db0842efae2af3b52dffaad8)",
+      "url": "https://doi.org/10.1088/1751-8113/45/26/265302",
+      "sha256": "6062d1e5f35dbc06411391566c8decd5a1d34277d91f4534368617aba0c393f0"
+    },
+    {
+      "id": "S5",
+      "title": "Ontology in quantum mechanics",
+      "locator": "arXiv:2107.14191v1 PDF pp.12–14 (4.1–6), footnote 4 and p.21 [9]",
+      "note": "Same angular weight up to normalization, explicitly model dependent. No universal filtered response specified.",
+      "url": "https://arxiv.org/abs/2107.14191v1",
+      "sha256": "39aba246f19bf49ee212f80f9acea58637ff59909d5e96ab167f5d6c039f9835"
+    },
+    {
+      "id": "S6",
+      "title": "Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "locator": "PDF p. 13 · §5, printed p.12, rotation and vector-potential example · arXiv:2103.04335v3 PDF p.13 end of §5",
+      "note": "The field implementation need not assign a photon a pre-existing polarization. The fixed shared-angle model is narrower. (passage SHA-256 cbd8af0cbf319839e86fc9fe5a73e340371bb8d8c5e7e40855e980fbd935c06c)",
+      "url": "https://arxiv.org/abs/2103.04335v3",
+      "sha256": "e57d5588fe48876c27027ce173f63d360bbc507b50dad7392a15bdd7fec2a924"
+    },
+    {
+      "id": "S7",
+      "title": "Determination of hidden-variable models reproducing the spin singlet",
+      "locator": "arXiv:1105.1286v6 PDF pp.1–3 introduction and hypotheses, p.6 ref. [11]",
+      "note": "The trivial-marginals comparison imposes measurement independence, which fails for the shared angle here.",
+      "url": "https://doi.org/10.1103/physreva.86.042119",
+      "sha256": "2871be371bfcaf0c6cc92138ed59c454d2e6c5b7bfd50293a9c45203938420c3"
+    },
+    {
+      "id": "S8",
+      "title": "Determination of hidden-variable models reproducing the spin singlet",
+      "locator": "arXiv:1105.1286v6 PDF pp.1–3, bibliography p.6 [4], p.7 [11]",
+      "note": "Corrects S7 bibliography page. [11] points to Branciard et al. on p.7, [4] to Di Lorenzo on p.6. Use S8 for this comparison.",
+      "url": "https://doi.org/10.1103/physreva.86.042119",
+      "sha256": "2871be371bfcaf0c6cc92138ed59c454d2e6c5b7bfd50293a9c45203938420c3"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "hypothesis": "Even the coupling minimizing disagreement with the two conditional Malus marginals misses the ideal target at a=0, b=π/8 under (3.25).",
+      "method": "Verification after exploratory algebra. At 16384 midpoints of [0,π] integrate both extreme joint pass probabilities via their disagreement, with integer half-angle bounds and error 3π²/(4N)+10^-12 per integral. Require lower gap >0.108 and enclosure of analytic endpoints, mass 1, all singles 1/2 and target for sign responses. Fail verification on any assertion failure. Check the uniform calibration root separately by 36 rational bisections. No fitted inputs.",
+      "command": "python3 -I check.py",
+      "status": "supported",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "A1",
+        "R01a6f95a1010"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R01a6f95a1010",
+        "inputs": [
+          "S1",
+          "S2",
+          "S3",
+          "A1"
+        ]
+      },
+      "result": "Grid bounds give minimum disagreement minus target in [0.1082238888,0.1091274782] after rounding outwards. Mass, singles, sign disagreement and endpoints pass. Radicals give minimum 0.2551222882… vs 0.1464466094… and gap in [0.1086756788,0.1086756789]. Uniform radius in [0.0559308299,0.0559308301]. Conditional calibration only."
+    },
+    {
+      "id": "T2",
+      "hypothesis": "Arbitrary correlations of two filters with fixed conditional Malus transmission can recover the full ideal table with (3.25) at π/8.",
+      "method": "Analytic check of both Fréchet endpoints, attainment, symmetry and total variation. Optimize mean and uniform changes of the two conditional probabilities. Change the response and the mixing law separately as controls. Two independent mathematical helpers checked the claim including a hostile reading.",
+      "command": "Follow bounds.md from the four nonnegative cells through the folded-angle integral and clipped coupling. Check conventions against S1–S4 and the scope objections in S5, S6 and S8.",
+      "status": "observed",
+      "result": "No coupling reaches the target. With s=|sin(b−a)| and k=|cos(b−a)| the exact interval is [2s/3,1−2k/3]. At π/8 the minimum table TV and minimum summed mean change both equal 2s/3−s². The optimal uniform per-arm change solves 2s/3−2e+8e³/(3s²)=s² on [0,s/2]. Both positive controls reproduce all four cells. Conditioning remains an additional assumption.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S8",
+        "A2",
+        "A3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "status": "provisional",
+      "text": "With (3.25), binary records and both Malus pass probabilities conditional on a,b,c, arbitrary couplings give exactly the fair tables with disagreement in [2|sin(b−a)|/3, 1−2|cos(b−a)|/3]. At a=0,b=π/8 the nearest table has total variation distance 0.10867568 from the ideal table. The obstruction holds on an open range.",
+      "limits": "Added conditional calibration, unspecified on p.78. The original signs succeed, as do Malus responses with a different atomic measure. No general exclusion of CAI. Positivity and endpoint interpolation are known. Priority and scientific significance unresolved.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S8",
+        "T1",
+        "T2",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "id": "C2",
+      "status": "provisional",
+      "text": "At that pair and fixed (3.25), reaching the whole ideal table requires a minimum summed mean absolute change of 0.10867568 in the two conditional pass probabilities. The smallest common essential bound on either arm’s absolute change is 0.05593083. Moving both probabilities toward their midpoint with that cap and using a common threshold attains both optima.",
+      "limits": "Unrestricted changes conditional on both settings and hidden c. No claim about observed calibration error, local dynamical implementation, a coarser ensemble or priority.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "T1",
+        "T2",
+        "A2",
+        "A3"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "files/check.py",
+      "description": "Direct midpoint enclosures in c for the extremal tables, singles and sign control. Rational checks of the analytic bounds and calibration radius.",
+      "sha256": "9b526ccf069f32fb19af93283a2b1f3b328601c05b55d850b6de25e9fc6fc221"
+    },
+    {
+      "id": "R01a6f95a1010",
+      "path": "files/result-R01a6f95a1010.txt",
+      "description": "Standard output of T1",
+      "sha256": "de77b58170235d8478f1d270a457d580391063fa72f148ba27fbb169740a9aee"
+    },
+    {
+      "id": "A2",
+      "path": "files/bounds.md",
+      "description": "Sharp fixed-weight coupling interval, table distance, optimal mean and uniform changes in conditional transmission, and two controls.",
+      "sha256": "d1d4970ec1cb99ecaa48aef846b1df09eb5a12476b7dd03acd182fda23f56afd"
+    },
+    {
+      "id": "A3",
+      "path": "files/comparison.md",
+      "description": "Prior overlap, public search boundaries, version locators, outstanding library entry and independent objections.",
+      "sha256": "530b51a31e7f5412d2c273301586885a1247bf816b6e244be5eb44db7f8f7477"
+    },
+    {
+      "id": "A4",
+      "path": "files/reproduce.md",
+      "description": "Final replay guide for C1 and C2 with error proof, environment, ordered checks and reference enclosures.",
+      "sha256": "0f9dc412a5bde0877ea9c827f53a1b12484099ba093d58e9d91fc43da5f75916"
+    }
+  ],
+  "links": [
+    {
+      "from": "C1",
+      "relation": "replay:guide",
+      "to": "A4",
+      "note": "Exact table argument and direct angular integration."
+    },
+    {
+      "from": "C2",
+      "relation": "replay:guide",
+      "to": "A4",
+      "note": "Clipped coupling and certified root enclosure."
+    },
+    {
+      "from": "T1",
+      "relation": "checks",
+      "to": "T2",
+      "note": "Direct original-angle integration checks the analytical interval at π/8. Numerical root check shares the analytic polynomial."
+    },
+    {
+      "from": "S8",
+      "relation": "corrects",
+      "to": "S7",
+      "note": "Bibliography reference 11 is on PDF p.7."
+    }
+  ],
+  "history": [
+    {
+      "event": "Opened",
+      "detail": "Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?",
+      "time": "2026-12-29T15:25:39+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S1 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S2 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S3 · Testing quantum correlations versus single-particle properties within Leggett’s model and beyond",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S4 · A simple model for the spin singlet: mathematical equivalence of non-locality, slave will and conspiracy",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S5 · Ontology in quantum mechanics",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S6 · Explicit construction of Local Hidden Variables for any quantum theory up to any desired accuracy",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S7 · Determination of hidden-variable models reproducing the spin singlet",
+      "time": "2026-12-29T15:29:38+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S8 · Determination of hidden-variable models reproducing the spin singlet",
+      "time": "2026-12-29T15:30:31+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A1 / files/check.py",
+      "time": "2026-12-29T15:30:41+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T1",
+      "time": "2026-12-29T15:30:41+00:00"
+    },
+    {
+      "event": "Started T1",
+      "detail": "python3 -I check.py",
+      "time": "2026-12-29T15:30:41+00:00"
+    },
+    {
+      "event": "T1 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T15:30:41+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T1 / supported",
+      "time": "2026-12-29T15:31:00+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A2 / files/bounds.md",
+      "time": "2026-12-29T15:32:32+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A3 / files/comparison.md",
+      "time": "2026-12-29T15:32:32+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A4 / files/reproduce.md",
+      "time": "2026-12-29T15:33:07+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T2",
+      "time": "2026-12-29T15:33:07+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C1, C2",
+      "time": "2026-12-29T15:33:07+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links replay:guide, replay:guide, checks, corrects",
+      "time": "2026-12-29T15:33:07+00:00"
+    }
+  ],
+  "omissions": [],
+  "rights": "No reuse license specified.",
+  "id": "ae9d116e7ca24f66af6a81e3f1e73f2f",
+  "question": "Can the CAI three-angle photon law reproduce the Bell table if each filter retains Malus transmission conditional on both settings and the shared angle?"
+}

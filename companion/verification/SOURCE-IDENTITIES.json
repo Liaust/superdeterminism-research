@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "scope": "Selected original mathematical inputs only. These hashes identify bytes; they do not certify correctness or substitute for the analytic arguments.",
+  "inputs": [
+    {
+      "path": "inputs/dt2-dual.json",
+      "sha256": "715c2c7f6ad80f61061e18d33e80d452d44ce3ef07ada836ffb1f7415290536c",
+      "description": "Exact DT2 affine lower-bound multipliers and cut list; 14305 columns."
+    },
+    {
+      "path": "inputs/all-band-dual.json",
+      "sha256": "08724e0c0aa081538b0ab7779168be4c985021d9f372112410b151ba370be6e5",
+      "description": "Exact auxiliary all-band lower-bound certificate; 57409 columns."
+    },
+    {
+      "path": "inputs/source-kernel.json",
+      "sha256": "ead4c0aeacfd08e8718a0e54f58e44406f608049aa320f7a0620208dc7ca4657",
+      "description": "Original integer matrix and denominator for the repaired upper witness."
+    },
+    {
+      "path": "inputs/folded-source-binding.json",
+      "sha256": "4f5b413cb0fc0186915fae7ecbec5f533242ec50425b0a26c6b95e9256ba82a9",
+      "description": "Exact folding/correlator identity binding for the source matrix."
+    },
+    {
+      "path": "inputs/witness-second.json",
+      "sha256": "5595920cb2efcdef5c451a3ce306e9d3244ff74b8d697c28acd83b5a34e53259",
+      "description": "Exact rational perturbation coefficients for the low-dependence feasible witness."
+    }
+  ]
+}

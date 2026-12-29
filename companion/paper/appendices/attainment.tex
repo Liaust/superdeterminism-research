@@ -1,0 +1,150 @@
+\section{Compactness, attainment and convexity}
+\label{app:attainment}
+
+Let $T=\mathbb R/(\pi\mathbb Z)$, $S=T^2$, and give $S$ the sum $d_1$ of
+the two circular distances.  Conditional laws are elements of the complete
+space $X=C(S,L^1(T))$, with metric
+\[
+ d_\infty(\rho,\eta)=\frac12\sup_{s\in S}\|\rho_s-\eta_s\|_1.
+\]
+In this appendix the structural class consists of normalized nonnegative
+density families with covariance, exchange and the specified pairwise
+marginals.  The exact output law is imposed separately.  The essential
+compactness input is covariance: together with bounded setting sensitivity,
+it controls oscillation in the hidden coordinate.  The argument is a
+finite-projection form of the Kolmogorov--Riesz and Arzel\`a--Ascoli
+compactness mechanisms \cite{ref12}.
+
+\begin{proposition}[Compact resource sublevels]
+\label{app:attain-compact}
+For finite $K$ and $d\ge0$, the exact admissible models with $L\le K$ and
+$D\le d$ form a compact subset of $X$.
+\end{proposition}
+
+\begin{proof}
+Write $(\tau_tf)(c)=f(c+t)$.  Covariance implies
+$\tau_t\rho_{ab}=\rho_{a-t,b-t}$ as an $L^1$ identity.  Thus $L\le K$
+gives, for every setting,
+\begin{equation}
+ \|\tau_t\rho_{ab}-\rho_{ab}\|_1
+       \le4K\operatorname{dist}_\pi(t,0).
+ \label{app:attain-translation}
+\end{equation}
+The factor four accounts for the half-$L^1$ convention and for the two
+shifted setting coordinates.
+
+Partition the hidden circle into $N\ge2$ equal cells of width $h=\pi/N$.
+Let $P_hf$ be the function equal to the average of $f$ on each cell.
+For any conditional density $f$ under consideration, Jensen and Tonelli give
+\begin{align}
+ \|f-P_hf\|_1
+ &\le\frac1h\sum_I\int_I\int_I|f(c)-f(x)|\,dx\,dc\notag\\
+ &\le\frac1h\int_{-h}^{h}\|\tau_tf-f\|_1\,dt
+ \le4Kh.
+ \label{app:attain-projection}
+\end{align}
+This averages $L^1$ classes and never samples a chosen representative.
+The cell masses of $P_hf$ belong to a compact finite probability simplex.
+The union of all conditional densities with the stated translation modulus
+is therefore totally bounded in $L^1$.
+
+To pass from individual laws to whole families, choose a finite setting
+net $\{s_j\}$ of radius $\delta$ in $d_1$.  For two families with
+$L\le K$, setting equicontinuity and \eqref{app:attain-projection} give
+\begin{equation}
+ \sup_{s\in S}\|\rho_s-\eta_s\|_1
+ \le4K\delta+8Kh+
+       \max_j\|P_h\rho_{s_j}-P_h\eta_{s_j}\|_1.
+ \label{app:attain-net}
+\end{equation}
+The projected tuples belong to a finite product of compact simplexes.
+Choose $\delta,h$ small and then a finite cover of those tuples.  Selecting
+one actual family from every occupied member of that cover and using
+\eqref{app:attain-net} proves total boundedness in $X$.  This step supplies
+compactness of the range; equicontinuity alone would not suffice for an
+infinite-dimensional $L^1$ range.
+
+It remains to prove closure.  A uniform $L^1$ limit retains nonnegativity
+and normalization at every setting.  Hidden translations are $L^1$
+isometries, so covariance passes to the limit; exchange does so directly.
+For a fixed remaining setting $a$, Bochner integration gives
+\[
+ \left\|\int_T(\rho_{ab}-\eta_{ab})\,db\right\|_1
+       \le\pi\sup_b\|\rho_{ab}-\eta_{ab}\|_1.
+\]
+Hence the pairwise marginal identities are closed, uniformly in the
+remaining setting, and likewise with $a,b$ interchanged.
+
+At each fixed setting, pushing a density forward under the fixed response
+map contracts total variation.  Thus the exact four-outcome target is closed
+under uniform $L^1$ convergence.  Moving response thresholds cause no
+difficulty: the two models are compared at the same fixed setting before
+taking the supremum.  The dependence functional obeys
+\begin{equation}
+ |D(\rho)-D(\eta)|\le2d_\infty(\rho,\eta).
+ \label{app:attain-d-continuity}
+\end{equation}
+For each distinct pair $s,t$, the quotient
+$\TV(\rho_s,\rho_t)/d_1(s,t)$ is continuous on $X$; its supremum $L$ is
+therefore lower semicontinuous.  In particular $L\le K$ is closed.
+The sublevel in the statement is consequently a closed, totally bounded
+subset of the complete space $X$, and hence compact.
+\end{proof}
+
+The limiting objects remain densities, rather than possibly singular hidden
+measures.  There is also no missing joint-measurability condition.  For any
+continuous $L^1$-valued family, take successively finer dyadic hidden-cell
+averages.  Each cell coefficient is continuous in the setting, so every
+approximation is jointly measurable.  Their pointwise limit, set to zero
+where it fails to exist or is infinite, gives a measurable representative.
+Lebesgue differentiation recovers each setting's $L^1$ class almost everywhere
+in the hidden coordinate.  The exceptional null set may depend on the
+setting, as permitted by the density formulation.
+
+\begin{corollary}[Attainment]
+\label{app:attain-minimum}
+If $\Fp(d)<\infty$, an exact admissible model attains that value.
+\end{corollary}
+
+\begin{proof}
+Choose a feasible minimizing sequence with
+$L(\rho_j)\le\Fp(d)+1$.  Proposition~\ref{app:attain-compact} gives a
+uniform-$L^1$ convergent subsequence whose limit remains feasible.
+Lower semicontinuity gives $L(\rho)\le\Fp(d)$, and feasibility gives the
+reverse inequality.  No assertion is made about attainment of an infinite
+infimum or about uniqueness.
+\end{proof}
+
+\begin{proposition}[Convexity of the resource frontier]
+\label{app:attain-convexity}
+The extended-real function $\Fp$ is nonincreasing and convex on
+$[0,\infty)$.  In particular it is finite and continuous between any two
+budgets at which its value is finite, with continuity asserted on the open interval.
+\end{proposition}
+
+\begin{proof}
+Increasing the dependence cap enlarges the feasible set, proving
+monotonicity.  Given two exact admissible families, their pointwise mixture
+$\rho^\theta=\theta\rho^0+(1-\theta)\rho^1$, $0\le\theta\le1$, retains
+normalization, nonnegativity, continuity, covariance, exchange, both pairwise
+marginals, and the exact output law.  Convexity of total variation gives
+\[
+ D(\rho^\theta)\le\theta D(\rho^0)+(1-\theta)D(\rho^1),\qquad
+ L(\rho^\theta)\le\theta L(\rho^0)+(1-\theta)L(\rho^1).
+\]
+For finite $\Fp(d_0),\Fp(d_1)$, mix their minimizers from
+Corollary~\ref{app:attain-minimum}.  This yields
+\[
+ \Fp(\theta d_0+(1-\theta)d_1)
+       \le\theta\Fp(d_0)+(1-\theta)\Fp(d_1).
+\]
+When an endpoint value is infinite, the convexity inequality is automatic
+for $0<\theta<1$, and the endpoint cases are identities.  Continuity on
+the interior of a finite interval is the usual consequence of convexity.
+\end{proof}
+
+These conclusions ensure existence of optimizers at the two finite budgets
+compared in the main theorem.  They neither determine an optimizer nor
+identify the exact frontier.  They use the covariant $L^1$-continuous class
+as defined; imposing pointwise smoothness would be an additional, generally
+nonclosed restriction to which this compactness argument does not apply.

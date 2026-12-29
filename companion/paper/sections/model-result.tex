@@ -1,0 +1,79 @@
+\section{Model and main result}\label{sec:model}
+\subsection{A common hidden representation}
+Let $\Tor=\mathbb R/(\pi\mathbb Z)$, equipped with Lebesgue measure $dc$ and circular distance $\dist_\pi$. Settings $a,b$ and hidden angle $c$ lie in $\Tor$. Fix the responses
+\begin{equation}\label{eq:responses}
+ A(a,c)=\sgn\cos 2(c-a),\qquad
+ B(b,c)=\sgn\cos 2(c-b).
+\end{equation}
+Values at the thresholds do not affect absolutely continuous laws. A conditional model is a continuous map $(a,b)\mapsto\rho_{ab}$ from $\Tor^2$ to $L^1(\Tor)$, with $\rho_{ab}\ge0$ and $\int_\Tor\rho_{ab}(c)\,dc=1$ at every setting. We impose
+\begin{equation}\label{eq:symmetries}
+ \rho_{a+t,b+t}(c+t)=\rho_{ab}(c),\qquad
+ \rho_{ab}(c)=\rho_{ba}(c),
+\end{equation}
+as $L^1$ identities. The target is the full probability law
+\begin{equation}\label{eq:target}
+ P_Q(u,v\mid a,b)=\frac{1+uv\cos 2(a-b)}4,
+ \qquad u,v\in\{-1,1\}.
+\end{equation}
+This is the planar polarization convention; reversing one party's output gives the singlet sign convention. Exactness means that the pushforward of $\rho_{ab}(c)\,dc$ under~\eqref{eq:responses} equals~\eqref{eq:target} for every $(a,b)$, including its zero output means.
+
+Settings have the uniform product prior $da\,db/\pi^2$. Independence of $c$ from either setting separately is then
+\begin{equation}\label{eq:pairwise}
+ \int_\Tor\rho_{ab}(c)\,db=1,
+ \qquad \int_\Tor\rho_{ab}(c)\,da=1,
+\end{equation}
+for each remaining setting and almost every $c$. Denote this model class by $\Rpair$. Normalization in $c$ and~\eqref{eq:pairwise} say that the joint law $\rho_{ab}(c)\,da\,db\,dc/\pi^2$ has all pair marginals uniform. They do not imply independence of $c$ from the \emph{joint} setting pair. If one additionally imposed conditional factorization of $a$ and $b$ given $c$, joint measurement independence would follow; that extra causal restriction is absent~\cite{ref5}.
+
+\subsection{Dependence and sensitivity}
+Throughout the paper,
+\begin{equation}
+ \TV(f,g)=\frac12\int_\Tor |f(c)-g(c)|\,dc.
+\end{equation}
+Define
+\begin{align}
+ D(\rho)&=\sup_{a,b,a',b'}\TV(\rho_{ab},\rho_{a'b'}),\label{eq:D}\\
+ L(\rho)&=\sup_{(a,b)\ne(a',b')}
+ \frac{\TV(\rho_{ab},\rho_{a'b'})}
+ {\dist_\pi(a,a')+\dist_\pi(b,b')}.\label{eq:L}
+\end{align}
+Thus $0\le D\le1$, while $L$ may be infinite. Hall's full-$L^1$ diameter is $M=2D$. Sensitivity is measured per radian, with the \emph{sum} of the two setting distances; changing this metric changes its numerical value.
+
+The exact frontier is
+\begin{equation}\label{eq:frontier}
+ \Fp(d)=\inf\{L(\rho):\rho\in\Rpair,
+ \ P_\rho=P_Q,\ D(\rho)\le d\},
+\end{equation}
+where an empty infimum is $+\infty$. All comparisons below refer to these same densities, responses, prior and metric. A common setting-independent invertible relabeling of the hidden variable preserves $D$ and $L$. Enlarging the hidden state by copies of the settings, or using setting-dependent identifications of the hidden space, changes the problem. In particular, assigning distinct setting pairs mutually singular hidden laws makes angular TV sensitivity infinite even if a reduced hidden coordinate has finite sensitivity.
+
+\begin{theorem}[Finite, attained trade-off; computer-assisted]\label{thm:main}
+Set
+\[
+ d_-=\frac{87}{400},\qquad d_+=\frac8{25},\qquad
+ C_+=\frac{272091015598961}{500000000000000}.
+\]
+Both $\Fp(d_-)$ and $\Fp(d_+)$ are finite and attained, and
+\begin{equation}\label{eq:main}
+ \Fp(d_-)\ge\frac{111250359}{200000000}
+ >C_+\ge\Fp(d_+).
+\end{equation}
+In particular,
+\begin{equation}\label{eq:gap}
+ \Fp(d_-)-\Fp(d_+)
+ \ge\frac{6034881901039}{500000000000000}
+ =0.012069763802078.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The universal lower bound of Proposition~\ref{prop:affine} is
+\begin{equation}\label{eq:affine-main}
+ L+\frac{809343}{500000}D\ge\frac{227079}{250000}.
+\end{equation}
+For $D\le87/400$, it gives $L\ge111250359/200000000$. Proposition~\ref{prop:witnesses} supplies an exact pairwise model $\rho^\dagger$ with $D<87/400$ and finite $L$, and another model $H$ with $D<8/25$ and $L\le C_+$. Hence both infima are finite and the stated bounds hold. Proposition~\ref{prop:compact} gives attainment. Subtracting the exact rational bounds yields~\eqref{eq:gap}.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.9\linewidth]{figures/tradeoff.pdf}
+\caption{Certified information about the optimum. The blue line is the universal lower bound $\Fp(d)\ge0.908316-1.618686d$. The orange horizontal segment is the feasible upper $C_+$ for all $d\ge d_H$, where $d_H=0.319722828214955$ bounds the diameter of $H$. The marked values at $d_-=0.2175$ and $d_+=0.32$ give the strict comparison. The curve $\Fp$ itself is unknown; the two models are not asserted to attain their resource bounds or the optimum.}\label{fig:tradeoff}
+\end{figure}

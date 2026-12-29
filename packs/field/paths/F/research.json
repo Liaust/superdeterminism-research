@@ -1,0 +1,301 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Cellular Automaton Interpretation of Quantum Mechanics",
+      "locator": "Mapped K1, K2, v3 §3.6.1 pp.42–43 (3.19,25) via B:A2",
+      "note": "Mapped sign response and conditional density only. Original PDF and excerpts unavailable in this fork. The tested specification is E:A5–6 and B:A2.",
+      "url": "https://doi.org/10.48550/arxiv.1405.1548",
+      "sha256": "6df7d330378d76f0fd08ff6b6b73bb888e7776ae50e56cb342db839e5424b24e"
+    },
+    {
+      "id": "S2",
+      "title": "E, original covariance test and odds assumptions",
+      "locator": "E:A6 dependence.md, whole note, E:A5 bounds.md Common experiment through pooled profiles, New restriction through Adverse mechanism, B:A2 derivation.md Experiment and scope",
+      "note": "Local primary specification. E:T2–4 distinguish general odds from independent late flips and independent conditional selectors. Files match the supplied baseline."
+    },
+    {
+      "id": "S3",
+      "title": "Supplied AI referee leads, unverified on receipt",
+      "locator": "Project inputs/README.md, inputs/eight.md Column accounting and Covariance, inputs/finer.txt from k = F(11,5) through the end",
+      "note": "Reviewer proposal and second AI transcription for the eight-sector argument, plus the first reviewer's separate angular band and weights. Treated as conjectures, read as data only. See provenance in derivation."
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "hypothesis": "The supplied angular band can meet 0.05 with the E pools and fail when conditioned on sectors. A stronger pool or the E fixed cut could defeat the interpretation.",
+      "method": "Exploratory reconstruction. Exact quadratic field comparisons for sector constants, fine tangent, and window. Solve the O rows by subtraction. Audit all cells, odds, setting pools, stronger selector-specific pools, posterior means and projected costs at two bracketing g values. Compare actual absolute-sine integrals directly within 1e-13. See derivation for universality.",
+      "command": "python3 -I -S verify.py",
+      "status": "observed",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "A1",
+        "R857157d22dcf"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R857157d22dcf",
+        "inputs": [
+          "S1",
+          "S2",
+          "S3",
+          "A1"
+        ]
+      },
+      "result": "Exact endpoint checks pass. The band crosses the E cut. Its fine cost is in (.04902751620,.04902751621), merged cost about .05231673. All 64 setting pools pass, direct integral residual 2.23e-16 or less. Adding selector-specific pools fails 64 of 256 entries. The E cut has excess above .00317504."
+    },
+    {
+      "id": "T2",
+      "hypothesis": "The low cost requires disconnected bins or failure of a selector-specific pool as in the band construction.",
+      "method": "Adverse test after T1. Keep the two K posteriors, halve each sector at its center, change O,J. Enumerate raw bits and cells, check even the 256 (s,I) pools and directed odds within 1e-13. Compare determinant cost to .049027516205 within 5e-12 and require merged cost above .05.",
+      "command": "python3 -I -S halves.py",
+      "status": "contradicted",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "A2",
+        "R669040ae99af"
+      ],
+      "receipt": {
+        "exit": 0,
+        "python": "3.13.15",
+        "output": "R669040ae99af",
+        "inputs": [
+          "S1",
+          "S2",
+          "S3",
+          "A2"
+        ]
+      },
+      "result": "Equal contiguous halves attain .04902751620776 and project to .05231672867575, rounded. All (s,I) pools hold. Largest positive violation or equality error below 6.7e-16. The construction permits shared O zeros."
+    },
+    {
+      "id": "T3",
+      "hypothesis": "Asymmetric records or nonlinear conditioning may invalidate one of the proposed exclusions or give a still cheaper fine posterior.",
+      "method": "Analytic check on the whole allowed class. Retain the winning-cell incidence on sectors. For the refined problem relax posterior means to a square at each loss probability, minimize a bilinear expression on its corners, then verify realizability. Use the fixed E window as a contrary partition.",
+      "command": "Read A3 from Experiment through Why E’s split still fails. Use A4 to check signs, arithmetic, full tables and projected costs.",
+      "status": "observed",
+      "result": "The sector pairing implies a bound strictly above .050869728639550. The pointwise inequality (1) gives a common lower bound .049027516208 rounded. Both refined constructions attain it. E’s different split violates the flexible-record window bound.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "A3",
+        "A1",
+        "A2",
+        "R857157d22dcf",
+        "R669040ae99af"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "status": "provisional",
+      "text": "At k=11/5 under E:A5–6, every eight-sector law has γ > .050869728639550. The same exclusion applies to every refinement if γ is evaluated after merging into sectors.",
+      "limits": "No sharp sector optimum claimed. Requires all record cells, uniform records, E pools and adjacent odds. Uses the supplied AI pairing argument.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "T1",
+        "T3",
+        "A3"
+      ]
+    },
+    {
+      "id": "C2",
+      "status": "provisional",
+      "text": "For γ conditioned on R and the actual finer atom, the supplied band and equal contiguous halves each attain the lower bound (1−β)((1+k)²r²−r) ≈ .049027516208 at k=11/5. Halves even allow the specified pools given s,I. Both witnesses cost about .052316728676 after merging. E’s radial threshold and the continuum remain impossible.",
+      "limits": "Only the specified finite hidden preparations attain the bound here. No continuum lift, empirical covariance evidence, independent challenge or claim of priority. The supplied band witness fails the extra selector-specific pools.",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "T1",
+        "T2",
+        "T3",
+        "A3"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "files/verify.py",
+      "description": "Exact radical checks, endpoint enumeration, direct angular integration and reconditioning control",
+      "sha256": "f2ec800d2632f738a64357f8608bcdec6eb6c025e9145bd9677f70b7ee635ad0"
+    },
+    {
+      "id": "R857157d22dcf",
+      "path": "files/result-R857157d22dcf.txt",
+      "description": "Standard output of T1",
+      "sha256": "755899c3e46963a04eab0c984186cd36027e602d3a4fef97879c695b60749a48"
+    },
+    {
+      "id": "A2",
+      "path": "files/halves.py",
+      "description": "Contiguous midpoint halves and stronger pools at fixed selectors, with raw bit and determinant check",
+      "sha256": "7df5f0ae396e1abe9521fca04f24c5cc16739b08beec2addc50da46a30c24dae"
+    },
+    {
+      "id": "R669040ae99af",
+      "path": "files/result-R669040ae99af.txt",
+      "description": "Standard output of T2",
+      "sha256": "f89a136af9fcf9e85a89aeab6811b36bc6bc917a8b5217f569ffe496046bdac1"
+    },
+    {
+      "id": "A3",
+      "path": "files/derivation.md",
+      "description": "Self-contained sector proof, posterior bound, band and midpoint tables, window obstruction and lead provenance",
+      "sha256": "c9a367677450f423b677ba234cac022754e0c72627552c7a3bd4c7a8fb4d0e1b"
+    },
+    {
+      "id": "A4",
+      "path": "files/replay.md",
+      "description": "Final replay and analytic checking guide for F claims",
+      "sha256": "27adb178a55aa6eaf9ffefc31a7572537b1b29351e22705a5d6ce0b5aac1bd53"
+    }
+  ],
+  "links": [
+    {
+      "from": "C1",
+      "relation": "replay:guide",
+      "to": "A4",
+      "note": "Final sector and projection argument."
+    },
+    {
+      "from": "C2",
+      "relation": "replay:guide",
+      "to": "A4",
+      "note": "Final refined posterior and angular checks."
+    },
+    {
+      "from": "T2",
+      "relation": "checks",
+      "to": "T1",
+      "note": "Change the partition and enforce the additional pools which the original witness fails."
+    },
+    {
+      "from": "T3",
+      "relation": "checks",
+      "to": "T1",
+      "note": "Analytic inequalities and band reconstruction."
+    },
+    {
+      "from": "T3",
+      "relation": "checks",
+      "to": "T2",
+      "note": "Exact row construction and feasibility margins."
+    }
+  ],
+  "history": [
+    {
+      "event": "Opened",
+      "detail": "At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?",
+      "time": "2026-12-29T17:33:56+00:00"
+    },
+    {
+      "event": "Source",
+      "detail": "S1 · The Cellular Automaton Interpretation of Quantum Mechanics",
+      "time": "2026-12-29T17:34:24+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "sources S2, S3",
+      "time": "2026-12-29T17:34:42+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A1 / files/verify.py",
+      "time": "2026-12-29T17:36:30+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T1",
+      "time": "2026-12-29T17:36:30+00:00"
+    },
+    {
+      "event": "Started T1",
+      "detail": "python3 -I -S verify.py",
+      "time": "2026-12-29T17:36:30+00:00"
+    },
+    {
+      "event": "T1 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T17:36:30+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T1 / observed",
+      "time": "2026-12-29T17:36:53+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A2 / files/halves.py",
+      "time": "2026-12-29T17:37:31+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T2",
+      "time": "2026-12-29T17:37:32+00:00"
+    },
+    {
+      "event": "Started T2",
+      "detail": "python3 -I -S halves.py",
+      "time": "2026-12-29T17:37:32+00:00"
+    },
+    {
+      "event": "T2 ran",
+      "detail": "Exit 0. Interpret the output separately from execution status.",
+      "time": "2026-12-29T17:37:32+00:00"
+    },
+    {
+      "event": "conclude",
+      "detail": "T2 / contradicted",
+      "time": "2026-12-29T17:37:39+00:00"
+    },
+    {
+      "event": "omit",
+      "detail": "W9 and other source PDFs are absent. No outside access. Local AI leads are credited and fingerprinted in A3, with no imported scripts executed or copied into the path. No independent reviewer, priority search or novelty clearance.",
+      "time": "2026-12-29T17:37:39+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A3 / files/derivation.md",
+      "time": "2026-12-29T17:39:52+00:00"
+    },
+    {
+      "event": "asset",
+      "detail": "A4 / files/replay.md",
+      "time": "2026-12-29T17:39:52+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "tests T3",
+      "time": "2026-12-29T17:39:52+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "claims C1, C2",
+      "time": "2026-12-29T17:39:52+00:00"
+    },
+    {
+      "event": "add",
+      "detail": "links replay:guide, replay:guide, checks, checks, checks",
+      "time": "2026-12-29T17:39:52+00:00"
+    }
+  ],
+  "omissions": [
+    "W9 and other source PDFs are absent. No outside access. Local AI leads are credited and fingerprinted in A3, with no imported scripts executed or copied into the path. No independent reviewer, priority search or novelty clearance."
+  ],
+  "rights": "No reuse license specified.",
+  "id": "9345c1f185b245f3abc8481ad67c1d52",
+  "question": "At k=11/5 does the E:A6 cost cap 0.05 exclude eight sectors, and what happens under the two proposed angular partitions and reconditioning?"
+}

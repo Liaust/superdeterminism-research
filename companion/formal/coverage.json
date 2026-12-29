@@ -1,0 +1,1578 @@
+{
+  "schema_version": 1,
+  "main_bell_theorem_formalized": false,
+  "modules": [
+    {
+      "module": "PathA.FourState",
+      "source": "PathA/FourState.lean",
+      "declarations": [
+        {
+          "name": "PathA.FourState.hiddenState_card",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.weight_nonneg",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.normalized",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.alice_marginal",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.bob_marginal",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.alice_mean",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.bob_mean",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.correlation",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.weight_affine",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.weight_abs_sub",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.totalVariation_eq",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.parameter_dependent",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.FourState.valid_model",
+          "kind": "theorem"
+        }
+      ],
+      "scope": "Finite four-state sanity model: normalization, marginals, correlator and total variation.",
+      "not_formalized": "Not the fixed-angle model, not novel physics, and not the main trade-off theorem.",
+      "theorems": [
+        "PathA.FourState.hiddenState_card",
+        "PathA.FourState.weight_nonneg",
+        "PathA.FourState.normalized",
+        "PathA.FourState.alice_marginal",
+        "PathA.FourState.bob_marginal",
+        "PathA.FourState.alice_mean",
+        "PathA.FourState.bob_mean",
+        "PathA.FourState.correlation",
+        "PathA.FourState.weight_affine",
+        "PathA.FourState.weight_abs_sub",
+        "PathA.FourState.totalVariation_eq",
+        "PathA.FourState.parameter_dependent",
+        "PathA.FourState.valid_model"
+      ]
+    },
+    {
+      "module": "PathA.GridRepair",
+      "source": "PathA/GridRepair.lean",
+      "declarations": [
+        {
+          "name": "PathA.GridRepair.sum_translate",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.sum_sub_right",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.sum_sub_left",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.sum_col",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.sum_diag",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.numerator_row",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.numerator_col",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.numerator_diag",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.repaired_line_sums",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.GridRepair.feasible_numerator",
+          "kind": "theorem"
+        }
+      ],
+      "scope": "Finite abelian-group numerator identities, restored row/column/diagonal sums and feasible-input fixed-point identity.",
+      "not_formalized": "No positivity or concrete source-matrix check; no continuum lift or resource bounds.",
+      "theorems": [
+        "PathA.GridRepair.sum_translate",
+        "PathA.GridRepair.sum_sub_right",
+        "PathA.GridRepair.sum_sub_left",
+        "PathA.GridRepair.sum_col",
+        "PathA.GridRepair.sum_diag",
+        "PathA.GridRepair.numerator_row",
+        "PathA.GridRepair.numerator_col",
+        "PathA.GridRepair.numerator_diag",
+        "PathA.GridRepair.repaired_line_sums",
+        "PathA.GridRepair.feasible_numerator"
+      ]
+    },
+    {
+      "module": "PathA.NullPerturbation",
+      "source": "PathA/NullPerturbation.lean",
+      "declarations": [
+        {
+          "name": "PathA.NullPerturbation.derivative",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.NullPerturbation.boundary_left",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.NullPerturbation.boundary_right",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.NullPerturbation.coefficient_constraint",
+          "kind": "theorem"
+        }
+      ],
+      "scope": "Derivative, threshold endpoint cancellations and scalar coefficient constraint.",
+      "not_formalized": "No periodic integration by parts, full target/marginal identity, positivity or continuum resource bound.",
+      "theorems": [
+        "PathA.NullPerturbation.derivative",
+        "PathA.NullPerturbation.boundary_left",
+        "PathA.NullPerturbation.boundary_right",
+        "PathA.NullPerturbation.coefficient_constraint"
+      ]
+    },
+    {
+      "module": "PathA.MonotonePerturbation",
+      "source": "PathA/MonotonePerturbation.lean",
+      "declarations": [
+        {
+          "name": "PathA.MonotonePerturbation.factorization",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.MonotonePerturbation.bracket_lower",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.MonotonePerturbation.derivative_factor_nonnegative",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.MonotonePerturbation.seam_nonnegative",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.MonotonePerturbation.exact_sensitivity_constant",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.MonotonePerturbation.certified_separation_constant",
+          "kind": "theorem"
+        }
+      ],
+      "scope": "Polynomial factorization, scalar nonnegativity and exact rational sensitivity/separation constants.",
+      "not_formalized": "No trigonometric substitution, integration, setting metric correspondence or full wider-class model.",
+      "theorems": [
+        "PathA.MonotonePerturbation.factorization",
+        "PathA.MonotonePerturbation.bracket_lower",
+        "PathA.MonotonePerturbation.derivative_factor_nonnegative",
+        "PathA.MonotonePerturbation.seam_nonnegative",
+        "PathA.MonotonePerturbation.exact_sensitivity_constant",
+        "PathA.MonotonePerturbation.certified_separation_constant"
+      ]
+    },
+    {
+      "module": "PathA.ThresholdCalculus",
+      "source": "PathA/ThresholdCalculus.lean",
+      "declarations": [
+        {
+          "name": "PathA.ThresholdCalculus.radial_difference",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.displacement_integral",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.integrated_radial_difference",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.paired_half",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.mass_difference",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.mass_curvature_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.error_transfer",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.error_lower_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.symmetric_derivative",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.symmetric_derivative_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.symmetric_difference_of_lipschitz_derivative",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.displacement_norm",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.paired_euclidean",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.euclidean_mass_curvature",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.target_difference",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.inverse_square_lower_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "PathA.ThresholdCalculus.euclidean_inverse_square",
+          "kind": "theorem"
+        }
+      ],
+      "scope": "One-dimensional paired-integral and Euclidean curvature estimates from explicit regularity and mass-error hypotheses.",
+      "not_formalized": "No Bell-event correspondence, Hessian-to-premise implication, general non-differentiability obstruction or smoothing upper bound.",
+      "theorems": [
+        "PathA.ThresholdCalculus.radial_difference",
+        "PathA.ThresholdCalculus.displacement_integral",
+        "PathA.ThresholdCalculus.integrated_radial_difference",
+        "PathA.ThresholdCalculus.paired_half",
+        "PathA.ThresholdCalculus.mass_difference",
+        "PathA.ThresholdCalculus.mass_curvature_bound",
+        "PathA.ThresholdCalculus.error_transfer",
+        "PathA.ThresholdCalculus.error_lower_bound",
+        "PathA.ThresholdCalculus.symmetric_derivative",
+        "PathA.ThresholdCalculus.symmetric_derivative_bound",
+        "PathA.ThresholdCalculus.symmetric_difference_of_lipschitz_derivative",
+        "PathA.ThresholdCalculus.displacement_norm",
+        "PathA.ThresholdCalculus.paired_euclidean",
+        "PathA.ThresholdCalculus.euclidean_mass_curvature",
+        "PathA.ThresholdCalculus.target_difference",
+        "PathA.ThresholdCalculus.inverse_square_lower_bound",
+        "PathA.ThresholdCalculus.euclidean_inverse_square"
+      ]
+    },
+    {
+      "module": "Pilot.DensityTV",
+      "source": "Pilot/DensityTV.lean",
+      "declarations": [
+        {
+          "name": "Pilot.DensityTV.tv",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.DensityTV.tv_nonneg",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.bounded_mul_integrable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.expectation_sub_le_two_tv",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.event_sub_le_tv",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.cellMass",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.DensityTV.sum_cellMass",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.cellMass_sub",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.abs_cellMass_sub_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.finite_projection_tv_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.cellMass_nonneg",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.DensityTV.finite_probability",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.DensityTV.tv_nonneg",
+        "Pilot.DensityTV.bounded_mul_integrable",
+        "Pilot.DensityTV.expectation_sub_le_two_tv",
+        "Pilot.DensityTV.event_sub_le_tv",
+        "Pilot.DensityTV.sum_cellMass",
+        "Pilot.DensityTV.cellMass_sub",
+        "Pilot.DensityTV.abs_cellMass_sub_le",
+        "Pilot.DensityTV.finite_projection_tv_le",
+        "Pilot.DensityTV.cellMass_nonneg",
+        "Pilot.DensityTV.finite_probability"
+      ]
+    },
+    {
+      "module": "Pilot.FiniteBell",
+      "source": "Pilot/FiniteBell.lean",
+      "declarations": [
+        {
+          "name": "Pilot.FiniteBell.signLike",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.FiniteBell.chsh_abs_le_two",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.abs_sum_add_abs_difference_le_two",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.chsh_abs_le_two_of_abs_le_one",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.chsh_transfer_upper",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.chsh_transfer_upper_variable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.diameter_lower_of_quantum_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.sqrt_two_ge_seven_fifths",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.diameter_lower_rational",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.planar_chsh_target",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.sensitivity_lower_of_quantum_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteBell.circle_distance_le_real",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.FiniteBell.chsh_abs_le_two",
+        "Pilot.FiniteBell.abs_sum_add_abs_difference_le_two",
+        "Pilot.FiniteBell.chsh_abs_le_two_of_abs_le_one",
+        "Pilot.FiniteBell.chsh_transfer_upper",
+        "Pilot.FiniteBell.chsh_transfer_upper_variable",
+        "Pilot.FiniteBell.diameter_lower_of_quantum_bound",
+        "Pilot.FiniteBell.sqrt_two_ge_seven_fifths",
+        "Pilot.FiniteBell.diameter_lower_rational",
+        "Pilot.FiniteBell.planar_chsh_target",
+        "Pilot.FiniteBell.sensitivity_lower_of_quantum_bound",
+        "Pilot.FiniteBell.circle_distance_le_real"
+      ]
+    },
+    {
+      "module": "Pilot.FiniteExpectation",
+      "source": "Pilot/FiniteExpectation.lean",
+      "declarations": [
+        {
+          "name": "Pilot.FiniteExpectation.weighted_projection_integrable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteExpectation.weighted_projection",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteExpectation.boolSign",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.FiniteExpectation.four_outcome_correlation",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.FiniteExpectation.correlator_from_four_outcome_law",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.FiniteExpectation.weighted_projection_integrable",
+        "Pilot.FiniteExpectation.weighted_projection",
+        "Pilot.FiniteExpectation.four_outcome_correlation",
+        "Pilot.FiniteExpectation.correlator_from_four_outcome_law"
+      ]
+    },
+    {
+      "module": "Pilot.ContinuousBell",
+      "source": "Pilot/ContinuousBell.lean",
+      "declarations": [
+        {
+          "name": "Pilot.ContinuousBell.Model",
+          "kind": "structure"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.observable",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.against",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.correlation",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.observable_measurable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.observable_bounded",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.against_integrable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.baseline_chsh",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.correlation_transfer",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.chsh_density_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.ExactCosine",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.DiameterAtMost",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.cosine_diameter_lower",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.SensitivityAtMost",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.real_sensitivity_budget",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.ContinuousBell.Model.cosine_sensitivity_lower",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.ContinuousBell.Model.observable_measurable",
+        "Pilot.ContinuousBell.Model.observable_bounded",
+        "Pilot.ContinuousBell.Model.against_integrable",
+        "Pilot.ContinuousBell.Model.baseline_chsh",
+        "Pilot.ContinuousBell.Model.correlation_transfer",
+        "Pilot.ContinuousBell.Model.chsh_density_bound",
+        "Pilot.ContinuousBell.Model.cosine_diameter_lower",
+        "Pilot.ContinuousBell.Model.real_sensitivity_budget",
+        "Pilot.ContinuousBell.Model.cosine_sensitivity_lower"
+      ]
+    },
+    {
+      "module": "Pilot.PlanarThreshold",
+      "source": "Pilot/PlanarThreshold.lean",
+      "declarations": [
+        {
+          "name": "Pilot.PlanarThreshold.hiddenMeasure",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.response",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.measurable_response",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.response_aestronglyMeasurable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.abs_response",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.response_bounded",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.response_sign",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.response_setting_periodic",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.response_hidden_periodic",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.planarModel",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.PlanarThreshold.planarModel_correlation",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.PlanarThreshold.measurable_response",
+        "Pilot.PlanarThreshold.response_aestronglyMeasurable",
+        "Pilot.PlanarThreshold.abs_response",
+        "Pilot.PlanarThreshold.response_bounded",
+        "Pilot.PlanarThreshold.response_sign",
+        "Pilot.PlanarThreshold.response_setting_periodic",
+        "Pilot.PlanarThreshold.response_hidden_periodic",
+        "Pilot.PlanarThreshold.planarModel_correlation"
+      ]
+    },
+    {
+      "module": "Pilot.PlanarOutcomes",
+      "source": "Pilot/PlanarOutcomes.lean",
+      "declarations": [
+        {
+          "name": "Pilot.PlanarOutcomes.outcome",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.outcomePair",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.measurable_outcome",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.measurable_outcomePair",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.outcomePair_fibers",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.response_eq_boolSign",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.ExactOutcomeLaw",
+          "kind": "def"
+        },
+        {
+          "name": "Pilot.PlanarOutcomes.planarModel_exactCosine",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.PlanarOutcomes.measurable_outcome",
+        "Pilot.PlanarOutcomes.measurable_outcomePair",
+        "Pilot.PlanarOutcomes.outcomePair_fibers",
+        "Pilot.PlanarOutcomes.response_eq_boolSign",
+        "Pilot.PlanarOutcomes.planarModel_exactCosine"
+      ]
+    },
+    {
+      "module": "Pilot.PlanarPilot",
+      "source": "Pilot/PlanarPilot.lean",
+      "declarations": [
+        {
+          "name": "Pilot.PlanarPilot.diameter_lower",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarPilot.diameter_lower_rational",
+          "kind": "theorem"
+        },
+        {
+          "name": "Pilot.PlanarPilot.sensitivity_lower",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Pilot.PlanarPilot.diameter_lower",
+        "Pilot.PlanarPilot.diameter_lower_rational",
+        "Pilot.PlanarPilot.sensitivity_lower"
+      ]
+    },
+    {
+      "module": "Hour.FiniteDuality",
+      "source": "Hour/FiniteDuality.lean",
+      "declarations": [
+        {
+          "name": "Hour.FiniteDuality.finiteTV",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.FiniteDuality.finiteTV_nonneg",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.subset_difference_le_finiteTV",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.stochastic_projection_contracts",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.weighted_rows",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.weak_duality",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.affine_rounding",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.dt2_at_tight_cap",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.recorded_gap",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.scaled_weak_duality",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.FiniteDuality.physical_affine_conversion",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.FiniteDuality.finiteTV_nonneg",
+        "Hour.FiniteDuality.subset_difference_le_finiteTV",
+        "Hour.FiniteDuality.stochastic_projection_contracts",
+        "Hour.FiniteDuality.weighted_rows",
+        "Hour.FiniteDuality.weak_duality",
+        "Hour.FiniteDuality.affine_rounding",
+        "Hour.FiniteDuality.dt2_at_tight_cap",
+        "Hour.FiniteDuality.recorded_gap",
+        "Hour.FiniteDuality.scaled_weak_duality",
+        "Hour.FiniteDuality.physical_affine_conversion"
+      ]
+    },
+    {
+      "module": "Hour.SparseColumns",
+      "source": "Hour/SparseColumns.lean",
+      "declarations": [
+        {
+          "name": "Hour.SparseColumns.Column",
+          "kind": "abbrev"
+        },
+        {
+          "name": "Hour.SparseColumns.columnSum",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.SparseColumns.checkColumn",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.SparseColumns.checkColumn_sound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SparseColumns.validIndices",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.SparseColumns.validIndices_sound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SparseColumns.checkChunk",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.SparseColumns.checkChunk_sound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SparseColumns.coefficient",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.SparseColumns.columnSum_eq_matrix",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SparseColumns.sparse_real_weak_duality",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SparseColumns.sparse_mixed_weak_duality",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.SparseColumns.checkColumn_sound",
+        "Hour.SparseColumns.validIndices_sound",
+        "Hour.SparseColumns.checkChunk_sound",
+        "Hour.SparseColumns.columnSum_eq_matrix",
+        "Hour.SparseColumns.sparse_real_weak_duality",
+        "Hour.SparseColumns.sparse_mixed_weak_duality"
+      ]
+    },
+    {
+      "module": "Hour.ChunkedColumns",
+      "source": "Hour/ChunkedColumns.lean",
+      "declarations": [
+        {
+          "name": "Hour.ChunkedColumns.Column",
+          "kind": "abbrev"
+        },
+        {
+          "name": "Hour.ChunkedColumns.columnSum",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ChunkedColumns.checkColumn",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ChunkedColumns.checkColumn_sound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ChunkedColumns.validIndices",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ChunkedColumns.validIndices_sound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ChunkedColumns.checkChunk",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ChunkedColumns.checkChunk_sound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ChunkedColumns.coefficient",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ChunkedColumns.columnSum_eq_matrix",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ChunkedColumns.sparse_real_weak_duality",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ChunkedColumns.sparse_mixed_weak_duality",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.ChunkedColumns.checkColumn_sound",
+        "Hour.ChunkedColumns.validIndices_sound",
+        "Hour.ChunkedColumns.checkChunk_sound",
+        "Hour.ChunkedColumns.columnSum_eq_matrix",
+        "Hour.ChunkedColumns.sparse_real_weak_duality",
+        "Hour.ChunkedColumns.sparse_mixed_weak_duality"
+      ]
+    },
+    {
+      "module": "Hour.SampledProjection",
+      "source": "Hour/SampledProjection.lean",
+      "declarations": [
+        {
+          "name": "Hour.SampledProjection.joint_integrable_of_normalized",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.joint_integrable_restrict_hidden",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.average_cellMass",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.cellMass_integrable_settings",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.average_cellMass_of_marginal",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.binLaw",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.SampledProjection.binLaw_probability",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.binLaw_lipschitz",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.SampledProjection.binLaw_coordinate_lipschitz",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.SampledProjection.joint_integrable_of_normalized",
+        "Hour.SampledProjection.joint_integrable_restrict_hidden",
+        "Hour.SampledProjection.average_cellMass",
+        "Hour.SampledProjection.cellMass_integrable_settings",
+        "Hour.SampledProjection.average_cellMass_of_marginal",
+        "Hour.SampledProjection.binLaw_probability",
+        "Hour.SampledProjection.binLaw_lipschitz",
+        "Hour.SampledProjection.binLaw_coordinate_lipschitz"
+      ]
+    },
+    {
+      "module": "Hour.UniformBins",
+      "source": "Hour/UniformBins.lean",
+      "declarations": [
+        {
+          "name": "Hour.UniformBins.cell",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.UniformBins.cell_order",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.cell_subset",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.binMass",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.UniformBins.binMass_eq_cell",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.integrable_cell",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.sum_binMass",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.binMass_tv_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.cell_restrict_eq",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.binMass_nonneg",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.binMass_congr_ae",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.average_binMass",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.UniformBins.average_binMass_of_marginal",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.UniformBins.cell_order",
+        "Hour.UniformBins.cell_subset",
+        "Hour.UniformBins.binMass_eq_cell",
+        "Hour.UniformBins.integrable_cell",
+        "Hour.UniformBins.sum_binMass",
+        "Hour.UniformBins.binMass_tv_le",
+        "Hour.UniformBins.cell_restrict_eq",
+        "Hour.UniformBins.binMass_nonneg",
+        "Hour.UniformBins.binMass_congr_ae",
+        "Hour.UniformBins.average_binMass",
+        "Hour.UniformBins.average_binMass_of_marginal"
+      ]
+    },
+    {
+      "module": "Hour.MarginalQuadrature",
+      "source": "Hour/MarginalQuadrature.lean",
+      "declarations": [
+        {
+          "name": "Hour.MarginalQuadrature.integral_midpoint_distance",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.sum_abs_integral_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.midpoint_cell_tv_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.coordinate_continuous_of_tv_lipschitz",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.integral_full_period",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.finite_sum_tv_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.midpoint_cells_tv_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.sum_midpoint_cells_integral",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.midpoint_grid_tv_bound_unnormalized",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.midpoint_grid_tv_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.periodic_grid_tv_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.MarginalQuadrature.periodic_grid_row_sum_allowance",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.MarginalQuadrature.integral_midpoint_distance",
+        "Hour.MarginalQuadrature.sum_abs_integral_le",
+        "Hour.MarginalQuadrature.midpoint_cell_tv_bound",
+        "Hour.MarginalQuadrature.coordinate_continuous_of_tv_lipschitz",
+        "Hour.MarginalQuadrature.integral_full_period",
+        "Hour.MarginalQuadrature.finite_sum_tv_le",
+        "Hour.MarginalQuadrature.midpoint_cells_tv_bound",
+        "Hour.MarginalQuadrature.sum_midpoint_cells_integral",
+        "Hour.MarginalQuadrature.midpoint_grid_tv_bound_unnormalized",
+        "Hour.MarginalQuadrature.midpoint_grid_tv_bound",
+        "Hour.MarginalQuadrature.periodic_grid_tv_bound",
+        "Hour.MarginalQuadrature.periodic_grid_row_sum_allowance"
+      ]
+    },
+    {
+      "module": "Hour.ActualMarginal",
+      "source": "Hour/ActualMarginal.lean",
+      "declarations": [
+        {
+          "name": "Hour.ActualMarginal.periodMeasure",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ActualMarginal.law",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.ActualMarginal.law_lipschitz",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ActualMarginal.law_periodic",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ActualMarginal.law_marginal",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.ActualMarginal.row_sum_allowance",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.ActualMarginal.law_lipschitz",
+        "Hour.ActualMarginal.law_periodic",
+        "Hour.ActualMarginal.law_marginal",
+        "Hour.ActualMarginal.row_sum_allowance"
+      ]
+    },
+    {
+      "module": "Hour.DensityMixture",
+      "source": "Hour/DensityMixture.lean",
+      "declarations": [
+        {
+          "name": "Hour.DensityMixture.mixture",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.DensityMixture.integrable_mixture",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.integral_mixture",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.nonnegative_mixture",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.normalized_mixture",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.event_mixture",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.event_mixture_of_common_law",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.tv_mixture_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.DensityMixture.tv_mixture_budget",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.DensityMixture.integrable_mixture",
+        "Hour.DensityMixture.integral_mixture",
+        "Hour.DensityMixture.nonnegative_mixture",
+        "Hour.DensityMixture.normalized_mixture",
+        "Hour.DensityMixture.event_mixture",
+        "Hour.DensityMixture.event_mixture_of_common_law",
+        "Hour.DensityMixture.tv_mixture_le",
+        "Hour.DensityMixture.tv_mixture_budget"
+      ]
+    },
+    {
+      "module": "Hour.HalfSettingAverage",
+      "source": "Hour/HalfSettingAverage.lean",
+      "declarations": [
+        {
+          "name": "Hour.HalfSettingAverage.shift",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.quarter_weights_sum",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_eq_four",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_integrable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_nonnegative",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_normalized",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_half_periodic_alice",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_half_periodic_bob",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_diameter",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.circle_distance_shift",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_sensitivity",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingAverage.average_exchange",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.HalfSettingAverage.quarter_weights_sum",
+        "Hour.HalfSettingAverage.average_eq_four",
+        "Hour.HalfSettingAverage.average_integrable",
+        "Hour.HalfSettingAverage.average_nonnegative",
+        "Hour.HalfSettingAverage.average_normalized",
+        "Hour.HalfSettingAverage.average_half_periodic_alice",
+        "Hour.HalfSettingAverage.average_half_periodic_bob",
+        "Hour.HalfSettingAverage.average_diameter",
+        "Hour.HalfSettingAverage.circle_distance_shift",
+        "Hour.HalfSettingAverage.average_sensitivity",
+        "Hour.HalfSettingAverage.average_exchange"
+      ]
+    },
+    {
+      "module": "Hour.HalfSettingOutcomes",
+      "source": "Hour/HalfSettingOutcomes.lean",
+      "declarations": [
+        {
+          "name": "Hour.HalfSettingOutcomes.cosine_nonzero_ae",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingOutcomes.outcome_half_shift",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingOutcomes.flip",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.HalfSettingOutcomes.outcome_event_half_shifts",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingOutcomes.target_half_shifts",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingOutcomes.shifted_density_full_law",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.HalfSettingOutcomes.average_full_outcome_law",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.HalfSettingOutcomes.cosine_nonzero_ae",
+        "Hour.HalfSettingOutcomes.outcome_half_shift",
+        "Hour.HalfSettingOutcomes.outcome_event_half_shifts",
+        "Hour.HalfSettingOutcomes.target_half_shifts",
+        "Hour.HalfSettingOutcomes.shifted_density_full_law",
+        "Hour.HalfSettingOutcomes.average_full_outcome_law"
+      ]
+    },
+    {
+      "module": "Hour.TriangleProjection",
+      "source": "Hour/TriangleProjection.lean",
+      "declarations": [
+        {
+          "name": "Hour.TriangleProjection.subset_mass_eq_event",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.subset_diameter_row",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.plane",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.rectangle",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.upperCell",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.lowerCell",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.upperCell_measurable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.lowerCell_measurable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.offset_diagonal_ae_ne",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.lowerCell_ae_swap_upper",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangle_split",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.lower_integral_eq_transpose",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.upper_add_transpose_eq_rectangle",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.grid_cover",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.grid_disjoint",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.row_cover",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.row_integral_eq_sum",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangleMass",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangle_row_normalization",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.horizontalShift",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.horizontalShift_preserves",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.horizontalShift_embedding",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.upperCell_preimage_horizontal",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.upper_integral_horizontal",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangleMass_horizontal_difference",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangleMass_horizontal_abs_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.lowerCell_preimage_horizontal",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.lower_integral_horizontal",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangleMass_transpose_abs_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.stripCell",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.stripCell_measurable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_measurable",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.stripCell_eq_triangles",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_triangles_disjoint",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.stripCell_integral",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_cover",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_integral_eq_sum",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.stripCell_mass_variation_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_mass_variation_le",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.shear",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.shear_preserves",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.shear_preimage_strip",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.shear_integrable_iff",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_integral_shear",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.strip_increment_bound",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangle_sensitivity_row",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.verticalShift",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.verticalShift_preserves",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.verticalShift_embedding",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.upperCell_preimage_vertical",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.upper_integral_vertical",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangleMass_periodic_left",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.triangleMass_periodic_right",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.cyclicMass",
+          "kind": "def"
+        },
+        {
+          "name": "Hour.TriangleProjection.cyclicMass_eq",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.cyclicMass_nonneg",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.cyclic_marginal_row",
+          "kind": "theorem"
+        },
+        {
+          "name": "Hour.TriangleProjection.cyclic_sensitivity_row",
+          "kind": "theorem"
+        }
+      ],
+      "theorems": [
+        "Hour.TriangleProjection.subset_mass_eq_event",
+        "Hour.TriangleProjection.subset_diameter_row",
+        "Hour.TriangleProjection.upperCell_measurable",
+        "Hour.TriangleProjection.lowerCell_measurable",
+        "Hour.TriangleProjection.offset_diagonal_ae_ne",
+        "Hour.TriangleProjection.lowerCell_ae_swap_upper",
+        "Hour.TriangleProjection.triangle_split",
+        "Hour.TriangleProjection.lower_integral_eq_transpose",
+        "Hour.TriangleProjection.upper_add_transpose_eq_rectangle",
+        "Hour.TriangleProjection.grid_cover",
+        "Hour.TriangleProjection.grid_disjoint",
+        "Hour.TriangleProjection.row_cover",
+        "Hour.TriangleProjection.row_integral_eq_sum",
+        "Hour.TriangleProjection.triangle_row_normalization",
+        "Hour.TriangleProjection.horizontalShift_preserves",
+        "Hour.TriangleProjection.horizontalShift_embedding",
+        "Hour.TriangleProjection.upperCell_preimage_horizontal",
+        "Hour.TriangleProjection.upper_integral_horizontal",
+        "Hour.TriangleProjection.triangleMass_horizontal_difference",
+        "Hour.TriangleProjection.triangleMass_horizontal_abs_le",
+        "Hour.TriangleProjection.lowerCell_preimage_horizontal",
+        "Hour.TriangleProjection.lower_integral_horizontal",
+        "Hour.TriangleProjection.triangleMass_transpose_abs_le",
+        "Hour.TriangleProjection.stripCell_measurable",
+        "Hour.TriangleProjection.strip_measurable",
+        "Hour.TriangleProjection.stripCell_eq_triangles",
+        "Hour.TriangleProjection.strip_triangles_disjoint",
+        "Hour.TriangleProjection.stripCell_integral",
+        "Hour.TriangleProjection.strip_cover",
+        "Hour.TriangleProjection.strip_integral_eq_sum",
+        "Hour.TriangleProjection.stripCell_mass_variation_le",
+        "Hour.TriangleProjection.strip_mass_variation_le",
+        "Hour.TriangleProjection.shear_preserves",
+        "Hour.TriangleProjection.shear_preimage_strip",
+        "Hour.TriangleProjection.shear_integrable_iff",
+        "Hour.TriangleProjection.strip_integral_shear",
+        "Hour.TriangleProjection.strip_increment_bound",
+        "Hour.TriangleProjection.triangle_sensitivity_row",
+        "Hour.TriangleProjection.verticalShift_preserves",
+        "Hour.TriangleProjection.verticalShift_embedding",
+        "Hour.TriangleProjection.upperCell_preimage_vertical",
+        "Hour.TriangleProjection.upper_integral_vertical",
+        "Hour.TriangleProjection.triangleMass_periodic_left",
+        "Hour.TriangleProjection.triangleMass_periodic_right",
+        "Hour.TriangleProjection.cyclicMass_eq",
+        "Hour.TriangleProjection.cyclicMass_nonneg",
+        "Hour.TriangleProjection.cyclic_marginal_row",
+        "Hour.TriangleProjection.cyclic_sensitivity_row"
+      ]
+    }
+  ],
+  "theorem_count": 230,
+  "audited_declaration_count": 280,
+  "actual_DT2_columns_kernel_verified": 0,
+  "proof_source_sha256": {
+    "PathA/FourState.lean": "b2907824606d054bb23105aa6800c44abfa98bfa717ce0653dd91088e846b672",
+    "PathA/GridRepair.lean": "8c4d248a916cc52721d00646503c54b6cf56b69174aa7d4e948e1fdd7fa1cb4f",
+    "PathA/NullPerturbation.lean": "d0788dc6dc342f44dc0ccde503aafa6330af57c12fad752adbe9f0cb5c55e265",
+    "PathA/MonotonePerturbation.lean": "60e4d666302e7b3733d789b9183b4bf4a4bc061309fd4bddcdc613e93c960553",
+    "PathA/ThresholdCalculus.lean": "7ab4868927527766f11b229c82be40c9d8a5946fd5deb6af2c5e5cd2ccc9f2a1",
+    "Pilot/DensityTV.lean": "1f6f48eb0c0407912cdbca6128a4510ade71ffb287786dc14aa4519d672cf7a6",
+    "Pilot/FiniteBell.lean": "4dd085b0a111d625d8f73e74373ddf92bf121248d3c2c414ab58cb3ffbc3c5a2",
+    "Pilot/FiniteExpectation.lean": "1d3d80fb9bf40bd30b05bfde1297700744ca3b9429c80304ad06e54bde01027d",
+    "Pilot/ContinuousBell.lean": "617311009bf0132ce07280e1d7b064317f22c3746151893448a7c92010083fb7",
+    "Pilot/PlanarThreshold.lean": "e28e7fc37e052c741b718e822dd307042f8bcec5a8aad719ab8824c8bf095d47",
+    "Pilot/PlanarOutcomes.lean": "314ecc9d58436bf7e4e69ab650111953da43398f3b5fff95c7f0d9ec38463819",
+    "Pilot/PlanarPilot.lean": "20c5d18c70a30956788f505d14abecd797e45d34c59da7c87ec6e5e5d64bb495",
+    "Hour/FiniteDuality.lean": "9e59ab7b4d149835f82412702b22a10e5a8c342774a976b40febad0566bbd902",
+    "Hour/SparseColumns.lean": "1ee3731cb868a155804ddd149353446831ae7db1f15fcedfe448fa38c7a3478b",
+    "Hour/ChunkedColumns.lean": "2a10501ca4851c81466ead23f69cea338efa939b402a7881fb8767a85ed0f425",
+    "Hour/SampledProjection.lean": "2b39c8e4d223fc8352e8da3b7f02c446f44e0d138d326ccee08899643d09a8ef",
+    "Hour/UniformBins.lean": "c891e462e3e76bdf13a22ed2ad8519f9b6fc507b9c0e20b4e520626ee0c0ba22",
+    "Hour/MarginalQuadrature.lean": "091a3725626d28c6657a5fbd7566707991902472f880c62bbf83d01dfd6b0571",
+    "Hour/ActualMarginal.lean": "fe929ece3267c1a55b34741e7d7cfbc2a1d1345f086dcd74be4ae2d4a4f1d9ba",
+    "Hour/DensityMixture.lean": "750001a65399b769989ee91e4d9c7ffeb0b62fa3ce660ad636d3f00d1a67c0d5",
+    "Hour/HalfSettingAverage.lean": "a9099368f59d2903b996b1044080887a6394aabcf09715376661c5107b3e4c4f",
+    "Hour/HalfSettingOutcomes.lean": "559e1445b0ab3ab1cd468976433805949cf3cc5d804c449989a284377442562c",
+    "Hour/TriangleProjection.lean": "78259d70ad85c8b26c221536d9ce0ce635886f4ab892bca3af9190773e05714a"
+  }
+}

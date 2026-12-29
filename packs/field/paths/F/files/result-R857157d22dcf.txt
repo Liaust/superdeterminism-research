@@ -1,0 +1,12 @@
+sector certificate in ('.050869728639550', '.050869728639551')
+fine floor in ('.04902751620', '.04902751621')
+B weight, r, slope, price 0.11864359263114466 0.13723934385803732 1.8106617622126047 0.523047133197061
+cos lower edge, g_B bracket 0.889020331291305 0.0575 0.059
+E fixed cut excess in ('.00317504', '.00317505')
+sector loss labels (Alice first) ['11', '01', '00', '10', '11', '01', '00', '10']
+w band, g_B 0.34816602127296103 0.4755952545625031 0.05834663974454843
+exact endpoint 0.0575 64 rows, 256 cells, 2048 directed odds, 64 pools OK
+failed extra (s,I) pool entries 64 merged gamma 0.052316728675753765
+exact endpoint 0.059 64 rows, 256 cells, 2048 directed odds, 64 pools OK
+failed extra (s,I) pool entries 64 merged gamma 0.052316728675753765
+direct angular integral max residual 2.220446049250313e-16

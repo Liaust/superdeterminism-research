@@ -1,0 +1,18 @@
+parity 0         D 0.1553300859 U 0.0000000000 max_error 5.55e-17
+Table I 0        D 0.0604061445 U 0.0000000000 max_error 2.78e-17
+free 0           D 0.0604061445 U 0.0000000000 max_error 2.78e-17
+parity 0.5       D 0.1370242597 U 0.0366116524 max_error 1.11e-16
+Table I 0.5      D 0.0431472461 U 0.0517766953 max_error 2.08e-17
+free 0.5         D 0.0431472461 U 0.0258883476 max_error 2.08e-17
+parity 1         D 0.1187184335 U 0.0732233047 max_error 2.78e-17
+Table I 1        D 0.0258883476 U 0.1035533906 max_error 2.78e-17
+free 1           D 0.0258883476 U 0.0517766953 max_error 2.08e-17
+angle 0          D 0.1553300859 U 0.0000000000 max_error 1.67e-16
+angle 2.6666666  D 0.1256535030 U 0.0593531659 max_error 1.67e-16
+angle 3          D 0.1250000000 U 0.0613136747 max_error 1.67e-16
+angle 4.6666666  D 0.1229853222 U 0.0673577080 max_error 1.67e-16
+angle 5          D 0.1227278189 U 0.0682589697 max_error 2.5e-16
+angle 6          D 0.1221129713 U 0.0704109364 max_error 5.55e-16
+angle 9          D 0.1210428341 U 0.0746914851 max_error 9.02e-16
+angle None       D 0.1187184335 U 0.0839890873 max_error 1.67e-16
+coarse endpoint U 0.0732233047 continuous endpoint U 0.0839890873

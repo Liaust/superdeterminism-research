@@ -1,0 +1,401 @@
+\section{The dependence--sensitivity lower bound}
+\label{app:lower}
+
+This appendix proves the necessary inequality
+\begin{equation}
+ L+\frac{809343}{500000}D\ge\frac{227079}{250000}.
+ \label{app:lower-result}
+\end{equation}
+The argument has two parts: an analytic projection sends every admissible
+continuum model to a finite system of necessary constraints; an exact dual
+certificate bounds that finite system.  No finite primal solution is used as
+a continuum model.  The case $L=+\infty$ is immediate, so assume $L<\infty$.
+
+\subsection{Symmetry reduction and folded profiles}
+\label{app:lower-folding}
+
+Put $H=\pi/2$.  First replace $\rho$ by
+\[
+ \widetilde\rho_{ab}(c)=\frac14
+ \sum_{\epsilon,\delta\in\{0,1\}}
+ \rho_{a+\epsilon H,b+\delta H}(c).
+\]
+For each summand, evaluating the original responses instead of the shifted
+responses flips the corresponding output signs.  The target correlation
+$\cos 2(a-b)$ changes by precisely the same sign.  Thus each summand, and
+hence the average, has the required full four-outcome law.  Normalization,
+nonnegativity, covariance, exchange and the pairwise marginals are preserved.
+The transformations are setting isometries, so convexity of total variation
+gives $D(\widetilde\rho)\le D(\rho)$ and
+$L(\widetilde\rho)\le L(\rho)$.
+
+Next average $\widetilde\rho_{ab}(c)$ with
+$\widetilde\rho_{-a,-b}(-c)$.  The responses and target are invariant under
+this common reflection, and the same preservation and contraction statements
+hold.  Denote the result by $\bar\rho$.  It has period $H$ in each setting;
+covariance then gives period $H$ in the hidden coordinate as well.  Define,
+on the torus $T_H=\mathbb R/(H\mathbb Z)$,
+\begin{equation}
+ q(x,y)=2\bar\rho_{0,y-x}(-x),\qquad
+ g_d(x)=q(x,x+d).
+ \label{app:lower-q}
+\end{equation}
+These are measurable densities in the $L^1$ sense; pointwise regularity is
+not assumed.  Covariance gives
+$q(a-c,b-c)=2\bar\rho_{ab}(c)$.  Consequently $q\ge0$,
+$q(x,y)=q(y,x)=q(-x,-y)$ almost everywhere, and
+\begin{equation}
+ \int_0^H g_d(x)\,dx=1,\qquad
+ \int_0^H q(x,y)\,dy=1\quad\text{for almost every }x.
+ \label{app:lower-marginals}
+\end{equation}
+The first identity holds for every relative setting $d$.  The second follows
+from the pairwise marginal and the half-periodicity.  The target correlator
+becomes
+\begin{equation}
+ \int_0^H \operatorname{sign}(\cos 2x)
+                  \operatorname{sign}(\cos 2(x+d))g_d(x)\,dx
+       =\cos 2d.
+ \label{app:lower-correlation}
+\end{equation}
+The response signs in this formula are evaluated on real lifts: they are
+anti-periodic under addition of $H$, whereas $q$ is periodic.
+
+Folding introduces no additional factor in total variation.  The original
+hidden density is $q/2$ on two repeated half-periods, and therefore
+\begin{equation}
+ D(\bar\rho)=\sup_{d,e,s}\frac12
+       \int_0^H|g_d(x)-g_e(x+s)|\,dx.
+ \label{app:lower-diameter}
+\end{equation}
+Also, changing only Alice's setting by $t$ gives
+\begin{equation}
+ \int_0^H|q(x+t,x+d)-q(x,x+d)|\,dx\le 2L|t|.
+ \label{app:lower-translation}
+\end{equation}
+Here and below the original $D,L$ may be used on the right-hand sides because
+both averages contract them.  The estimate is needed only for sufficiently
+small real $t$.
+
+\subsection{Integrated triangle constraints}
+\label{app:lower-triangles}
+
+Let $n$ be divisible by four, $h=H/n$, and
+$I_i=[ih,(i+1)h)$.  Indices of matrix entries are reduced modulo $n$.
+In the cell $I_i\times I_j$, let
+\[
+ U_{ij}=\{(x,y)\in I_i\times I_j:y-jh\ge x-ih\},\qquad
+ u_{ij}=\frac1h\int_{U_{ij}}q(x,y)\,dx\,dy.
+\]
+Exchange makes the lower-triangle mass $u_{ji}$, with the same factor $1/h$.
+Common reflection gives
+\begin{equation}
+ u_{ij}=u_{n-1-j,n-1-i}.
+ \label{app:lower-reflection}
+\end{equation}
+Write $\sigma_i=\operatorname{sign}\cos((i+1/2)\pi/n)$, extending by
+$\sigma_{i+n}=-\sigma_i$.  Because the response boundaries lie on cell
+edges, the response product is constant on each lifted triangle.
+
+The region $kh\le d<(k+1)h$, under the map $(x,d)\mapsto(x,x+d)$,
+decomposes into the triangles with masses $u_{i,i+k}$ and
+$u_{i+k+1,i}$.  The map has Jacobian one.  Averaging
+\eqref{app:lower-marginals} and \eqref{app:lower-correlation} over that strip
+therefore gives the exact equations
+\begin{align}
+ \sum_i\bigl(u_{i,i+k}+u_{i+k+1,i}\bigr)&=1,
+ \notag\\
+ \sum_i\bigl(\sigma_i\sigma_{i+k}u_{i,i+k}
+       +\sigma_i\sigma_{i+k+1}u_{i+k+1,i}\bigr)
+ &=\frac n\pi\left(\sin\frac{(k+1)\pi}{n}
+                         -\sin\frac{k\pi}{n}\right).
+ \label{app:lower-T2}
+\end{align}
+Integrating the pairwise marginal over $I_i$ gives
+\begin{equation}
+ \sum_j(u_{ij}+u_{ji})=1.
+ \label{app:lower-T3}
+\end{equation}
+Finally, integrate \eqref{app:lower-translation} with $t=h$ over the same
+relative-setting strip.  Translation by one cell in the first coordinate
+preserves each triangle's orientation.  Applying
+$|\int f|\le\int|f|$ separately on its triangles gives
+\begin{equation}
+ \sum_i\left(
+  |u_{i+1,i+k}-u_{i,i+k}|
+  +|u_{i+k+1,i+1}-u_{i+k+1,i}|
+ \right)\le v,\qquad v=2hL=\frac\pi n L.
+ \label{app:lower-T4}
+\end{equation}
+
+The diameter supplies a further family of constraints.  Set
+\[
+ p_k(x)=\frac1h\int_{I_k}g_d(x)\,dd,
+ \qquad P_k(i)=\int_{I_i}p_k(x)\,dx
+              =u_{i,i+k}+u_{i+k+1,i}.
+\]
+Each $p_k$ is normalized.  By \eqref{app:lower-diameter}, independent
+averaging over $d\in I_k$ and $e\in I_l$ yields
+\[
+ \frac12\int_0^H|p_k(x)-p_l(x+mh)|\,dx\le D.
+\]
+Common binning contracts total variation, while the second translated
+profile has bin mass $P_l(i+m)$.  For normalized finite probability vectors,
+the largest subset difference equals half their $\ell^1$ distance.
+Consequently, for all $k,l,m$ and all subsets $S\subseteq\mathbb Z_n$,
+\begin{equation}
+ \sum_{i\in S}\left[
+ u_{i,i+k}+u_{i+k+1,i}
+ -u_{i+m,i+m+l}-u_{i+m+l+1,i+m}
+ \right]\le D.
+ \label{app:lower-DP}
+\end{equation}
+The right-hand side is $D$, rather than $2D$.  A finite selection of these
+necessary rows remains valid regardless of how the selection was found.
+
+\subsection{A sharp relative BV inequality}
+\label{app:lower-bv}
+
+Integrating \eqref{app:lower-translation} over $d\in T_H$ gives
+$\|q(\cdot+t,\cdot)-q\|_1\le 2HL|t|$.  The directional BV
+difference-quotient characterization, and exchange for the second coordinate,
+imply
+\begin{equation}
+ |D_xq|(T_H^2)\le 2HL,\qquad |D_yq|(T_H^2)\le 2HL.
+ \label{app:lower-global-bv}
+\end{equation}
+These are distributional variations, including jumps.  We use the following
+local estimate; its perimeter is relative to the open cell, so the exterior
+boundary is not charged.  A classical anisotropic Cheeger problem has the
+same constant and clipped-corner extremal geometry
+\cite[Section~6]{ref28}\cite[p.~8]{ref29}; these are not claimed as new.
+The signed relative form needed here is proved explicitly.
+
+\begin{lemma}[Signed relative cell inequality]
+\label{app:lower-cell}
+For every real $f\in BV((0,h)^2)$,
+\begin{equation}
+ \left|\int_{(0,h)^2}\operatorname{sign}(y-x)f(x,y)\,dx\,dy\right|
+ \le \left(1-\frac1{\sqrt2}\right)h
+       \bigl(|D_xf|+|D_yf|\bigr)((0,h)^2).
+ \label{app:lower-cell-estimate}
+\end{equation}
+The coefficient is sharp, including for nonnegative $f$.
+\end{lemma}
+
+\begin{proof}
+Scale first to $h=1$, put $\Omega=(0,1)^2$ and
+$w(x,y)=\operatorname{sign}(y-x)$, and write
+$P_1(E)=|D_x\mathbf1_E|(\Omega)+|D_y\mathbf1_E|(\Omega)$.
+We prove the inequality for finite-perimeter sets and then use coarea.
+Transpose the coordinates if needed so that $\int_Ew\ge0$.
+
+Compress every horizontal section of $E$ to a left interval with the same
+length.  Since $w$ is nonincreasing in $x$, this does not decrease
+$\int_Ew$.  It contracts both directional relative perimeters.  For the
+$x$-variation, a proper nonempty one-dimensional set has variation at least
+one on $(0,1)$, and its compressed interval has variation exactly one;
+empty and full sections have variation zero.  For the $y$-variation, if two
+sections have lengths $r,s$, the symmetric difference of their compressed
+intervals has length $|r-s|$, which is at most the original symmetric
+difference.  Integrate this contraction over pairs of sections separated
+by $t$ in their common interior domain, divide by $|t|$, and use the
+directional BV difference-quotient limit.  No extension beyond $\Omega$ is
+involved.
+
+Next compress the vertical sections to top intervals.  The same argument
+applies, because $w$ is nondecreasing in $y$.  The columns after the first
+compression are nested as $x$ increases; their lengths are nonincreasing.
+Top compression preserves this nesting.  The resulting set $M$ is therefore
+upper-left monotone and satisfies
+\[
+ \int_Mw\ge\int_Ew\ge0,\qquad P_1(M)\le P_1(E).
+\]
+All section lengths below are essential measures, so null sections and
+boundary representatives are immaterial.  Let $\alpha,\tau$ be the widths
+of the nonempty and full columns of $M$, and let $\beta,\upsilon$ be the
+heights of its nonempty and full rows.  Slicing gives
+\begin{equation}
+ P_1(M)=(\beta-\upsilon)+(\alpha-\tau).
+ \label{app:lower-set-perimeter}
+\end{equation}
+Empty and full sets have zero signed integral.  The remaining cases are as
+follows.
+
+If $\tau=\upsilon=0$, then $P_1(M)=p:=\alpha+\beta$ and
+$M\subset(0,\alpha)\times(1-\beta,1)$.  Discarding the part where $w<0$
+can only increase its signed integral, so
+\[
+ \int_Mw\le\alpha\beta-\frac12(\alpha+\beta-1)_+^2.
+\]
+Using $\alpha\beta\le p^2/4$, division by $p$ bounds the ratio by $p/4$
+when $0<p\le1$, and by
+\[
+ \phi(p)=1-\frac p4-\frac1{2p}\qquad(1\le p\le2).
+\]
+The first expression is at most $1/4$.  With $c_*=1-1/\sqrt2$,
+\[
+ c_*-\phi(p)=\frac{(p-\sqrt2)^2}{4p}\ge0.
+\]
+
+If $\tau>0$ and $\upsilon=0$, full columns imply $\beta=1$.
+Their signed contribution is $\tau-\tau^2$, and each remaining column at
+$x$ contributes at most $1-x$.  Thus
+\[
+ \int_Mw\le\tau-\tau^2+\int_\tau^\alpha(1-x)\,dx
+            =\alpha-\frac{\alpha^2+\tau^2}{2}.
+\]
+Put $\delta=\alpha-\tau$ and $m=(\alpha+\tau)/2$.  The last expression is
+$m-m^2+\delta/2-\delta^2/4\le1/4+\delta/2-\delta^2/4$.
+Since $P_1(M)=p=1+\delta\in[1,2]$, division again gives $\phi(p)\le c_*$.
+If $\tau=0$ and $\upsilon>0$, reflection in the anti-diagonal,
+$(x,y)\mapsto(1-y,1-x)$, preserves $w$ and $P_1$ and reduces to the
+preceding case.
+
+If $\tau,\upsilon>0$, replace $M$ by its complement followed by a
+half-turn.  The new set is upper-left monotone with no full rows or columns.
+Its relative perimeter is unchanged.  Its signed integral is also unchanged,
+because complementation and the half-turn each change its sign and
+$\int_\Omega w=0$.  This reduces to the first case.  We have proved
+$|\int_Ew|\le c_*P_1(E)$ for every finite-perimeter set.
+
+For bounded real $f$, write $f$ as a constant plus the integral of its
+superlevel indicators.  The constant contributes zero.  Apply the set bound
+at almost every level, integrate, and use directional coarea:
+\[
+ \int_{\mathbb R}P_1(\{f>t\})\,dt
+       =|D_xf|(\Omega)+|D_yf|(\Omega).
+\]
+This relative coarea identity also follows by one-dimensional coarea on
+horizontal and vertical slices and Fubini; see \cite[Chapter~3]{ref30} for
+the BV background.  For general $f$, truncate at $\pm M$ and let
+$M\to\infty$.  Truncation contracts each directional variation and converges
+in $L^1$, proving the assertion without a sign restriction.
+
+For sharpness take $a=1/\sqrt2$ and
+\[
+ E=\{(x,y):0<x<a,\ 1-a<y<1,\ y>x\}.
+\]
+Its signed area is $\sqrt2-1$ and its relative coordinate perimeter is
+$2a=\sqrt2$, giving the ratio $c_*$.  Finally, scaling the square gives
+the factor $h$ in \eqref{app:lower-cell-estimate}.
+\end{proof}
+
+In cell $(i,j)$ the signed integral is $h(u_{ij}-u_{ji})$.
+Sum Lemma~\ref{app:lower-cell} over disjoint open cells and use
+\eqref{app:lower-global-bv}.  The sum of their relative variations is at
+most the global variation: derivative mass on cell edges may be omitted.
+Since $v=2hL$ and $H=nh$, this gives
+\begin{equation}
+ \sum_{i,j}|u_{ij}-u_{ji}|\le(2-\sqrt2)nv.
+ \label{app:lower-orientation-sharp}
+\end{equation}
+Choose one nonnegative auxiliary $o_{ij}=|u_{ij}-u_{ji}|$ for every $i>j$.
+The exact rational comparison
+$2\cdot707^2=999698<1000^2$ implies
+$1-1/\sqrt2<293/1000$.  Thus these minimal auxiliaries satisfy
+\begin{equation}
+ 1000\sum_{i>j}o_{ij}-293nv\le0.
+ \label{app:lower-orientation-integer}
+\end{equation}
+Using auxiliaries constrained only to dominate the absolute differences
+defines a relaxation containing every projected model.  Sharpness of the
+cell lemma does not assert sharpness of this global model constraint.
+
+\subsection{The finite system and its exact certificate}
+\label{app:lower-certificate}
+
+For reproducibility we specify the complete row system.  All variables
+\[
+ x=(u,t^x,t^y,v,o)
+\]
+are nonnegative.  There are $n^2$ variables in each of $u,t^x,t^y$, one $v$,
+and $n(n-1)/2$ variables $o_{ij}$, ordered by $i=0,\ldots,n-1$ and then
+$j=0,\ldots,i-1$.  Flatten each matrix in row-major order.
+The equality rows $E x=b$ are, in order: the normalization and correlation
+rows of \eqref{app:lower-T2}, alternating for each $k$; the $n$ marginal
+rows \eqref{app:lower-T3}; and the reflection rows
+\eqref{app:lower-reflection}, in lexicographic $(i,j)$ order, keeping one
+row $u_{ij}-u_{n-1-j,n-1-i}=0$ whenever its first flattened index is smaller.
+
+The base inequalities $C x\le0$ are the following, in the displayed order:
+\begin{align*}
+ \pm(u_{i+1,j}-u_{ij})-t^x_{ij}&\le0,&
+ \pm(u_{i,j+1}-u_{ij})-t^y_{ij}&\le0,\\
+ \sum_i(t^x_{i,i+k}+t^y_{i+k+1,i})-v&\le0,\\
+ \pm(u_{ij}-u_{ji})-o_{ij}&\le0\quad(i>j),\\
+ 1000\sum_{i>j}o_{ij}-293nv&\le0.
+\end{align*}
+In the first line run through $(i,j)$ in row-major order, horizontal before
+vertical, and minus before plus; use the same sign order for the orientation
+rows.  The remaining rows are a selected list of \eqref{app:lower-DP},
+written $C_Dx\le D\mathbf1$.  The minimal transport and orientation
+auxiliaries constructed above show that every continuum model is feasible
+for this system.
+
+The certificate uses $n=64$ and is stored as
+\path{verification/inputs/dt2-dual.json} in the accompanying repository.
+The file contains the ordered subset rows and the integer arrays $y,z,w$,
+together with their common positive denominator $Q$.  Its SHA-256 is
+\begin{center}
+\small\ttfamily
+715c2c7f6ad80f61061e18d33e80d452d44ce3ef07ada836ffb1f7415290536c.
+\end{center}
+There are $2208$ equality rows, $20481$ base inequalities and $271$ subset
+rows, with $14305$ variable columns.  The checked integers satisfy
+\begin{equation}
+ z\le0,\quad w\le0,\qquad
+ E^{\mathsf T}y+C^{\mathsf T}z+C_D^{\mathsf T}w\le Q e_v
+ \quad\text{in every column},
+ \label{app:lower-dual-feasibility}
+\end{equation}
+where $e_v$ selects the objective variable.  The data have
+\begin{equation}
+ Q=2000000001157,
+ \qquad \sum_r|w_r|=158914047242,
+ \label{app:lower-integer-data}
+\end{equation}
+and $19$ subset multipliers are nonzero.  The public checker reconstructs
+the literal integer rows above and accumulates every column using unbounded
+integers; no optimization solver or floating-point feasibility tolerance is
+used.
+
+For a feasible nonnegative $x$, \eqref{app:lower-dual-feasibility} gives
+\[
+ Qv\ge y^{\mathsf T}Ex+z^{\mathsf T}Cx+w^{\mathsf T}C_Dx
+       \ge y^{\mathsf T}b+D\sum_r w_r.
+\]
+The second inequality uses the nonpositive signs of $z,w$.  Substitution of
+$v=\pi L/n$ gives $L+BD\ge A$, where
+\begin{align}
+ A&=\frac n{\pi Q}\left[
+  \sum_{k=0}^{n-1}y_{2k}+\sum_{i=0}^{n-1}y_{2n+i}
+  +\frac n\pi\sum_{k=0}^{n-1}y_{2k+1}
+   \left(\sin\frac{(k+1)\pi}{n}-\sin\frac{k\pi}{n}\right)
+ \right],\notag\\
+ B&=\frac n{\pi Q}\sum_r|w_r|.
+ \label{app:lower-objective}
+\end{align}
+Only these objective expressions contain transcendental numbers.  The
+companion encloses $\pi$ using
+$\pi=16\arctan(1/5)-4\arctan(1/239)$ and $80$ rational alternating-series
+terms for each arctangent.  It then encloses each sine using $64$ Taylor
+terms, a tail bound, and outward rational arithmetic throughout.
+The resulting intervals imply the simpler rational bounds
+\begin{align}
+ \frac{908316692345172}{10^{15}}\le A
+     &\le\frac{908316692345173}{10^{15}},\notag\\
+ \frac{1618685192363000}{10^{15}}\le B
+     &\le\frac{1618685192363001}{10^{15}}.
+ \label{app:lower-objective-enclosures}
+\end{align}
+In particular $A>227079/250000$ and $0<B<809343/500000$.
+Since $D\ge0$, rounding the intercept downward and the coefficient upward
+proves \eqref{app:lower-result} for every dependence budget.  The finite
+search that supplied the certificate does not restrict this domain of
+validity.  At $D\le87/400$ the exact consequence is
+\[
+ L\ge\frac{227079}{250000}
+       -\frac{809343}{500000}\frac{87}{400}
+   =\frac{111250359}{200000000}.
+\]
