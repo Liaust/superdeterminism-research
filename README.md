@@ -1,4 +1,4 @@
-# Superdeterminism research
+# A dependence–sensitivity trade-off in planar Bell models
 
 **What do hidden-variable models have to give up to match quantum correlations?**
 
@@ -8,7 +8,7 @@ Two investigations of models motivated by Gerard ’t Hooft's [*The Cellular Aut
 
 ## 1. How fast must a hidden distribution change?
 
-**[A dependence–sensitivity trade-off in planar Bell models](companion/paper/main.pdf)**
+[Preprint](companion/paper/main.pdf) · [Reproduce the bounds](companion/README.md)
 
 Leonardo Miranda · 31 October 2026 · Preprint v1.0.0
 
@@ -39,7 +39,7 @@ All 13 claims in this second programme are provisional. The model's additional c
 
 ## Continue the research
 
-Download the [planar Bell pack](https://github.com/Liaust/superdeterminism-research/releases/download/v1.0.0/planar-bell.zip) or the [field pack](https://github.com/Liaust/superdeterminism-research/releases/download/v1.0.0/field.zip). Extract each into its own empty folder. Open its `index.html` offline, or read the JSON records directly. No account or central service is required. Treat imported files as untrusted and inspect code and dependencies before running anything.
+Download the [planar Bell pack](https://github.com/Liaust/planar-bell-tradeoff/releases/download/v1.0.0/planar-bell.zip) or the [field pack](https://github.com/Liaust/planar-bell-tradeoff/releases/download/v1.0.0/field.zip). Extract each into its own empty folder. Open its `index.html` offline, or read the JSON records directly. No account or central service is required. Treat imported files as untrusted and inspect code and dependencies before running anything.
 
 With [Pet Theory installed](https://github.com/Liaust/pet-theory/blob/main/SETUP.md), try giving your agent this brief in a fresh project.
 
@@ -48,10 +48,10 @@ With [Pet Theory installed](https://github.com/Liaust/pet-theory/blob/main/SETUP
 For the command line, put the two repositories side by side. These commands use the Pet Theory checkout as the trusted tool and create a separate workspace for one additional unit. They do not execute the pack's experiments.
 
 ```sh
-git clone https://github.com/Liaust/superdeterminism-research.git
+git clone https://github.com/Liaust/planar-bell-tradeoff.git
 git clone https://github.com/Liaust/pet-theory.git
 cd pet-theory
-packs=../superdeterminism-research/packs
+packs=../planar-bell-tradeoff/packs
 python3 -m pet_theory verify "$packs/planar-bell" --trace C1
 python3 -m pet_theory verify "$packs/field" --trace F:C2
 python3 -m pet_theory recall "$packs/field" "selector-specific"

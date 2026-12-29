@@ -34,7 +34,7 @@ Each sign sector has one losing setting pair in the Bell game. Let X and Y indic
 Use a trusted [Pet Theory checkout at 3c2d462](https://github.com/Liaust/pet-theory/tree/3c2d4628a4a700a786f2127971f65a06483bafcd) beside this repository. Start in that checkout. Verification displays evidence without running research scripts.
 
 ```sh
-pack=../superdeterminism-research/packs/field
+pack=../planar-bell-tradeoff/packs/field
 python3 -m pet_theory verify "$pack" --trace F:C2
 python3 -m pet_theory verify "$pack" --receipts
 ```

@@ -23,8 +23,8 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "eb14b31875f8e9870d5d7845c39850e1c1da5427540f222af3be850584bec15a",
-      "bytes": 995
+      "sha256": "0f79e757a15d560df58f1230544dd8f91be7987e08b1b15e22afaae9088f8284",
+      "bytes": 980
     },
     {
       "path": "COVERAGE.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "8e44bcfe65f8fae1ebde35467e3c6abeb9b065b55ef7e17196f8bdb7a6fc40cc",
-      "bytes": 5450
+      "sha256": "44a2f04e529e902f55f9575a41ab9e1bb82666cf5970cbdadfde9a13b0dc6679",
+      "bytes": 5445
     },
     {
       "path": "formal/AllAudit.lean",

@@ -7,8 +7,8 @@ authors:
     given-names: Leonardo
 version: 1.0.0
 date-released: 2026-10-31
-url: "https://github.com/Liaust/superdeterminism-research/tree/main/companion"
-repository-code: "https://github.com/Liaust/superdeterminism-research"
+url: "https://github.com/Liaust/planar-bell-tradeoff/tree/main/companion"
+repository-code: "https://github.com/Liaust/planar-bell-tradeoff"
 license:
   - MIT
   - CC-BY-4.0
@@ -27,5 +27,5 @@ preferred-citation:
   year: 2026
   month: 10
   version: 1.0.0
-  url: "https://github.com/Liaust/superdeterminism-research/blob/main/companion/paper/main.pdf"
+  url: "https://github.com/Liaust/planar-bell-tradeoff/blob/main/companion/paper/main.pdf"
   notes: "Preprint; partial Lean formalization and executable certificates accompany the article."

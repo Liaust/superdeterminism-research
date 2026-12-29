@@ -27,7 +27,7 @@ bounds on the uncapped optimum and a sufficient cap for reaching that optimum.
 
 ## Reproduce the numerical results
 
-Start at the root of `Liaust/superdeterminism-research`. The first command
+Start at the root of `Liaust/planar-bell-tradeoff`. The first command
 takes you to `companion/`. This is the starting directory for the Lean and
 PDF instructions below. The original paper and verification guide refer to
 this directory as the repository root.
